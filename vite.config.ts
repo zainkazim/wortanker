@@ -22,6 +22,7 @@ export default defineConfig(({ mode }) => {
         ],
       },
       workbox: {
+        maximumFileSizeToCacheInBytes: 10_000_000, // the word list is one file of about 5 MB, 0.5 MB on the wire
         globPatterns: ['**/*.{js,css,html,svg,png,json}'],
         navigateFallback: `${base}index.html`,
         navigateFallbackDenylist: [/^\/__/, /\/content\//],

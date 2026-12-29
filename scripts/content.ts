@@ -34,12 +34,12 @@ switch (cmd) {
       plannedEntries: CONTENT.plannedEntries, plannedBatches: CONTENT.plannedBatches, levels: CONTENT.levels,
       batches: batchIds.map((id) => {
         const list = entries.filter((e) => e.batchId === id)
-        const file = `batch-${String(id).padStart(2, '0')}.json`
-        writeFileSync(`${dir}/${file}`, JSON.stringify(list))
-        return { id, title: CONTENT.titles[id] ?? `Batch ${id}`, file, entryIds: list.map((e) => e.id) }
+        return { id, title: CONTENT.titles[id] ?? `Batch ${id}`, file: 'words.json', entryIds: list.map((e) => e.id) }
       }),
       history: CONTENT.history, changes: CONTENT.changes,
     }
+    // One file for all stages: many small downloads mean one stalled connection keeps the app from opening.
+    writeFileSync(`${dir}/words.json`, JSON.stringify(entries))
     writeFileSync(`${dir}/manifest.json`, JSON.stringify(manifest))
     writeFileSync('public/content/current.json', JSON.stringify({ corpusVersion: CONTENT.corpusVersion }))
     console.log(`Built ${entries.length} entries in ${batchIds.length} batch(es), version ${CONTENT.corpusVersion}.`)
