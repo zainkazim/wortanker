@@ -1,0 +1,9 @@
+flowchart TD
+    H["Firebase Hosting: versioned app and content"] --> U["Single-tab website"]
+    U --> A["Google sign-in through Firebase Auth"]
+    U --> E["Pure learning engine"]
+    E --> L["IndexedDB outbox"]
+    L --> D["Firestore transactions and owner-only rules"]
+    D --> U
+    C["Reviewed content repository"] --> H
+    R["Official sources and licensed references"] --> C

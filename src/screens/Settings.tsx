@@ -1,0 +1,77 @@
+import { useState } from 'react'
+import { Link } from 'react-router'
+import { useApp } from '../app/context.tsx'
+import { message } from '../app/controller.ts'
+import { Dialog, Page } from '../ui/components.tsx'
+import { formatDateTime, plural } from '../ui/labels.ts'
+
+export function DeleteButton({ label = 'Delete all my data' }: { label?: string }) {
+  const { app } = useApp()
+  const [open, setOpen] = useState(false)
+  const [typed, setTyped] = useState('')
+  const [stage, setStage] = useState('')
+  const [error, setError] = useState('')
+  const run = async () => {
+    let at = ''
+    setError('')
+    try { await app.deleteEverything((s) => { at = s; setStage(s) }); setOpen(false) }
+    catch (e) { setError(`Deletion stopped at “${at}”: ${message(e)}. Some data remains. Try again to finish.`) }
+  }
+  return (
+    <>
+      <button className="danger" onClick={() => setOpen(true)}>{label}</button>
+      <Dialog title="Delete everything?" open={open} onClose={() => { setOpen(false); setTyped('') }}>
+        <p>This removes every answer, result and setting. It cannot be undone. Export first if you want a copy.</p>
+        <label>Type DELETE to confirm<input value={typed} onChange={(e) => setTyped(e.target.value)} autoComplete="off" /></label>
+        <p role="status">{error || (stage && `Deleting: ${stage}`)}</p>
+        <div className="row"><button className="danger" disabled={typed !== 'DELETE'} onClick={() => void run()}>Delete</button><button onClick={() => setOpen(false)}>Cancel</button></div>
+      </Dialog>
+    </>
+  )
+}
+
+export function Settings() {
+  const { app, account, snapshot, pending, lastSyncAt } = useApp()
+  const [note, setNote] = useState('')
+  const [leaving, setLeaving] = useState(false)
+  const s = snapshot!.user.settings
+  const save = (patch: Partial<typeof s>) => app.saveSettings({ ...s, ...patch }).then(() => setNote('Saved.'), () => setNote('Not saved. Check your connection and try again.'))
+  const download = async () => {
+    try {
+      const data = await app.exportData()
+      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
+      const a = document.createElement('a')
+      a.href = url
+      a.download = `wortanker-export-${data.exportedAt.slice(0, 10)}.json`
+      a.click()
+      URL.revokeObjectURL(url)
+      setNote(`Exported ${plural(data.attempts.length, 'confirmed answer')}${data.pendingNotConfirmed.length ? ` and ${data.pendingNotConfirmed.length} not yet confirmed` : ''}.`)
+    } catch (e) { setNote(`Export failed: ${message(e)}`) }
+  }
+  const local = app.backend.kind === 'local'
+  return (
+    <Page title="Settings">
+      <p role="status">{note}</p>
+      <section className="card">
+        <h2>Study</h2>
+        <label>Daily target in minutes
+          <select value={s.sessionMinutes} onChange={(e) => void save({ sessionMinutes: Number(e.target.value) })}>{[15, 30, 45, 60, 90].map((m) => <option key={m}>{m}</option>)}</select></label>
+        <label className="check"><input type="checkbox" checked={s.sound} onChange={(e) => void save({ sound: e.target.checked })} /> Show listen buttons</label>
+        <label className="check"><input type="checkbox" checked={s.reduceMotion} onChange={(e) => void save({ reduceMotion: e.target.checked })} /> Reduce motion</label>
+        <p className="muted small">Days follow Berlin time. Reminders are off and not available in this version.</p>
+      </section>
+      <section className="card">
+        <h2>Your data</h2>
+        <p>{local ? 'Progress is stored only in this browser. Clearing browser data deletes it, so export a copy now and then. Exports are for your records: this version cannot import them.'
+          : `Signed in as ${account!.label}. Last sync ${lastSyncAt ? formatDateTime(lastSyncAt) : 'not yet'}.`}</p>
+        <p className="muted small">No microphone, location, contacts, advertising or tracking. Answers are scored on your device, so this is a private record, not a certificate.</p>
+        <div className="row"><button onClick={() => void download()}>Export my data</button>{!local && <button onClick={() => setLeaving(true)}>Sign out</button>}<DeleteButton /></div>
+        <Dialog title="Sign out?" open={leaving} onClose={() => setLeaving(false)}>
+          <p>{pending.length ? `${plural(pending.length, 'answer')} not yet synced will be lost. Go online first to keep them.` : 'Your progress is synced. Private data on this device will be cleared.'}</p>
+          <div className="row"><button className={pending.length ? 'danger' : 'primary'} onClick={() => void app.signOut()}>Sign out</button><button onClick={() => setLeaving(false)}>Cancel</button></div>
+        </Dialog>
+      </section>
+      <p><Link to="/references">References and licences</Link></p>
+    </Page>
+  )
+}

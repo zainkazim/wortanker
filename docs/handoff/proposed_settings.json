@@ -1,0 +1,58 @@
+{
+  "status": "proposed_defaults_not_user_approved",
+  "app": {
+    "workingName": "Wortanker",
+    "uiLanguage": "en",
+    "learningLanguage": "de",
+    "timezone": "Europe/Berlin",
+    "coreSingleTab": true,
+    "microphoneRequired": false
+  },
+  "learning": {
+    "corpusTarget": 2500,
+    "batchSize": 100,
+    "microGroupSize": 10,
+    "dailyActiveMinutes": 45,
+    "bedtimeMinutes": [
+      5,
+      10
+    ],
+    "bedtimeMaxEntries": 12,
+    "gatePolicyVersion": "gate-v1-proposed",
+    "firstToDelayedMinimumHours": 20,
+    "differentSessionRequired": true,
+    "differentBerlinDateRequired": true,
+    "unassistedRequired": true,
+    "nextBatchRequiresAllRequiredFacets": true,
+    "priorDueReviewsBlockIntroductions": true,
+    "offlineAdvancementAllowed": false,
+    "reviewIntervalsDays": [
+      3,
+      7,
+      14,
+      30,
+      30
+    ],
+    "reminderEnabled": false
+  },
+  "platform": {
+    "frontend": "React-TypeScript-Vite",
+    "hosting": "Firebase Hosting classic",
+    "auth": "Firebase Google provider, redirect",
+    "database": "Cloud Firestore",
+    "plan": "Spark; no automatic upgrade",
+    "outbox": "IndexedDB",
+    "initialAccess": "owner_uid_allowlist",
+    "tts": "best_effort_browser_de-DE",
+    "cloudFunctions": false,
+    "thirdPartyCourseApiRequired": false,
+    "aiMarkingRequired": false
+  },
+  "brand": {
+    "primary": "#0B6B63",
+    "ink": "#142D35",
+    "canvas": "#F7F5EF",
+    "accent": "#F3C969",
+    "logoStatus": "concept_only"
+  }
+}

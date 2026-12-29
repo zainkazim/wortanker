@@ -1,0 +1,12 @@
+flowchart TD
+    W["Select headwords and senses"] --> F["Verify facts and write original explanations"]
+    F --> P["Record sources and permissions"]
+    P --> V["Validate schema and accepted answers"]
+    V --> R["German-language reviewer"]
+    R --> Q{"Approved?"}
+    Q -->|No| F
+    Q -->|Yes| M["Versioned content manifest"]
+    M --> S["Staging and pilot checks"]
+    S --> B{"Release accepted?"}
+    B -->|No| F
+    B -->|Yes| D["Production content release"]

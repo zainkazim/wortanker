@@ -1,0 +1,15 @@
+id,priority,workstream,deliverable,milestone,acceptance
+EP01,P0,Product,Confirm decisions and working brand,M0,01 product; 03 brand
+EP02,P0,Content,"Schema, source register and 100 reviewed entries",M2,Content acceptance
+EP03,P0,Platform,Staging hosting and Google redirect sign-in,M1,"AC18,AC24"
+EP04,P0,Engine,Facet reducer and delayed recall policy,M3,AC01-AC09
+EP05,P0,Sync,Idempotent local outbox and transactions,M1,"AC14-AC17,AC20"
+EP06,P0,Gate,All-facet lock and prior review blockers,M3,"AC01,AC02,AC08,AC10"
+EP07,P1,Dictionary,"Search, details, morphology and references",M4,"AC11,AC12,AC23"
+EP08,P1,Practice,"Accessible questions, feedback, hints and sources",M3,"AC06,AC26,AC28"
+EP09,P1,Routine,"Today timer, resume and bedtime set",M3,AC25
+EP10,P1,Progress,"Exact counts, blockers and mistake filters",M4,"AC01,AC09,AC29"
+EP11,P0,Privacy,"Owner isolation, export and deletion",M4,"AC18,AC19,AC22"
+EP12,P0,Release,"Content migration, offline update and pilot",M5,AC21 and pilot protocol
+EP13,P1,Content,Expand reviewed corpus to 2500,M6,Full content acceptance
+EP14,P2,Enhancements,Licensed audio and optional reminders,M7,Separately approved scope

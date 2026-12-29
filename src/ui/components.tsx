@@ -1,0 +1,103 @@
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { useApp } from '../app/context.tsx'
+import { useSpeech } from '../app/speech.ts'
+import type { Entry, FacetDisplay, FacetId } from '../engine/types.ts'
+import type { WordDisplay } from '../engine/progress.ts'
+import { STATUS } from './labels.ts'
+
+/** Page heading. Takes focus on navigation so screen readers announce the new page. */
+export function Page({ title, children }: { title: string; children: ReactNode }) {
+  const h = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    document.title = `${title} · Wortanker`
+    // Leave focus alone if the page already put it on its own field or button.
+    if (!h.current?.closest('main')?.contains(document.activeElement)) h.current?.focus({ preventScroll: true })
+  }, [title])
+  return <><h1 ref={h} tabIndex={-1}>{title}</h1>{children}</>
+}
+export function Status({ value }: { value: FacetDisplay | WordDisplay }) {
+  const s = STATUS[value]
+  return <span className={`status status-${value}`}><span aria-hidden="true">{s.icon}</span> {s.label}</span>
+}
+export const German = ({ children, className }: { children: ReactNode; className?: string }) => <span lang="de" className={className}>{children}</span>
+
+export function Speak({ text, label, quiet = false }: { text: string; label: string; /** Say nothing when no voice exists. */ quiet?: boolean }) {
+  const { snapshot } = useApp()
+  const { available, speak } = useSpeech()
+  if (!snapshot?.user.settings.sound) return null
+  if (!available) return quiet ? null : <span className="muted small">No German voice on this device. Text practice still works.</span>
+  return <button type="button" className="quiet" onClick={() => speak(text)}><span aria-hidden="true">🔊</span> {label}</button>
+}
+
+/** Native dialog: traps focus and gives it back on close. */
+export function Dialog({ title, open, onClose, children }: { title: string; open: boolean; onClose: () => void; children: ReactNode }) {
+  const ref = useRef<HTMLDialogElement>(null)
+  const id = useId()
+  useEffect(() => {
+    const d = ref.current!
+    if (open && !d.open) d.showModal()
+    if (!open && d.open) d.close()
+  }, [open])
+  return (
+    <dialog ref={ref} aria-labelledby={id} onClose={onClose}>
+      {open && <><h2 id={id}>{title}</h2>{children}</>}
+    </dialog>
+  )
+}
+
+export function Sources({ entry }: { entry: Entry }) {
+  return (
+    <ul className="plain">
+      {entry.sources.map((s) => (
+        <li key={s.id}>
+          {s.url.startsWith('https://example.invalid') ? s.title : <a href={s.url}>{s.title}</a>}
+          <br /><span className="muted small">{s.locator}</span>
+        </li>
+      ))}
+    </ul>
+  )
+}
+export function Explanation({ entry }: { entry: Entry }) {
+  const e = entry.explanation
+  return (
+    <dl className="facts">
+      <dt>Explanation</dt><dd>{e.summaryEn}</dd>
+      <dt>Applies to</dt><dd>{e.scope}</dd>
+      <dt>Exceptions</dt><dd>{e.exceptions}</dd>
+    </dl>
+  )
+}
+
+export function ReportProblem({ entryId, facetId = null, templateId = null }: { entryId: string; facetId?: FacetId | null; templateId?: string | null }) {
+  const { app } = useApp()
+  const [open, setOpen] = useState(false)
+  const [text, setText] = useState('')
+  const [note, setNote] = useState('')
+  const id = useId()
+  const send = async () => {
+    try { await app.report(entryId, facetId, templateId, text.trim()); setNote('Report saved.'); setText(''); setOpen(false) }
+    catch { setNote('The report could not be saved. Try again when you are online.') }
+  }
+  return (
+    <>
+      <button type="button" className="quiet" onClick={() => setOpen(true)}>Report a mistake</button>
+      <span role="status" className="muted small">{note}</span>
+      <Dialog title="Report a mistake" open={open} onClose={() => setOpen(false)}>
+        <form onSubmit={(e) => { e.preventDefault(); void send() }}>
+          <label htmlFor={id}>What is wrong?</label>
+          <textarea id={id} value={text} maxLength={500} rows={4} onChange={(e) => setText(e.target.value)} required />
+          <div className="row"><button type="submit" className="primary">Save report</button><button type="button" onClick={() => setOpen(false)}>Cancel</button></div>
+        </form>
+      </Dialog>
+    </>
+  )
+}
+
+export function Meter({ value, max, label }: { value: number; max: number; label: string }) {
+  return (
+    <div className="meter">
+      <div className="meter-label">{label}</div>
+      <div className="meter-track" aria-hidden="true"><div style={{ width: `${max ? Math.min(100, (value / max) * 100) : 0}%` }} /></div>
+    </div>
+  )
+}

@@ -1,0 +1,8 @@
+Documentation checks — 29 December 2026
+PASS: JSON files parse.
+PASS: three draft entry fixtures validate against supplied JSON schema.
+PASS: unique fixture IDs; all explicitly draft and review pending.
+PASS: 29 acceptance scenarios documented.
+PASS: four Mermaid source diagrams supplied (syntax not runtime-rendered here).
+PASS: required documents, backlog and proposed settings present.
+NOT RUN: app tests, Firestore rules, live integration, browser accessibility, real content review, logo clearance. No app implementation exists in this package.

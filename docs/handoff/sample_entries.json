@@ -1,0 +1,164 @@
+[
+  {
+    "id": "de-fixture-1",
+    "headword": "Entscheidung",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "order": 1,
+    "batchId": 1,
+    "publicationStatus": "draft",
+    "senses": [
+      {
+        "id": "sense-1",
+        "meaningEn": "decision",
+        "exampleDe": "Das ist eine wichtige Entscheidung.",
+        "exampleEn": "That is an important decision."
+      }
+    ],
+    "forms": {
+      "article": "die",
+      "plural": "Entscheidungen",
+      "pluralApplicability": "ordinary"
+    },
+    "requiredFacetIds": [
+      "headword",
+      "meaning",
+      "article",
+      "plural"
+    ],
+    "explanation": {
+      "summaryEn": "Nouns ending in -ung are feminine.",
+      "scope": "Illustrative developer fixture; language review and precise sources pending.",
+      "exceptions": "Review applicability and accepted variants before publishing."
+    },
+    "sources": [
+      {
+        "id": "S09",
+        "title": "SCHUBERT grammar series — reference candidate only",
+        "url": "https://www.schubert-verlag.de/abc-grammatik.php",
+        "locator": "Specific entry/rule locator and lexical verification required before publication",
+        "role": "reference_only",
+        "permissionStatus": "reference_only",
+        "license": null,
+        "attribution": null
+      }
+    ],
+    "review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "de-fixture-2",
+    "headword": "verschieben",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "order": 2,
+    "batchId": 1,
+    "publicationStatus": "draft",
+    "senses": [
+      {
+        "id": "sense-1",
+        "meaningEn": "to reschedule",
+        "exampleDe": "Können wir den Termin verschieben?",
+        "exampleEn": "Can we reschedule the appointment?"
+      }
+    ],
+    "forms": {
+      "presentDu": "verschiebst",
+      "presentEr": "verschiebt",
+      "participle": "verschoben",
+      "auxiliary": "haben",
+      "preteritum": "verschob",
+      "separable": false,
+      "reflexive": false
+    },
+    "requiredFacetIds": [
+      "headword",
+      "meaning",
+      "present_du",
+      "present_er",
+      "participle",
+      "auxiliary"
+    ],
+    "explanation": {
+      "summaryEn": "The participle is irregular; inseparable ver- does not take ge-.",
+      "scope": "Illustrative developer fixture; language review and precise sources pending.",
+      "exceptions": "Review applicability and accepted variants before publishing."
+    },
+    "sources": [
+      {
+        "id": "S09",
+        "title": "SCHUBERT grammar series — reference candidate only",
+        "url": "https://www.schubert-verlag.de/abc-grammatik.php",
+        "locator": "Specific entry/rule locator and lexical verification required before publication",
+        "role": "reference_only",
+        "permissionStatus": "reference_only",
+        "license": null,
+        "attribution": null
+      }
+    ],
+    "review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null
+    }
+  },
+  {
+    "id": "de-fixture-3",
+    "headword": "gehen",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "order": 3,
+    "batchId": 1,
+    "publicationStatus": "draft",
+    "senses": [
+      {
+        "id": "sense-1",
+        "meaningEn": "to go on foot",
+        "exampleDe": "Ich gehe nach Hause.",
+        "exampleEn": "I am going home."
+      }
+    ],
+    "forms": {
+      "presentDu": "gehst",
+      "presentEr": "geht",
+      "participle": "gegangen",
+      "auxiliary": "sein",
+      "preteritum": "ging",
+      "separable": false,
+      "reflexive": false
+    },
+    "requiredFacetIds": [
+      "headword",
+      "meaning",
+      "present_du",
+      "present_er",
+      "participle",
+      "auxiliary"
+    ],
+    "explanation": {
+      "summaryEn": "Gehen forms its Perfekt with sein.",
+      "scope": "Illustrative developer fixture; language review and precise sources pending.",
+      "exceptions": "Review applicability and accepted variants before publishing."
+    },
+    "sources": [
+      {
+        "id": "S09",
+        "title": "SCHUBERT grammar series — reference candidate only",
+        "url": "https://www.schubert-verlag.de/abc-grammatik.php",
+        "locator": "Specific entry/rule locator and lexical verification required before publication",
+        "role": "reference_only",
+        "permissionStatus": "reference_only",
+        "license": null,
+        "attribution": null
+      }
+    ],
+    "review": {
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null
+    }
+  }
+]

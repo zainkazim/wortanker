@@ -1,0 +1,44 @@
+import { cleanEnglish, searchKeys } from '../engine/normalise.ts'
+import type { Corpus, Entry, Level, Manifest, PartOfSpeech } from '../engine/types.ts'
+
+export async function loadCorpus(fetcher: typeof fetch = fetch): Promise<Corpus> {
+  const get = async <T,>(path: string): Promise<T> => {
+    const res = await fetcher(path)
+    if (!res.ok) throw new Error(`Could not load the word list (${res.status}).`)
+    return res.json() as Promise<T>
+  }
+  const { corpusVersion } = await get<{ corpusVersion: string }>('/content/current.json')
+  const base = `/content/${corpusVersion}`
+  const manifest = await get<Manifest>(`${base}/manifest.json`)
+  const files = await Promise.all(manifest.batches.map((b) => get<Entry[]>(`${base}/${b.file}`)))
+  return { manifest, entries: new Map(files.flat().map((e) => [e.id, e])) }
+}
+
+export interface Filters { pos?: PartOfSpeech; level?: Level }
+interface Indexed { entry: Entry; de: string[]; en: string[] }
+
+/** In-memory index; built once per word list. */
+export function createSearch(entries: Iterable<Entry>) {
+  const index: Indexed[] = [...entries].map((entry) => ({
+    entry,
+    de: [entry.headword, entry.forms.plural, entry.forms.participle, entry.forms.presentEr].filter((x): x is string => !!x).flatMap(searchKeys),
+    en: entry.senses.flatMap((s) => s.meaningEn.split(/[;,]/)).concat(entry.assessment.acceptedEn).map(cleanEnglish),
+  }))
+  index.sort((a, b) => a.entry.headword.localeCompare(b.entry.headword, 'de'))
+
+  return (query: string, filters: Filters = {}): Entry[] => {
+    const keys = searchKeys(query.replace(/^(der|die|das)\s+/i, ''))
+    const en = cleanEnglish(query)
+    const scored: { entry: Entry; score: number }[] = []
+    for (const i of index) {
+      if (filters.pos && i.entry.partOfSpeech !== filters.pos) continue
+      if (filters.level && i.entry.level !== filters.level) continue
+      if (!en) { scored.push({ entry: i.entry, score: 0 }); continue }
+      const rank = (values: string[], q: string) =>
+        values.includes(q) ? 0 : values.some((v) => v.startsWith(q)) ? 1 : values.some((v) => v.includes(q)) ? 2 : 9
+      const score = Math.min(...keys.map((k) => rank(i.de, k)), rank(i.en, en) + 0.5)
+      if (score < 9) scored.push({ entry: i.entry, score })
+    }
+    return scored.sort((a, b) => a.score - b.score).map((s) => s.entry) // stable: ties stay alphabetical
+  }
+}
