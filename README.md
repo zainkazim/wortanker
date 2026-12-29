@@ -1,8 +1,8 @@
 # Wortanker
 
-A German pocket dictionary with a fixed word list and strict recall. The next batch opens only when every required check has been passed on two separate days.
+A German pocket dictionary with a fixed word list and strict recall. Start at A1, A2, B1 or B2. A word is finished only when you get it right on two different days.
 
-**State (29 December 2026):** working app with 100 draft words, stored in your browser. The words still need a German-language reviewer.
+**State (29 December 2026):** working app with the first 100 words of each level (400 of 4,000 planned) and 20 grammar lessons, stored in your browser. All of it is a draft and still needs a German-language reviewer.
 
 **Try it:** https://zainkazim.github.io/wortanker/ (draft; your progress stays in your own browser). Found a mistake in the German? Please open an issue.
 
@@ -30,6 +30,7 @@ Always use the same address and browser: progress is stored there. Export a copy
 ## Where things are
 
 - `specs/001-vocabulary-journey/`: Spec Kit spec, plan, tasks and **status**
+- `specs/002-levels-and-roadmap/`: levels, difficulty points, 60/40 split
 - `.specify/memory/constitution.md`: rules the project must keep
 - `src/engine/`: all learning rules, with no storage or UI
 - `content/`: word list source. How to review it: `docs/content-review.md`

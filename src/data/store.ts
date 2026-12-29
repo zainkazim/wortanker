@@ -1,8 +1,9 @@
 import type { Blocker } from '../engine/gate.ts'
 import { DEFAULT_SETTINGS, POLICY } from '../engine/policy.ts'
+import { levelPlan } from '../engine/levels.ts'
 import { reduceFacet } from '../engine/reducer.ts'
 import type {
-  AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, GateReceipt, SessionRecord, Settings, Snapshot, TonightSet, UserState, WordState,
+  AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, GateReceipt, Level, SessionRecord, Settings, Snapshot, TonightSet, UserState, WordState,
 } from '../engine/types.ts'
 
 export type GateResult = { ok: true; receipt: GateReceipt } | { ok: false; blockers: Blocker[] }
@@ -25,6 +26,8 @@ export interface ProgressStore {
   commitAttempt(event: AttemptEvent): Promise<CommitResult>
   /** Re-checks the gate against confirmed state and opens at most one batch. */
   confirmGate(corpus: Corpus, pending: number): Promise<GateResult>
+  /** Sets the level and opens its first stage. Nothing learned elsewhere is lost. */
+  setLevel(level: Level, corpus: Corpus): Promise<UserState>
   /** Applies content corrections. Returns how many words changed. */
   migrate(corpus: Corpus): Promise<number>
   attemptsSince(ms: number): Promise<ConfirmedAttempt[]>
@@ -45,12 +48,21 @@ export interface ProgressStore {
 export class PermanentError extends Error {}
 
 export const newUser = (corpus: Corpus): UserState => ({
-  introducedThrough: 1, corpusVersion: corpus.manifest.corpusVersion, policyVersion: POLICY.version, gateRevision: 0, settings: DEFAULT_SETTINGS,
+  level: null, opened: [], corpusVersion: corpus.manifest.corpusVersion, policyVersion: POLICY.version, gateRevision: 0, settings: DEFAULT_SETTINGS,
 })
+
+export function withLevel(user: UserState, level: Level, corpus: Corpus): UserState {
+  const { first, last } = levelPlan(corpus.manifest, level)
+  const opened = user.opened.some((id) => id >= first && id <= last) ? user.opened : [...user.opened, first]
+  return { ...user, level, opened, gateRevision: user.gateRevision + 1 }
+}
+/** Opening a stage may lead into the next level. */
+export const withBatch = (user: UserState, batch: number, level: Level): UserState =>
+  ({ ...user, level, opened: [...user.opened, batch], gateRevision: user.gateRevision + 1 })
 
 /** The one place an answer changes state. Both stores call it inside a transaction. */
 export function applyAttempt(user: UserState, word: WordState | undefined, e: AttemptEvent, confirmedAt: number): { user: UserState; word: WordState } {
-  if (e.batchId > user.introducedThrough) throw new PermanentError(`Batch ${e.batchId} is still locked.`)
+  if (!user.opened.includes(e.batchId)) throw new PermanentError(`Batch ${e.batchId} is still locked.`)
   const base: WordState = word ?? { entryId: e.entryId, batchId: e.batchId, introducedAt: confirmedAt, facets: {}, revision: 0 }
   return {
     user: { ...user, gateRevision: user.gateRevision + 1 },
@@ -63,11 +75,11 @@ export function withPending(snap: Snapshot, pending: AttemptEvent[], now: number
   if (pending.length === 0) return snap
   const words = new Map(snap.words)
   for (const e of pending) {
-    if (e.batchId > snap.user.introducedThrough) continue
+    if (!snap.user.opened.includes(e.batchId)) continue
     words.set(e.entryId, applyAttempt(snap.user, words.get(e.entryId), e, now).word)
   }
   return { user: snap.user, words }
 }
 
-export const openedIds = (corpus: Corpus, through: number): string[] =>
-  corpus.manifest.batches.filter((b) => b.id <= through).flatMap((b) => b.entryIds)
+export const openedIds = (corpus: Corpus, opened: number[]): string[] =>
+  corpus.manifest.batches.filter((b) => opened.includes(b.id)).flatMap((b) => b.entryIds)

@@ -37,7 +37,7 @@ const backend = (): Backend => ({
     }) as ProgressStore
   },
 })
-const boot = async () => { const c = new Controller(backend()); running.push(c); await c.start(); return c }
+const boot = async () => { const c = new Controller(backend()); running.push(c); await c.start(); if (c.state.phase === 'ready' && !c.state.snapshot!.user.level) await c.setLevel('A1'); return c }
 const right = async (c: Controller) => { await c.submit(c.state.draft!.active!.question.accepted[0]!) }
 const toQuestion = async (c: Controller) => { await c.startRound('today'); while (!c.state.draft!.active) await c.continue() }
 
@@ -69,7 +69,7 @@ it('AC16, AC20: starts offline from the last confirmed state, keeps answers, syn
   online = true
   await b.syncNow()
   expect(b.state).toMatchObject({ sync: 'synced', pending: { length: 0 } })
-  expect(b.state.snapshot!.user.gateRevision).toBe(2)
+  expect(b.state.snapshot!.user.gateRevision).toBe(3) // the level, then two answers
 })
 it('a first start with no connection says so instead of showing empty progress', async () => {
   online = false

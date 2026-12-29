@@ -17,6 +17,7 @@ beforeEach(async () => {
   store = await LocalStore.open(`s${n}`, () => now)
   box = await Outbox.open(`u${n}`)
   await store.load(corpus)
+  await store.setLevel('A1', corpus)
 })
 const ev = (over: Partial<NewEvent> = {}): NewEvent => {
   const { eventId: _e, seq: _s, deviceId: _d, ...rest } = attempt()
@@ -46,7 +47,7 @@ describe('answers survive', () => {
     const e = attempt()
     expect((await store.commitAttempt(e)).duplicate).toBe(false)
     now += H
-    expect(await store.commitAttempt(e)).toMatchObject({ duplicate: true, gateRevision: 1, word: { revision: 1 } })
+    expect(await store.commitAttempt(e)).toMatchObject({ duplicate: true, gateRevision: 2, word: { revision: 1 } })
     expect(await store.attemptsSince(0)).toHaveLength(1)
   })
   it('AC14/AC20: a write that lands but loses its reply is not doubled', async () => {
@@ -109,7 +110,7 @@ describe('gate transaction', () => {
     const other = await LocalStore.open(`s${n}`, () => now)
     const r = await Promise.all([store.confirmGate(corpus, 0), other.confirmGate(corpus, 0)])
     expect(r.filter((x) => x.ok)).toHaveLength(1)
-    expect((await store.load(corpus)).user.introducedThrough).toBe(2)
+    expect((await store.load(corpus)).user.opened).toEqual([1, 2])
   })
   it('AC17: a review failing at the same moment stops the gate', async () => {
     await pass()
@@ -117,6 +118,27 @@ describe('gate transaction', () => {
     await store.commitAttempt(attempt({ outcome: 'wrong' }))
     expect((await store.confirmGate(corpus, 0)).ok).toBe(false)
   })
+})
+
+it('a learner from before levels existed keeps every result', async () => {
+  const name = `old${n}`
+  const old = await LocalStore.open(name, () => now)
+  await old.load(corpus); await old.setLevel('A1', corpus)
+  await old.commitAttempt(attempt())
+  // Put the profile back into its old shape.
+  const db = (old as unknown as { db: { get(s: string, k: string): Promise<Record<string, unknown>>; put(s: string, v: unknown, k: string): Promise<unknown> } }).db
+  const { level: _l, opened: _o, ...rest } = await db.get('user', 'me')
+  await db.put('user', { ...rest, introducedThrough: 1 }, 'me')
+
+  const next = { ...corpus, manifest: { ...corpus.manifest, corpusVersion: 'test-2', history: [V, 'test-2'] } }
+  const snap = await old.load(next)
+  expect(snap.user).toMatchObject({ level: null, opened: [1] })
+  await old.commitAttempt(attempt({ outcome: 'wrong' })) // an unsent answer still goes in
+  await old.migrate(next)
+  await old.setLevel('A1', next)
+  const after = await old.load(next)
+  expect(after.user).toMatchObject({ level: 'A1', opened: [1], corpusVersion: 'test-2' })
+  expect(after.words.get('de-a0')!.facets.article).toMatchObject({ errorCount: 1 })
 })
 
 describe('own data', () => {
@@ -135,7 +157,7 @@ describe('own data', () => {
     await pass()
     await store.confirmGate(corpus, 0)
     const d = await store.exportAll()
-    expect(d).toMatchObject({ formatVersion: 1, corpusVersion: V, user: { introducedThrough: 2 } })
+    expect(d).toMatchObject({ formatVersion: 1, corpusVersion: V, user: { level: 'A1', opened: [1, 2] } })
     expect([d.attempts.length, d.words.length, d.gates.length]).toEqual([2, 1, 1])
   })
   it('AC19: purge and delete leave nothing behind', async () => {

@@ -32,7 +32,9 @@ const FORM_LABEL: Partial<Record<FacetId, string>> = {
 
 export function templatesFor(facetId: FacetId): [string, string] {
   switch (facetId) {
-    case 'headword': return ['headword.from-english', 'headword.from-sentence']
+    case 'headword': return ['headword.from-english', 'headword.from-meaning']
+    case 'context': return ['context.choice', 'context.typed']
+    case 'rule_1': case 'rule_2': case 'rule_3': case 'rule_4': return [`${facetId}.a`, `${facetId}.b`]
     case 'meaning': return ['meaning.choice', 'meaning.typed']
     case 'article': return ['article.choice', 'article.typed']
     case 'plural': return ['plural.from-singular', 'plural.after-number']
@@ -83,7 +85,20 @@ export function buildQuestion(e: Entry, facetId: FacetId, templateId: string, se
         prompt: a.clueEn, promptLang: 'en', accepted: a.acceptedDe, match: 'german_headword',
         answer: e.headword, hint: firstLetterHint(e.headword),
       }
-    case 'headword.from-sentence':
+    case 'headword.from-meaning':
+      return {
+        ...base, instruction: e.partOfSpeech === 'verb' ? 'Which German verb do you need here? Write the infinitive.' : 'Which German word do you need here?',
+        prompt: a.cloze.en, promptLang: 'en', context: `You need the word for: ${a.clueEn}`,
+        accepted: a.acceptedDe, match: 'german_headword', answer: e.headword, hint: firstLetterHint(e.headword),
+      }
+    case 'context.choice': {
+      const right = a.cloze.accepted[0]!
+      return {
+        ...base, instruction: 'Choose the word that fits.', prompt: a.cloze.de, context: a.cloze.en,
+        choices: shuffled([right, ...a.distractorsDe.slice(0, 3)], seed + e.id), accepted: [right], match: 'choice', answer: right, hint: firstLetterHint(right),
+      }
+    }
+    case 'context.typed':
       return {
         ...base, instruction: 'Fill the gap with the missing word.', prompt: a.cloze.de, context: a.cloze.en,
         accepted: a.cloze.accepted, match: 'german_headword', answer: a.cloze.accepted[0]!, hint: firstLetterHint(a.cloze.accepted[0]!),
@@ -141,6 +156,14 @@ export function buildQuestion(e: Entry, facetId: FacetId, templateId: string, se
         ...base, instruction: 'Fill the gap.', prompt: u.de, context: u.en, accepted: u.accepted,
         match: 'german_form', answer: u.accepted[0]!, hint: e.explanation.summaryEn,
       }
+    }
+  }
+
+  if (facetId.startsWith('rule_')) {
+    const t = e.lesson!.tests[Number(facetId.slice(5)) - 1]![templateId.endsWith('.a') ? 0 : 1]
+    return {
+      ...base, instruction: `${e.headword}: fill the gap.`, prompt: t.de, context: t.en, accepted: t.accepted,
+      match: 'german_form', answer: t.accepted[0]!, hint: e.explanation.summaryEn,
     }
   }
 

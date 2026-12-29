@@ -1,5 +1,5 @@
 import { DEFAULT_SETTINGS, POLICY } from '../../src/engine/policy.ts'
-import type { AttemptEvent, Corpus, Entry, FacetId, FacetState, Snapshot, UserState, WordState } from '../../src/engine/types.ts'
+import type { AttemptEvent, Corpus, Entry, FacetId, FacetState, Manifest, Snapshot, UserState, WordState } from '../../src/engine/types.ts'
 
 export const V = 'test-1'
 export const utc = (s: string) => Date.parse(s)
@@ -13,9 +13,10 @@ export function noun(id: string, order: number, batchId: number, over: Partial<E
     senses: [{ id: 's1', meaningEn: 'decision', exampleDe: 'Das ist eine wichtige Entscheidung.', exampleEn: 'That is an important decision.' }],
     forms: { article: 'die', plural: 'Entscheidungen', pluralApplicability: 'ordinary' },
     requiredFacetIds: ['headword', 'meaning', 'article', 'plural'],
+    difficulty: { points: 2, reasons: [] },
     explanation: { summaryEn: 'Nouns ending in -ung are feminine.', scope: 'Nouns formed with -ung.', exceptions: 'Short words such as der Sprung.' },
     assessment: {
-      clueEn: 'decision', acceptedDe: ['Entscheidung'], acceptedEn: ['decision', 'choice'], distractorsEn: ['invitation', 'explanation', 'experience'],
+      clueEn: 'decision', acceptedDe: ['Entscheidung'], acceptedEn: ['decision', 'choice'], distractorsEn: ['invitation', 'explanation', 'experience'], distractorsDe: ['Einladung', 'Erklärung', 'Erfahrung'],
       cloze: { de: 'Das war eine gute ___.', en: 'That was a good decision.', accepted: ['Entscheidung'] },
     },
     sources: [], review: { status: 'pending', reviewer: null, reviewedAt: null }, ...over,
@@ -28,18 +29,18 @@ export function verb(id: string, order: number, batchId: number, over: Partial<E
     forms: { presentDu: 'gehst', presentEr: 'geht', participle: 'gegangen', auxiliary: 'sein', preteritum: 'ging', separable: false, reflexive: false },
     requiredFacetIds: ['headword', 'meaning', 'present_du', 'present_er', 'participle', 'auxiliary'],
     assessment: {
-      clueEn: 'to go (on foot)', acceptedDe: ['gehen'], acceptedEn: ['go', 'walk'], distractorsEn: ['to stand', 'to give', 'to see'],
+      clueEn: 'to go (on foot)', acceptedDe: ['gehen'], acceptedEn: ['go', 'walk'], distractorsEn: ['to stand', 'to give', 'to see'], distractorsDe: ['stehen', 'geben', 'sehen'],
       cloze: { de: 'Ich muss nach Hause ___.', en: 'I have to go home.', accepted: ['gehen'] },
     }, ...over,
   })
 }
 
-export function corpusOf(batches: Entry[][], plannedBatches = 25): Corpus {
+export function corpusOf(batches: Entry[][], plannedBatches = 25, levels: Manifest['levels'] = [{ level: 'A1', name: 'Harbour', first: 1, last: 25 }]): Corpus {
   const entries = new Map(batches.flat().map((e) => [e.id, e]))
   return {
     entries,
     manifest: {
-      corpusVersion: V, policyVersion: POLICY.version, status: 'draft', plannedEntries: 2500, plannedBatches,
+      corpusVersion: V, policyVersion: POLICY.version, status: 'draft', plannedEntries: 2500, plannedBatches, levels,
       batches: batches.map((b, i) => ({ id: i + 1, title: `Batch ${i + 1}`, file: `batch-${i + 1}.json`, entryIds: b.map((e) => e.id) })),
       history: [V], changes: [],
     },
@@ -61,7 +62,7 @@ export const wordWith = (e: Entry, f: () => FacetState = facet): WordState => ({
   facets: Object.fromEntries(e.requiredFacetIds.map((id) => [id, f()])),
 })
 export const user = (over: Partial<UserState> = {}): UserState => ({
-  introducedThrough: 1, corpusVersion: V, policyVersion: POLICY.version, gateRevision: 0, settings: DEFAULT_SETTINGS, ...over,
+  level: 'A1', opened: [1], corpusVersion: V, policyVersion: POLICY.version, gateRevision: 0, settings: DEFAULT_SETTINGS, ...over,
 })
 export const snapshotOf = (entries: Entry[], over: Partial<UserState> = {}): Snapshot => ({
   user: user(over), words: new Map(entries.map((e) => [e.id, wordWith(e)])),

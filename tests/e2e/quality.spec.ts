@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
-import { answer, DAY1, useSmallList, passCards } from './helpers.ts'
+import { answer, begin, DAY1, useSmallList, passCards } from './helpers.ts'
 
 const check = async (page: Page, where: string) => {
   await page.locator('h1').first().waitFor()
@@ -12,8 +12,16 @@ const check = async (page: Page, where: string) => {
 }
 
 test('AC26: every screen passes axe and fits @phone', async ({ page }) => {
-  test.setTimeout(60_000)
-  await page.goto('/today')
+  test.setTimeout(90_000)
+  await page.goto('/')
+  await check(page, 'welcome 1')
+  await page.getByRole('button', { name: 'Next' }).click()
+  await page.getByRole('heading', { name: 'How you will learn' }).waitFor()
+  await check(page, 'welcome 2')
+  await page.getByRole('button', { name: 'Next' }).click()
+  await page.getByRole('heading', { name: 'Where do you want to start?' }).waitFor()
+  await check(page, 'welcome 3')
+  await begin(page)
   await check(page, 'today')
   await page.getByRole('button', { name: 'Learn 5 new words' }).click()
   await check(page, 'study card')
@@ -25,18 +33,18 @@ test('AC26: every screen passes axe and fits @phone', async ({ page }) => {
   await check(page, 'why dialog')
   await page.keyboard.press('Escape')
   await expect(page.getByRole('button', { name: 'Why?' })).toBeFocused()
-  for (const p of ['/dictionary', '/word/de-strasse-noun', '/word/de-aufstehen-verb', '/journey', '/progress', '/tonight', '/settings', '/references']) {
+  for (const p of ['/dictionary', '/word/de-strasse-noun', '/word/de-aufstehen-verb', '/journey', '/progress', '/tonight', '/settings', '/references', '/guide', '/word/grammar-accusative']) {
     await page.goto(p)
     await check(page, p)
   }
   await page.goto('/journey')
-  await page.locator('summary').first().click()
-  await check(page, 'journey, open group')
+  await page.locator('.stop').first().click()
+  await check(page, 'roadmap, open stop')
 })
 
 test('AC26: a question can be answered with the keyboard alone', async ({ page }) => {
   await useSmallList(page)
-  await page.goto('/today')
+  await begin(page)
   const start = page.getByRole('button', { name: 'Learn 2 new words' })
   for (let i = 0; i < 12 && !(await start.evaluate((e) => e === document.activeElement)); i++) await page.keyboard.press('Tab')
   await page.keyboard.press('Enter')
@@ -59,7 +67,7 @@ test('AC27: without a German voice, study still works and nothing plays by itsel
     speechSynthesis.speak = () => { (window as unknown as { spoken: number }).spoken++ }
   })
   await useSmallList(page)
-  await page.goto('/today')
+  await begin(page)
   await page.getByRole('button', { name: 'Learn 2 new words' }).click()
   await expect(page.getByText('No German voice on this device.')).toBeVisible()
   await passCards(page)
@@ -79,7 +87,7 @@ test('AC23: a session makes no request to another site', async ({ page }) => {
 test('AC25: the timer runs on study screens and stops when idle', async ({ page }) => {
   await useSmallList(page)
   await page.clock.install({ time: DAY1 })
-  await page.goto('/today')
+  await begin(page)
   await page.getByRole('button', { name: 'Learn 2 new words' }).click()
   await page.getByText('New word', { exact: true }).waitFor()
   await page.clock.runFor(5 * 60_000) // no input: only the first 90 s count

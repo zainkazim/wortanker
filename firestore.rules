@@ -18,31 +18,34 @@ service cloud.firestore {
       function near(ms) { return ms is number && ms > request.time.toMillis() - 120000 && ms < request.time.toMillis() + 120000; }
       function text(v, max) { return v is string && v.size() <= max; }
       function facetIds() {
-        return ['headword', 'meaning', 'article', 'plural', 'present_du', 'present_er', 'participle', 'auxiliary', 'preteritum', 'comparative', 'superlative', 'usage'];
+        return ['headword', 'meaning', 'article', 'plural', 'present_du', 'present_er', 'participle', 'auxiliary', 'preteritum', 'comparative', 'superlative', 'usage', 'context', 'rule_1', 'rule_2', 'rule_3', 'rule_4'];
       }
 
       function validProfile(d) {
-        return d.keys().hasOnly(['introducedThrough', 'corpusVersion', 'policyVersion', 'gateRevision', 'settings', 'deleting'])
-          && d.introducedThrough is int && d.introducedThrough >= 1 && d.introducedThrough <= 25
+        return d.keys().hasOnly(['level', 'opened', 'corpusVersion', 'policyVersion', 'gateRevision', 'settings', 'deleting'])
+          && d.level in [null, 'A1', 'A2', 'B1', 'B2'] && d.opened is list && d.opened.size() <= 40
           && text(d.corpusVersion, 40) && text(d.policyVersion, 40) && d.gateRevision is int
           && d.deleting is bool
           && d.settings.keys().hasOnly(['sessionMinutes', 'sound', 'reduceMotion'])
           && d.settings.sessionMinutes is int && d.settings.sessionMinutes >= 5 && d.settings.sessionMinutes <= 120
           && d.settings.sound is bool && d.settings.reduceMotion is bool;
       }
-      // One batch at a time, never back, and only with a receipt written in the same commit.
+      // One batch at a time, never back. The first stage of a level is open to all; any other needs a receipt from the same commit.
       function batchStep(before, after) {
-        return after == before
-          || (after == before + 1 && getAfter(/databases/$(db)/documents/users/$(uid)/gates/$('batch-' + string(after))).data.nextBatch == after);
+        return after == before || (after.size() == before.size() + 1 && after.hasAll(before) && newBatch(after[after.size() - 1], before));
+      }
+      function newBatch(id, before) {
+        return id is int && !(id in before) && (id in [1, 7, 14, 26]
+          || getAfter(/databases/$(db)/documents/users/$(uid)/gates/$('batch-' + string(id))).data.nextBatch == id);
       }
 
       allow read: if owner();
       allow create: if owner() && validProfile(request.resource.data)
-        && request.resource.data.introducedThrough == 1 && request.resource.data.gateRevision == 0 && request.resource.data.deleting == false;
+        && request.resource.data.opened == [] && request.resource.data.level == null && request.resource.data.gateRevision == 0 && request.resource.data.deleting == false;
       allow update: if owner() && validProfile(request.resource.data)
         && request.resource.data.gateRevision >= resource.data.gateRevision
         && (resource.data.deleting == false || request.resource.data.deleting == true)
-        && batchStep(resource.data.introducedThrough, request.resource.data.introducedThrough);
+        && batchStep(resource.data.opened, request.resource.data.opened);
       allow delete: if owner() && resource.data.deleting == true;
 
       match /attempts/{id} {
@@ -55,7 +58,7 @@ service cloud.firestore {
           return d.keys().hasOnly(['eventId', 'seq', 'entryId', 'batchId', 'facetId', 'templateId', 'sessionId', 'deviceId', 'outcome',
               'assistance', 'answer', 'observedAt', 'contentVersion', 'policyVersion', 'confirmedAt', 'committedAtServer'])
             && d.eventId == id && text(id, 40) && d.seq is int
-            && text(d.entryId, 80) && d.batchId is int && d.batchId <= profile().introducedThrough
+            && text(d.entryId, 80) && d.batchId is int && d.batchId in profile().opened
             && d.facetId in facetIds() && text(d.templateId, 60) && text(d.sessionId, 40) && text(d.deviceId, 40)
             && d.outcome in ['correct', 'near_miss', 'wrong']
             && d.assistance is list && d.assistance.size() <= 4 && d.assistance.hasOnly(['hint', 'reveal', 'dictionary', 'audio'])
@@ -78,7 +81,7 @@ service cloud.firestore {
         function changed() { return request.resource.data.lastChange.facetId; }
         function validWord(d) {
           return d.keys().hasOnly(['entryId', 'batchId', 'introducedAt', 'facets', 'revision', 'lastChange'])
-            && d.entryId == id && text(id, 80) && d.batchId is int && d.batchId <= profile().introducedThrough
+            && d.entryId == id && text(id, 80) && d.batchId is int && d.batchId in profile().opened
             && d.introducedAt is number && d.facets is map && d.facets.keys().hasOnly(facetIds())
             && d.lastChange.keys().hasOnly(['kind', 'facetId', 'eventId']) && d.lastChange.kind in ['attempt', 'migration'];
         }
@@ -99,7 +102,7 @@ service cloud.firestore {
         allow read: if owner();
         allow create: if active() && request.resource.data.keys().hasOnly(['id', 'corpusVersion', 'policyVersion', 'previousBatch', 'nextBatch', 'revision', 'evaluatedAt'])
           && id == 'batch-' + string(request.resource.data.nextBatch) && request.resource.data.id == id
-          && request.resource.data.previousBatch == profile().introducedThrough
+          && request.resource.data.previousBatch in profile().opened
           && request.resource.data.nextBatch == request.resource.data.previousBatch + 1 && near(request.resource.data.evaluatedAt);
         allow update: if false;
         allow delete: if deleting();

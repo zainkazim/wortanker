@@ -8,7 +8,7 @@ import { POLICY } from '../engine/policy.ts'
 import { buildQuestion, type Question } from '../engine/questions.ts'
 import { displayStatus } from '../engine/reducer.ts'
 import { berlinDate } from '../engine/time.ts'
-import type { Assistance, AttemptEvent, ConfirmedAttempt, Corpus, FacetDisplay, FacetId, FacetState, SessionRecord, Settings, Snapshot, TonightSet } from '../engine/types.ts'
+import type { Assistance, AttemptEvent, ConfirmedAttempt, Corpus, FacetDisplay, FacetId, FacetState, Level, SessionRecord, Settings, Snapshot, TonightSet } from '../engine/types.ts'
 
 export type RoundKind = 'today' | 'tonight' | 'extra'
 export interface Feedback extends Evaluation { before: FacetDisplay; after: FacetDisplay; state: FacetState; practiceOnly: boolean }
@@ -290,6 +290,14 @@ export class Controller {
     const r = await this.store!.confirmGate(this.state.corpus!, (await this.outbox!.pending()).length)
     await this.refresh()
     return r
+  }
+  /** Changing level drops the open round but no results. */
+  async setLevel(level: Level) {
+    await this.syncNow()
+    const user = await this.store!.setLevel(level, this.state.corpus!)
+    if (this.state.draft) await this.endSession()
+    this.set({ snapshot: { ...this.state.snapshot!, user } })
+    this.cache()
   }
   async makeTonight() {
     const set = planTonight(this.view(), this.state.corpus!, this.state.todayAttempts, this.now(), (this.state.tonight?.version ?? 0) + 1)

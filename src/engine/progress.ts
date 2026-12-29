@@ -1,3 +1,4 @@
+import { isLesson } from './levels.ts'
 import { displayStatus } from './reducer.ts'
 import type { Corpus, Entry, FacetDisplay, FacetId, Snapshot, WordState } from './types.ts'
 
@@ -26,20 +27,22 @@ export interface ProgressCounts {
   certifiedCurrent: number
   /** Words with a due or failed check. */
   needAttention: number
+  /** Grammar lessons with every question passed. */
+  lessonsDone: number
   facets: Partial<Record<FacetId, Partial<Record<FacetDisplay, number>>>>
 }
 
 export function countProgress(snap: Snapshot, corpus: Corpus, now: number): ProgressCounts {
-  const c: ProgressCounts = { published: corpus.entries.size, introduced: 0, recognised: 0, recalled: 0, certifiedCurrent: 0, needAttention: 0, facets: {} }
+  const c: ProgressCounts = { published: [...corpus.entries.values()].filter((e) => !isLesson(e)).length, lessonsDone: 0, introduced: 0, recognised: 0, recalled: 0, certifiedCurrent: 0, needAttention: 0, facets: {} }
   for (const [id, w] of snap.words) {
     const e = corpus.entries.get(id)
     if (!e) continue
-    c.introduced++
+    if (!isLesson(e)) c.introduced++
     const passed = (f: FacetId) => ['awaiting_delay', 'certified'].includes(displayStatus(w.facets[f], now))
     if (passed('meaning')) c.recognised++
     if (passed('headword')) c.recalled++
     const status = wordStatus(e, w, now)
-    if (status === 'certified') c.certifiedCurrent++
+    if (status === 'certified') { if (isLesson(e)) c.lessonsDone++; else c.certifiedCurrent++ }
     if (status === 'needs_practice' || status === 'review_due') c.needAttention++
     for (const f of e.requiredFacetIds) {
       const row = (c.facets[f] ??= {})

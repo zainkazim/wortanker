@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest'
 import { nouns, verbs } from '../../content/batch-01.ts'
-import { expand, orderedRows, rowHash } from '../../content/expand.ts'
+import { allItems, expand, rowHash, type Place } from '../../content/expand.ts'
 import { parseCsv, toCsv } from '../../scripts/csv.ts'
 import { compare, parseTables } from '../../scripts/factcheck.ts'
 import { validateEntries } from '../../scripts/validate.ts'
+import { isGrammar, isLesson, LEVELS } from '../../src/engine/levels.ts'
 import type { Entry } from '../../src/engine/types.ts'
 
-const all = () => orderedRows().map((r, i) => expand(r, i + 1))
+const all = () => allItems().map((i) => i.entry())
+const at: Place = { level: 'A1', batchId: 1, order: 1, distractorsDe: ['a', 'b', 'c'] }
 const byWord = (w: string) => all().find((e) => e.headword === w)!
 /** Breaks one entry and returns the problems. */
 const broken = (word: string, change: (e: Entry) => void) => {
@@ -16,25 +18,44 @@ const broken = (word: string, change: (e: Entry) => void) => {
 }
 
 describe('pilot list', () => {
-  it('has exactly 100 valid, unique, ordered words', () => {
-    expect(all()).toHaveLength(100)
-    expect(new Set(all().map((e) => e.id)).size).toBe(100)
+  it('has 100 words and 5 lessons in the first stage of every level, all valid and unique', () => {
+    for (const { first } of LEVELS) {
+      const stage = all().filter((e) => e.batchId === first)
+      expect([stage.filter((e) => !isLesson(e)).length, stage.filter(isLesson).length]).toEqual([100, 5])
+    }
+    expect(new Set(all().map((e) => e.id)).size).toBe(420)
     expect(validateEntries(all())).toEqual([])
   })
   it('claims no review and fails the release check', () => {
     expect(all().every((e) => e.review.status === 'pending' && e.publicationStatus === 'draft')).toBe(true)
-    expect(validateEntries(all(), true).filter((p) => p.includes('not approved'))).toHaveLength(100)
+    expect(validateEntries(all(), true).filter((p) => p.includes('not approved'))).toHaveLength(420)
+  })
+  it('FR-105: every stage asks about 60% words and 40% grammar', () => {
+    for (const { first } of LEVELS) {
+      const f = all().filter((e) => e.batchId === first).flatMap((e) => e.requiredFacetIds)
+      const share = f.filter(isGrammar).length / f.length
+      expect(share).toBeGreaterThan(0.37)
+      expect(share).toBeLessThan(0.43)
+    }
+  })
+  it('FR-104: difficulty has reasons, rises inside a stage and from level to level', () => {
+    const mean = (l: Entry[]) => l.reduce((n, e) => n + e.difficulty.points, 0) / l.length
+    const stages = LEVELS.map(({ first }) => all().filter((e) => e.batchId === first && !isLesson(e)))
+    for (const s of stages) expect(mean(s.slice(0, 30))).toBeLessThan(mean(s.slice(-30)))
+    const m = stages.map(mean)
+    expect([...m].sort((a, b) => a - b)).toEqual(m)
+    expect(byWord('vorschlagen').difficulty).toEqual({ points: 5, reasons: ['the er form is irregular', 'the participle is irregular', 'it splits in two'] })
   })
   it('AC12: checks follow what applies to each word', () => {
-    expect(byWord('Eltern').requiredFacetIds).toEqual(['headword', 'meaning'])
-    expect(byWord('Geld').requiredFacetIds).toEqual(['headword', 'meaning', 'article'])
-    expect(byWord('können').requiredFacetIds).toEqual(['headword', 'meaning', 'present_du', 'present_er', 'preteritum'])
+    expect(byWord('Eltern').requiredFacetIds).toEqual(['headword', 'meaning', 'context'])
+    expect(byWord('Geld').requiredFacetIds).toEqual(['headword', 'meaning', 'context', 'article'])
+    expect(byWord('können').requiredFacetIds).toEqual(['headword', 'meaning', 'context', 'present_du', 'present_er', 'preteritum'])
     expect(byWord('aufstehen').forms).toMatchObject({ separable: true, presentDu: 'stehst auf', participle: 'aufgestanden' })
-    expect(byWord('verheiratet').requiredFacetIds).toEqual(['headword', 'meaning'])
+    expect(byWord('verheiratet').requiredFacetIds).toEqual(['headword', 'meaning', 'context'])
     // Impersonal and reflexive verbs are not in batch 1, but the model must carry them.
     const rain = { ...verbs[0]!, de: 'regnen', forms: { presentEr: 'regnet', presentDu: null, participle: 'geregnet', auxiliary: 'haben' as const } }
-    expect(expand(rain, 1).forms.presentDu).toBeNull()
-    expect(expand({ ...verbs[0]!, de: 'sich freuen', forms: { ...verbs[0]!.forms, reflexive: true } }, 1).id).toBe('de-sich-freuen-verb')
+    expect(expand(rain, at).forms.presentDu).toBeNull()
+    expect(expand({ ...verbs[0]!, de: 'sich freuen', forms: { ...verbs[0]!.forms, reflexive: true } }, at).id).toBe('de-sich-freuen-verb')
   })
 })
 
@@ -48,7 +69,7 @@ describe('validator rejects bad content', () => {
     ['one usage prompt', 'mit', (e) => { e.assessment.usage!.pop() }, 'usage'],
     ['no gap', 'Buch', (e) => { e.assessment.cloze.de = 'Ich lese.' }, 'schema'],
     ['duplicate word', 'Buch', (e) => { e.headword = 'Haus' }, 'duplicate word'],
-    ['wrong order', 'Buch', (e) => { e.order = 99 }, 'order'],
+    ['wrong order', 'Buch', (e) => { e.order = 0 }, 'order'],
     ['unknown field', 'Buch', (e) => { (e as unknown as Record<string, unknown>).x = 1 }, 'schema'],
   ])('%s', (_, word, change, message) => expect(broken(word, change)).toContain(message))
 })
@@ -58,11 +79,11 @@ describe('review workflow', () => {
   const fact = { hash: rowHash(row), compared: 2, revision: 7, checkedAt: '2026-12-29', mismatches: [] }
   const review = { hash: rowHash(row), status: 'approved' as const, reviewer: 'R', reviewedAt: '2027-01-02', comment: '', factSource: '' }
   it('approval counts only for the exact text that was reviewed', () => {
-    expect(expand(row, 1, review, fact).review.status).toBe('approved')
-    expect(expand({ ...row, meaning: 'edited' }, 1, review, fact).review.status).toBe('pending')
+    expect(expand(row, at, review, fact).review.status).toBe('approved')
+    expect(expand({ ...row, meaning: 'edited' }, at, review, fact).review.status).toBe('pending')
   })
   it('a word with nothing to compare is not called verified', () => {
-    const role = (f: typeof fact) => expand(row, 1, undefined, f).sources[0]!.role
+    const role = (f: typeof fact) => expand(row, at, undefined, f).sources[0]!.role
     expect(role(fact)).toBe('fact_verification')
     expect(role({ ...fact, compared: 0 })).toBe('reference_only')
   })

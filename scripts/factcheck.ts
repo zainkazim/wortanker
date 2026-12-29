@@ -19,14 +19,16 @@ export function parseTables(wikitext: string): Table[] {
 const values = (t: Table, key: string) =>
   Object.entries(t).filter(([k]) => k === key || new RegExp(`^${key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[ *]?\\d*\\**$`).test(k)).map(([, v]) => v).filter(Boolean)
 
+const page = (row: Row) => row.de.replace(/^sich /, '')
 const wanted = (row: Row) => {
   const f = row.forms
+  const bare = (s?: string | null) => s?.replace(' sich', '')
   const want: [label: string, key: string, value: string | null | undefined][] =
     row.pos === 'noun' ? [
       ['article', 'Genus', f.article ? { der: 'm', die: 'f', das: 'n' }[f.article] : null],
       ['plural', 'Nominativ Plural', f.pluralApplicability === 'plural_only' ? row.de : f.plural],
     ] : row.pos === 'verb' ? [
-      ['du', 'Präsens_du', f.presentDu], ['er', 'Präsens_er, sie, es', f.presentEr], ['past', 'Präteritum_ich', f.preteritum],
+      ['du', 'Präsens_du', f.presentDu], ['er', 'Präsens_er, sie, es', bare(f.presentEr)], ['past', 'Präteritum_ich', bare(f.preteritum)],
       ['participle', 'Partizip II', f.participle], ['auxiliary', 'Hilfsverb', f.auxiliary],
     ] : row.pos === 'adjective' ? [['comparative', 'Komparativ', f.comparative], ['superlative', 'Superlativ', f.superlative]] : []
   return want.filter(([, , v]) => v)
@@ -50,14 +52,14 @@ export async function factCheck(items: { id: string; row: Row; hash: string }[])
   for (let i = 0; i < items.length; i += 50) {
     const part = items.slice(i, i + 50)
     const params = new URLSearchParams({
-      action: 'query', prop: 'revisions', rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2', titles: part.map((x) => x.row.de).join('|'),
+      action: 'query', prop: 'revisions', rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2', titles: part.map((x) => page(x.row)).join('|'),
     })
     const res = await fetch('https://de.wiktionary.org/w/api.php', { method: 'POST', body: params, headers: { 'User-Agent': 'vocabulary-factcheck/1.0' }, signal: AbortSignal.timeout(30_000) })
     if (!res.ok) throw new Error(`Wiktionary answered ${res.status}`)
     const data = await res.json() as { query: { pages: { title: string; revisions?: { revid: number; slots: { main: { content: string } } }[] }[] } }
     const pages = new Map(data.query.pages.map((p) => [p.title, p.revisions?.[0]]))
     for (const { id, row, hash } of part) {
-      const rev = pages.get(row.de)
+      const rev = pages.get(page(row))
       out[id] = { hash, checkedAt, compared: wanted(row).length, revision: rev?.revid ?? 0, mismatches: rev ? compare(row, parseTables(rev.slots.main.content)) : ['page not found'] }
     }
   }

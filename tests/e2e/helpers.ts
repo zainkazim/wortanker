@@ -10,13 +10,13 @@ export const DAY1 = new Date('2026-12-29T09:00:00Z')
 export const later = (hours: number) => new Date(DAY1.getTime() + hours * 3_600_000)
 
 const pick = (word: string, order: number, batchId: number): Entry =>
-  ({ ...expand([...nouns, ...verbs].find((r) => r.de === word)!, order), batchId })
+  expand([...nouns, ...verbs].find((r) => r.de === word)!, { level: 'A1', batchId, order, distractorsDe: ['Lampe', 'Stadt', 'Woche'] })
 /** A tiny two-batch list, so a whole gate cycle fits in one test. */
 export const small: Entry[][] = [[pick('Tür', 1, 1), pick('Eltern', 2, 1)], [pick('Buch', 3, 2)]]
 
 export async function useSmallList(page: Page, plannedBatches = 2) {
   const manifest: Manifest = {
-    corpusVersion: 'e2e-1', policyVersion: POLICY.version, status: 'draft', plannedEntries: 3, plannedBatches, history: ['e2e-1'], changes: [],
+    corpusVersion: 'e2e-1', policyVersion: POLICY.version, status: 'draft', plannedEntries: 3, plannedBatches, levels: [{ level: 'A1', name: 'Harbour', first: 1, last: plannedBatches }], history: ['e2e-1'], changes: [],
     batches: small.map((b, i) => ({ id: i + 1, title: `Test ${i + 1}`, file: `batch-0${i + 1}.json`, entryIds: b.map((e) => e.id) })),
   }
   await page.route('**/content/**', (route) => {
@@ -24,6 +24,17 @@ export async function useSmallList(page: Page, plannedBatches = 2) {
     const body = path.endsWith('current.json') ? { corpusVersion: 'e2e-1' } : path.endsWith('manifest.json') ? manifest : small[Number(path.match(/batch-0(\d)/)![1]) - 1]
     return route.fulfill({ json: body })
   })
+}
+
+/** First visit: reads the plan, picks a level, then opens Today. */
+export async function begin(page: Page, level = 'A1') {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Next' }).click()
+  await page.getByRole('heading', { name: 'How you will learn' }).waitFor()
+  await page.getByRole('button', { name: 'Next' }).click()
+  await page.getByRole('button', { name: `Start at ${level}` }).click()
+  await page.getByRole('heading', { name: 'Your roadmap' }).waitFor()
+  await page.goto('/today')
 }
 
 /** The open question, as the app saved it. */
@@ -53,7 +64,7 @@ export async function finishRound(page: Page) {
   for (let i = 0; i < 60; i++) {
     await page.locator('h1').waitFor()
     if (await page.getByRole('heading', { name: 'Round finished' }).isVisible()) return i
-    if (await page.getByText('New word', { exact: true }).isHidden()) await answer(page, 'right')
+    if (await page.getByText(/^(New word|Grammar lesson)$/).isHidden()) await answer(page, 'right')
     const before = JSON.stringify((await draft(page)).queue.length)
     await page.getByRole('button', { name: 'Continue' }).click()
     await page.waitForFunction((n) => !document.querySelector('.feedback') || document.title.startsWith('Round') || n === '', before)

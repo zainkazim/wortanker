@@ -12,7 +12,7 @@ Nothing here has been done. Each step needs the owner's account and approval. St
    - Google sign-in on Chrome, Edge, Android and iPhone, and return to the page you started from
    - refresh on `/journey` and `/word/...`
    - airplane mode: answer, reconnect, see it sync
-   - two devices: answer on both, open a batch on one
+   - two devices: answer on both, open a stage on one
    - German voice, a screen reader, 200% zoom
    - export, sign out, delete
 8. Run the seven-day pilot.

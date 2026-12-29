@@ -1,4 +1,5 @@
 import { introductionsPaused } from './gate.ts'
+import { activeBatch, isGrammar, isLesson } from './levels.ts'
 import { POLICY } from './policy.ts'
 import { pickTemplate } from './questions.ts'
 import { displayStatus } from './reducer.ts'
@@ -20,7 +21,7 @@ const facetRank = (f: FacetId) => FACET_IDS.indexOf(f)
 /** Studied entries of opened batches, in list order. */
 function* studied(snap: Snapshot, corpus: Corpus): Generator<[Entry, Partial<Record<FacetId, FacetState>>]> {
   for (const b of corpus.manifest.batches) {
-    if (b.id > snap.user.introducedThrough) continue
+    if (!snap.user.opened.includes(b.id)) continue
     for (const id of b.entryIds) {
       const e = corpus.entries.get(id)
       const w = snap.words.get(id)
@@ -32,6 +33,16 @@ function* studied(snap: Snapshot, corpus: Corpus): Generator<[Entry, Partial<Rec
 /** Order by check, then word, so one answer is less likely to give away the next. */
 const spread = <T extends { facetId: FacetId }>(items: T[]): T[] =>
   items.map((v, i) => ({ v, i })).sort((a, b) => facetRank(a.v.facetId) - facetRank(b.v.facetId) || a.i - b.i).map((x) => x.v)
+
+/** Takes the most urgent questions, about 60% words and 40% grammar. If one kind runs short, the other fills up. */
+function mix<T extends { facetId: FacetId }>(items: T[]): T[] {
+  const size = POLICY.roundQuestions
+  if (items.length <= size) return items
+  const grammar = items.filter((i) => isGrammar(i.facetId)).length
+  let g = Math.min(grammar, Math.max(Math.round(size * POLICY.grammarShare), size - (items.length - grammar)))
+  let w = size - g
+  return items.filter((i) => (isGrammar(i.facetId) ? g-- > 0 : w-- > 0))
+}
 
 export function planRound(snap: Snapshot, corpus: Corpus, now: number): RoundItem[] {
   type Q = Extract<RoundItem, { kind: 'question' }>
@@ -49,14 +60,19 @@ export function planRound(snap: Snapshot, corpus: Corpus, now: number): RoundIte
       }
     }
   }
-  const questions = [...spread(due), ...spread(delayed), ...spread(repair), ...spread(learning)].slice(0, POLICY.roundQuestions)
+  const questions = mix([...spread(due), ...spread(delayed), ...spread(repair), ...spread(learning)])
   if (questions.length > 0 || introductionsPaused(snap, corpus, now)) return questions
 
-  const active = corpus.manifest.batches.find((b) => b.id === snap.user.introducedThrough)
-  const fresh = (active?.entryIds ?? [])
+  const waiting = (activeBatch(snap.user, corpus.manifest)?.entryIds ?? [])
     .map((id) => corpus.entries.get(id))
     .filter((e): e is Entry => !!e && e.publicationStatus !== 'suspended' && !snap.words.has(e.id))
-    .slice(0, POLICY.introducePerRound)
+  // Five new words, plus a grammar lesson when one is next.
+  let words = 0
+  const fresh: Entry[] = []
+  for (const e of waiting) {
+    if (!isLesson(e) && ++words > POLICY.introducePerRound) break
+    fresh.push(e)
+  }
   const checks = fresh.flatMap((e) => e.requiredFacetIds.map((facetId): Q => (
     { kind: 'question', entryId: e.id, facetId, templateId: nextTemplate(facetId, undefined), reason: 'new' })))
   return [...fresh.map((e): RoundItem => ({ kind: 'introduce', entryId: e.id })), ...spread(checks)]

@@ -3,10 +3,11 @@ import {
   where, writeBatch, type Firestore, type FirestoreError, type Transaction,
 } from 'firebase/firestore'
 import { getGateState } from '../engine/gate.ts'
+import { activeBatchId, levelOfBatch } from '../engine/levels.ts'
 import { migrateWord, pendingChanges } from '../engine/migrate.ts'
 import { POLICY } from '../engine/policy.ts'
-import type { AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, GateReceipt, SessionRecord, Settings, Snapshot, TonightSet, UserState, WordState } from '../engine/types.ts'
-import { applyAttempt, newUser, openedIds, type CommitResult, type DeleteStage, type ExportData, type GateResult, type ProgressStore } from './store.ts'
+import type { AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, GateReceipt, Level, SessionRecord, Settings, Snapshot, TonightSet, UserState, WordState } from '../engine/types.ts'
+import { applyAttempt, newUser, openedIds, withBatch, withLevel, type CommitResult, type DeleteStage, type ExportData, type GateResult, type ProgressStore } from './store.ts'
 
 type Sub = 'words' | 'attempts' | 'sessions' | 'tonight' | 'gates' | 'reports' | 'meta'
 type UserDoc = UserState & { deleting: boolean }
@@ -97,18 +98,29 @@ export class FirestoreStore implements ProgressStore {
     return this.contended(async (tx, seen): Promise<GateResult> => {
       const user = strip((await tx.get(this.me())).data() as UserDoc)
       seen(user.gateRevision)
-      const snaps = await Promise.all(openedIds(corpus, user.introducedThrough).map((id) => tx.get(this.item('words', id))))
+      const snaps = await Promise.all(openedIds(corpus, user.opened).map((id) => tx.get(this.item('words', id))))
       const words = new Map(snaps.filter((s) => s.exists()).map((s) => [s.id, toWord(s.data()!)]))
       const at = this.now()
       const state = getGateState({ user, words }, corpus, at, pending)
       if (state.kind !== 'unlockable') return { ok: false, blockers: state.kind === 'locked' ? state.blockers : [] }
       const receipt: GateReceipt = {
         id: `batch-${state.nextBatch}`, corpusVersion: corpus.manifest.corpusVersion, policyVersion: POLICY.version,
-        previousBatch: user.introducedThrough, nextBatch: state.nextBatch, revision: user.gateRevision + 1, evaluatedAt: at,
+        previousBatch: activeBatchId(user, corpus.manifest)!, nextBatch: state.nextBatch, revision: user.gateRevision + 1, evaluatedAt: at,
       }
       tx.set(this.item('gates', receipt.id), receipt)
-      tx.update(this.me(), { introducedThrough: state.nextBatch, gateRevision: receipt.revision })
+      const { level, opened, gateRevision } = withBatch(user, state.nextBatch, levelOfBatch(corpus.manifest, state.nextBatch).level)
+      tx.update(this.me(), { level, opened, gateRevision })
       return { ok: true, receipt }
+    })
+  }
+
+  setLevel(level: Level, corpus: Corpus): Promise<UserState> {
+    return this.contended(async (tx, seen) => {
+      const user = strip((await tx.get(this.me())).data() as UserDoc)
+      seen(user.gateRevision)
+      const next = withLevel(user, level, corpus)
+      tx.update(this.me(), { level: next.level, opened: next.opened, gateRevision: next.gateRevision })
+      return next
     })
   }
 
@@ -129,7 +141,7 @@ export class FirestoreStore implements ProgressStore {
     // Last, so an interrupted migration runs again.
     await runTransaction(this.db, async (tx) => {
       const u = (await tx.get(this.me())).data() as UserDoc
-      tx.update(this.me(), { corpusVersion: to, gateRevision: u.gateRevision + 1 })
+      tx.update(this.me(), { corpusVersion: to, policyVersion: POLICY.version, gateRevision: u.gateRevision + 1 })
     })
     return changed
   }

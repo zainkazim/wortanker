@@ -21,16 +21,16 @@ export function Progress() {
   return (
     <Page title="Progress">
       <p className="muted">Each number is a different view of the same words, so do not add them up. Only confirmed answers count.{pending.length > 0 && ` ${plural(pending.length, 'answer')} waiting for sync.`}</p>
-      {rejected > 0 && <p className="notice">{plural(rejected, 'answer')} could not be accepted because the batch was locked. {rejected === 1 ? 'It is' : 'They are'} kept in your export.</p>}
+      {rejected > 0 && <p className="notice">{plural(rejected, 'answer')} could not be accepted because the stage was not open. {rejected === 1 ? 'It is' : 'They are'} kept in your export.</p>}
       <section className="grid">
         {([[c.introduced, `of ${c.published} words studied`], [c.recognised, 'meanings recognised'], [c.recalled, 'German words recalled'],
-          [c.certifiedCurrent, 'words fully passed, none due'], [c.needAttention, 'words due or failed']] as const).map(([n, l]) => <div key={l} className="card stat"><strong>{n}</strong><span>{l}</span></div>)}
+          [c.certifiedCurrent, 'words finished, none due'], [c.lessonsDone, 'grammar lessons finished'], [c.needAttention, 'words or lessons to review']] as const).map(([n, l]) => <div key={l} className="card stat"><strong>{n}</strong><span>{l}</span></div>)}
       </section>
       <section className="card">
-        <h2>By check</h2>
-        <div className="scroll" tabIndex={0} role="region" aria-label="Checks by status">
+        <h2>By type of question</h2>
+        <div className="scroll" tabIndex={0} role="region" aria-label="Questions by status">
           <table className="heat">
-            <thead><tr><th scope="col">Check</th>{COLUMNS.map((s) => <th key={s} scope="col">{STATUS[s].label}</th>)}</tr></thead>
+            <thead><tr><th scope="col">Question</th>{COLUMNS.map((s) => <th key={s} scope="col">{STATUS[s].label}</th>)}</tr></thead>
             <tbody>{FACET_IDS.filter((f) => c.facets[f]).map((f) => <tr key={f}><th scope="row">{FACET_LABEL[f]}</th>{COLUMNS.map((s) => <td key={s} className={c.facets[f]![s] ? `status-${s}` : ''}>{c.facets[f]![s] ?? 0}</td>)}</tr>)}</tbody>
           </table>
         </div>

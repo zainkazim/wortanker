@@ -1,10 +1,12 @@
 import { useEffect } from 'react'
 import { useNavigate, useParams } from 'react-router'
 import { useApp, useNow } from '../app/context.tsx'
+import { stageNo } from '../engine/levels.ts'
 import { displayStatus } from '../engine/reducer.ts'
 import { eligibleAt } from '../engine/time.ts'
 import type { Entry } from '../engine/types.ts'
 import { Explanation, German, Page, ReportProblem, Sources, Speak, Status } from '../ui/components.tsx'
+import { Difficulty } from '../ui/plan.tsx'
 import { FACET_LABEL, formatDate, formatDateTime, POS_LABEL } from '../ui/labels.ts'
 
 const GOVERNS = { accusative: 'accusative', dative: 'dative', two_way: 'accusative (where to?) or dative (where?)', genitive: 'genitive' }
@@ -25,6 +27,17 @@ export function FormTable({ entry: { forms: f, headword, partOfSpeech } }: { ent
   return <table className="forms"><tbody>{rows.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td lang={/plural only|no ordinary|accusative|dative|genitive/.test(v) ? undefined : 'de'}>{v}</td></tr>)}</tbody></table>
 }
 
+export function LessonText({ entry }: { entry: Entry }) {
+  return (
+    <>
+      <p className="meaning">{entry.explanation.summaryEn}</p>
+      <ul>{entry.lesson!.points.map((p) => <li key={p}>{p}</li>)}</ul>
+      <h3>Examples</h3>
+      <ul className="plain checks">{entry.lesson!.examples.map(([de, en]) => <li key={de}><German>{de}</German><br /><span className="muted">{en}</span></li>)}</ul>
+    </>
+  )
+}
+
 export function Word() {
   const { app, corpus, snapshot } = useApp()
   const { id } = useParams()
@@ -35,24 +48,25 @@ export function Word() {
   if (!entry) return <Page title="Word not found"><button onClick={() => navigate('/dictionary')}>Open dictionary</button></Page>
 
   const word = snapshot!.words.get(entry.id)
-  const locked = entry.batchId > snapshot!.user.introducedThrough
+  const locked = !snapshot!.user.opened.includes(entry.batchId)
   const related = [...corpus!.entries.values()].filter((e) => e.id !== entry.id && e.partOfSpeech === entry.partOfSpeech && e.explanation.summaryEn === entry.explanation.summaryEn).slice(0, 5)
   return (
     <Page title={`${entry.forms.article ? `${entry.forms.article} ` : ''}${entry.headword}`}>
       <button className="quiet" onClick={() => navigate(-1)}>← Back</button>
-      {locked && <p className="notice">This word is in batch {entry.batchId}, which is still locked. You can read it, but it does not count towards your journey yet.</p>}
-      {entry.publicationStatus === 'suspended' && <p className="notice">Content repair pending. Checks for this word are paused.</p>}
+      {locked && <p className="notice">This is from {entry.level}, stage {stageNo(corpus!.manifest, entry.batchId)}, which you have not opened yet. You can read it now and learn it when you get there.</p>}
+      {entry.publicationStatus === 'suspended' && <p className="notice">We are correcting this word. Questions for this word are paused.</p>}
       <section className="card">
-        <p className="eyebrow">{POS_LABEL[entry.partOfSpeech]} · {entry.level} · batch {entry.batchId}</p>
-        {entry.senses.map((s) => (
+        <p className="eyebrow">{POS_LABEL[entry.partOfSpeech]} · {entry.level} · stage {stageNo(corpus!.manifest, entry.batchId)}</p>
+        {!entry.lesson && <p><Difficulty entry={entry} why /></p>}
+        {entry.lesson ? <LessonText entry={entry} /> : entry.senses.map((s) => (
           <div key={s.id}><p className="meaning">{s.meaningEn}</p><p><German>{s.exampleDe}</German><br /><span className="muted">{s.exampleEn}</span></p></div>
         ))}
-        <Speak text={`${entry.forms.article ?? ''} ${entry.headword}. ${entry.senses[0]!.exampleDe}`} label="Listen" />
+        {!entry.lesson && <Speak text={`${entry.forms.article ?? ''} ${entry.headword}. ${entry.senses[0]!.exampleDe}`} label="Listen" />}
         <FormTable entry={entry} />
         <Explanation entry={entry} />
       </section>
       <section className="card">
-        <h2>Required checks</h2>
+        <h2>What you need to get right</h2>
         <ul className="plain checks">
           {entry.requiredFacetIds.map((f) => {
             const s = word?.facets[f]

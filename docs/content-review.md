@@ -11,7 +11,7 @@ The words were drafted with AI. The app labels them as drafts until a qualified 
    - `fact_source_url`: already filled where forms were compared; needed for the other 10 words
    - `comment`: what to change
 4. `npm run content:import-review content/review-sheet.csv` reads the decisions. Incomplete rows are listed and skipped.
-5. Fix rejected words in `content/batch-01.ts`. Any edit cancels that word's approval, so make a new sheet for it.
+5. Fix rejected words in `content/batch-01.ts` (A1), `content/stages.ts` (A2 to B2) or `content/grammar.ts`. Any edit cancels that word's approval, so make a new sheet for it.
 6. When all are approved, set `status: 'published'` and a new `corpusVersion` in `content/config.ts`, add the version to `history`, and run `npm run build:release`.
 
 ## Correcting a published word

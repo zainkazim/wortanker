@@ -35,6 +35,7 @@ export function Settings() {
   const [note, setNote] = useState('')
   const [leaving, setLeaving] = useState(false)
   const s = snapshot!.user.settings
+  const s0 = snapshot!.user.level
   const save = (patch: Partial<typeof s>) => app.saveSettings({ ...s, ...patch }).then(() => setNote('Saved.'), () => setNote('Not saved. Check your connection and try again.'))
   const download = async () => {
     try {
@@ -52,6 +53,10 @@ export function Settings() {
   return (
     <Page title="Settings">
       <p role="status">{note}</p>
+      <section className="card">
+        <h2>Level</h2>
+        <p>{s0 ? `You are on ${s0}.` : 'You have not chosen a level yet.'} Change it on your <Link to="/journey">roadmap</Link>, or read <Link to="/guide">how it works</Link>.</p>
+      </section>
       <section className="card">
         <h2>Study</h2>
         <label>Daily target in minutes

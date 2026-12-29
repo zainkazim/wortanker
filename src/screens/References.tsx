@@ -1,5 +1,6 @@
 import { Link } from 'react-router'
 import { useApp } from '../app/context.tsx'
+import { isLesson } from '../engine/levels.ts'
 import { Page, Sources } from '../ui/components.tsx'
 
 const PROVIDERS: [string, string, string][] = [
@@ -12,7 +13,8 @@ const PROVIDERS: [string, string, string][] = [
 
 export function References() {
   const { corpus } = useApp()
-  const entries = [...corpus!.entries.values()]
+  const all = [...corpus!.entries.values()]
+  const entries = all.filter((e) => !isLesson(e))
   const checked = entries.filter((e) => e.sources.some((s) => s.role === 'fact_verification')).length
   const reviewed = entries.filter((e) => e.review.status === 'approved').length
   return (
@@ -21,6 +23,7 @@ export function References() {
         <h2>About this word list</h2>
         <p>Version {corpus!.manifest.corpusVersion}. Meanings, examples and explanations were written for this app.</p>
         <p>{checked} of {entries.length} words have forms compared with a source. {reviewed} of {entries.length} have been approved by a language reviewer.</p>
+        <p>The {all.length - entries.length} grammar lessons were written for this app and also wait for review.</p>
         <p>No publisher or exam provider listed here endorses this app.</p>
       </section>
       <section className="card">

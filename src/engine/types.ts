@@ -1,11 +1,12 @@
 export const FACET_IDS = [
-  'headword', 'meaning', 'article', 'plural', 'present_du', 'present_er',
+  'headword', 'meaning', 'context', 'article', 'plural', 'present_du', 'present_er',
   'participle', 'auxiliary', 'preteritum', 'comparative', 'superlative', 'usage',
+  'rule_1', 'rule_2', 'rule_3', 'rule_4',
 ] as const
 export type FacetId = (typeof FACET_IDS)[number]
 
-export type PartOfSpeech = 'noun' | 'verb' | 'adjective' | 'adverb' | 'preposition' | 'conjunction' | 'pronoun' | 'other'
-export type Level = 'A1' | 'A2' | 'B1'
+export type PartOfSpeech = 'noun' | 'verb' | 'adjective' | 'adverb' | 'preposition' | 'conjunction' | 'pronoun' | 'other' | 'grammar'
+export type Level = 'A1' | 'A2' | 'B1' | 'B2'
 export type PublicationStatus = 'draft' | 'reviewed' | 'published' | 'suspended'
 
 export interface Sense { id: string; meaningEn: string; exampleDe: string; exampleEn: string }
@@ -33,11 +34,15 @@ export interface Assessment {
   acceptedDe: string[]
   acceptedEn: string[]
   distractorsEn: string[]
+  /** Wrong German words for the sentence choice. */
+  distractorsDe: string[]
   /** The gap takes the headword in dictionary form. */
   cloze: Cloze
   acceptedForms?: Partial<Record<FacetId, string[]>>
   usage?: Cloze[]
 }
+/** Grammar lesson. Four things to get right, each with two sentences. */
+export interface Lesson { points: string[]; examples: [de: string, en: string][]; tests: [Cloze, Cloze][] }
 export interface Source {
   id: string; title: string; url: string; locator?: string
   role: 'fact_verification' | 'rule_justification' | 'licensed_text' | 'audio' | 'reference_only'
@@ -55,6 +60,9 @@ export interface Entry {
   senses: Sense[]
   forms: Forms
   requiredFacetIds: FacetId[]
+  /** 1 (easy) to 10 (hard), with the reasons. */
+  difficulty: { points: number; reasons: string[] }
+  lesson?: Lesson
   explanation: { summaryEn: string; scope: string; exceptions: string }
   assessment: Assessment
   sources: Source[]
@@ -70,6 +78,7 @@ export interface Manifest {
   status: 'draft' | 'published'
   plannedEntries: number
   plannedBatches: number
+  levels: { level: Level; name: string; first: number; last: number }[]
   batches: BatchInfo[]
   /** Every released version, oldest first. */
   history: string[]
@@ -126,8 +135,10 @@ export interface ConfirmedAttempt extends AttemptEvent { confirmedAt: number }
 
 export interface Settings { sessionMinutes: number; sound: boolean; reduceMotion: boolean }
 export interface UserState {
-  /** Highest batch opened. Never decreases. */
-  introducedThrough: number
+  /** Null until the learner has chosen where to start. */
+  level: Level | null
+  /** Every batch opened so far, in order. Never shrinks. */
+  opened: number[]
   corpusVersion: string
   policyVersion: string
   gateRevision: number
