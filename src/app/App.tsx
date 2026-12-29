@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
-import { BrowserRouter, Link, Navigate, NavLink, Outlet, Route, Routes } from 'react-router'
+import { BrowserRouter, Link, Navigate, NavLink, Outlet, Route, Routes, useLocation } from 'react-router'
 import { Dictionary } from '../screens/Dictionary.tsx'
+import { Guide } from '../screens/Guide.tsx'
 import { Journey } from '../screens/Journey.tsx'
 import { Login } from '../screens/Login.tsx'
 import { Practice } from '../screens/Practice.tsx'
@@ -9,6 +10,7 @@ import { References } from '../screens/References.tsx'
 import { DeleteButton, Settings } from '../screens/Settings.tsx'
 import { Today } from '../screens/Today.tsx'
 import { Tonight } from '../screens/Tonight.tsx'
+import { Welcome } from '../screens/Welcome.tsx'
 import { Word } from '../screens/Word.tsx'
 import { formatDateTime, plural } from '../ui/labels.ts'
 import { useApp } from './context.tsx'
@@ -21,7 +23,7 @@ function SyncLine() {
   if (pending.length === 0 && sync !== 'waiting') return <span className="muted small">Synced</span>
   return (
     <span className="small">
-      {pending.length ? `${plural(pending.length, 'answer')} saved on this device. Advancement waits for sync.` : 'Offline.'}
+      {pending.length ? `${plural(pending.length, 'answer')} saved on this device. They count once they are synced.` : 'Offline.'}
       {lastSyncAt && ` Last sync ${formatDateTime(lastSyncAt)}.`} <button className="quiet" onClick={() => void app.syncNow()}>Retry</button>
     </span>
   )
@@ -30,6 +32,8 @@ function SyncLine() {
 function Shell() {
   const { app, corpus, snapshot } = useApp()
   useStudyTimer()
+  // Study needs a starting level; reading and settings do not.
+  const choosing = !snapshot!.user.level && /^\/(today|journey|practice|progress|tonight)/.test(useLocation().pathname)
   useEffect(() => {
     const visible = () => { if (document.visibilityState === 'visible') void app.onVisible(); else void app.saveSession() }
     const online = () => void app.syncNow()
@@ -42,15 +46,15 @@ function Shell() {
     <div className={snapshot!.user.settings.reduceMotion ? 'app still' : 'app'}>
       <a href="#main" className="skip">Skip to content</a>
       <header>
-        <Link to="/today" className="brand"><img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="28" height="28" /> Wortanker</Link>
+        <Link to="/journey" className="brand"><img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="28" height="28" /> Wortanker</Link>
         <SyncLine />
         <Link to="/settings">Settings</Link>
       </header>
       {corpus!.manifest.status === 'draft' && <p className="draft">Draft word list: not yet checked by a German-language reviewer.</p>}
       <UpdatePrompt />
-      <main id="main"><Outlet /></main>
+      <main id="main">{choosing ? <Welcome /> : <Outlet />}</main>
       <nav aria-label="Main">
-        <NavLink to="/today">Today</NavLink><NavLink to="/dictionary">Dictionary</NavLink><NavLink to="/journey">Journey</NavLink><NavLink to="/progress">Progress</NavLink>
+        <NavLink to="/journey">Roadmap</NavLink><NavLink to="/today">Today</NavLink><NavLink to="/dictionary">Dictionary</NavLink><NavLink to="/progress">Progress</NavLink>
       </nav>
     </div>
   )
@@ -74,8 +78,9 @@ export function App() {
           <Route path="/progress" element={<Progress />} />
           <Route path="/tonight" element={<Tonight />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/guide" element={<Guide />} />
           <Route path="/references" element={<References />} />
-          <Route path="*" element={<Navigate to="/today" replace />} />
+          <Route path="*" element={<Navigate to="/journey" replace />} />
         </Route>
       </Routes>
     </BrowserRouter>

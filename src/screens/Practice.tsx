@@ -5,8 +5,9 @@ import type { ActiveQuestion } from '../app/controller.ts'
 import { eligibleAt } from '../engine/time.ts'
 import type { Entry } from '../engine/types.ts'
 import { Dialog, Explanation, German, Page, ReportProblem, Sources, Speak } from '../ui/components.tsx'
+import { Difficulty } from '../ui/plan.tsx'
 import { FACET_LABEL, formatDate, formatDateTime } from '../ui/labels.ts'
-import { FormTable } from './Word.tsx'
+import { FormTable, LessonText } from './Word.tsx'
 
 export function Practice() {
   const { app, corpus, draft } = useApp()
@@ -24,7 +25,7 @@ export function Practice() {
       <Page title="Round finished">
         <section className="card">
           <p>{draft.done} answers in this round. {draft.session.correct} of {draft.session.answered} correct without help in this session.</p>
-          <p>A correct answer today is a first pass. Each check still needs a second pass on another day.</p>
+          <p>A correct answer counts once today. You will get these words again on another day, and then they are finished.</p>
           <div className="row">
             {more && <button className="primary" onClick={() => void app.startRound('today')}>Next round</button>}
             <button onClick={() => { void app.endSession(); navigate('/today') }}>End session</button>
@@ -49,6 +50,15 @@ export function Practice() {
 function StudyCard({ entry }: { entry: Entry }) {
   const { app } = useApp()
   const sense = entry.senses[0]!
+  if (entry.lesson) return (
+    <section className="card" aria-label="Grammar lesson">
+      <p className="eyebrow">Grammar lesson</p>
+      <p className="word lessontitle">{entry.headword}</p>
+      <LessonText entry={entry} />
+      <p className="muted small">Exception: {entry.explanation.exceptions}</p>
+      <button className="primary big" autoFocus onClick={() => void app.continue()}>Continue</button>
+    </section>
+  )
   return (
     <section className="card" aria-label="New word">
       <p className="eyebrow">New word</p>
@@ -58,6 +68,7 @@ function StudyCard({ entry }: { entry: Entry }) {
       <FormTable entry={entry} />
       <p><German>{sense.exampleDe}</German><br /><span className="muted">{sense.exampleEn}</span></p>
       <p>{entry.explanation.summaryEn}</p>
+      <p><Difficulty entry={entry} why /></p>
       <button className="primary big" autoFocus onClick={() => void app.continue()}>Continue</button>
     </section>
   )
@@ -118,12 +129,12 @@ function QuestionCard({ active, entry }: { active: ActiveQuestion; entry: Entry 
 }
 
 /** A grammar note does not explain a forgotten word; an example does. */
-const WORD_RECALL = new Set(['headword', 'meaning'])
+const WORD_RECALL = new Set(['headword', 'meaning', 'context'])
 
 const NOTE = {
   capitalisation: 'Check the capital letter. German nouns start with one.',
   umlaut: 'Almost. Use ä, ö, ü or ß instead of ae, oe, ue or ss.',
-  wrong_article_ignored: 'The article was not part of this check.',
+  wrong_article_ignored: 'The article was not part of this question.',
   empty: null,
 } as const
 
@@ -132,13 +143,13 @@ function FeedbackText({ active: { question: q, feedback, assistance }, entry }: 
   const revealed = assistance.includes('reveal')
   const title = revealed ? 'Answer shown' : f.outcome === 'correct' ? 'Correct' : f.outcome === 'near_miss' ? 'Not yet: spelling' : 'Not yet'
   let result: string
-  if (f.after === 'needs_practice') result = 'This check needs practice. It will come back with a different prompt.'
+  if (f.after === 'needs_practice') result = 'This needs practice. It will come back with a different question.'
   else if (f.practiceOnly) result = 'Practice only. It will come back later in this round.'
-  else if (f.after === 'certified' && f.before === 'awaiting_delay') result = `Check passed on two separate days. Next review ${formatDate(f.state.dueAt!)}.`
+  else if (f.after === 'certified' && f.before === 'awaiting_delay') result = `Finished: right on two different days. Next review ${formatDate(f.state.dueAt!)}.`
   else if (f.after === 'certified' && f.before === 'review_due') result = `Review passed. Next review ${formatDate(f.state.dueAt!)}.`
-  else if (f.after === 'certified') result = 'Already passed. The review date stays the same.'
-  else if (f.before === 'awaiting_delay') result = 'Good practice. The delayed check is still to come.'
-  else result = `First pass. The delayed check opens ${formatDateTime(eligibleAt(f.state.firstPass!.at))}.`
+  else if (f.after === 'certified') result = 'Already finished. The review date stays the same.'
+  else if (f.before === 'awaiting_delay') result = 'Good practice. This question still comes back on another day.'
+  else result = `Right once. The app asks again from ${formatDateTime(eligibleAt(f.state.firstPass!.at))}.`
   return (
     <div className={`feedback ${f.outcome === 'correct' && !revealed ? 'good' : 'bad'}`}>
       <h2>{title}</h2>
@@ -163,13 +174,13 @@ function FeedbackActions({ active: { question: q }, entry }: { active: ActiveQue
       <div className="row">
         <button className="primary" autoFocus onClick={() => void app.continue()}>Continue</button>
         <button onClick={() => setWhy(true)}>Why?</button>
-        <Speak text={entry.headword} label="Listen" quiet />
+        {!entry.lesson && <Speak text={entry.headword} label="Listen" quiet />}
       </div>
       <Dialog title={`Why? ${entry.headword}`} open={why} onClose={() => setWhy(false)}>
         <Explanation entry={entry} />
         <p><German>{sense.exampleDe}</German><br /><span className="muted">{sense.exampleEn}</span></p>
         <h3>Sources</h3><Sources entry={entry} />
-        <div className="row"><button onClick={() => setWhy(false)}>Close</button><Link to={`/word/${entry.id}`}>Open word page</Link></div>
+        <div className="row"><button onClick={() => setWhy(false)}>Close</button><Link to={`/word/${entry.id}`}>Open the full page</Link></div>
       </Dialog>
       <ReportProblem entryId={entry.id} facetId={q.facetId} templateId={q.templateId} />
     </>

@@ -33,5 +33,16 @@ export const RULES = {
   negation_kein: rule('Kein negates a noun with ein or no article, and takes the endings of ein.', 'Nouns with ein or no article.', 'With der, die, das or mein, use nicht.'),
   verb_last: rule('After weil the conjugated verb goes to the end.', 'Subordinate clauses with weil, dass, wenn, ob.', 'After denn the word order does not change.'),
   gern: rule('Gern with a verb means that you like doing it. It usually follows the verb.', 'Activities: Ich lese gern.', 'For liking a person or thing, use mögen.'),
+  heit_fem: rule('Nouns ending in -heit, -keit, -schaft, -ion or -tät are feminine, with plural -en.', 'Nouns formed with one of these endings.', 'Many have no plural because they name an idea.'),
+  verb_noun: rule('A verb used as a noun is neuter and written with a capital letter.', 'Das Verhalten, das Vertrauen, das Essen.', 'Most have no plural; das Unternehmen has the plural die Unternehmen.'),
+  inseparable_any: rule('The first part never separates, and the participle has no extra ge-.', 'Prefixes be-, emp-, ent-, er-, ge-, ver-, zer-, and often über-, unter-, wider-.', 'The rest of the participle may still be irregular: verlieren, verloren.'),
+  reflexive: rule('This verb needs sich, and sich changes with the person: ich … mich, du … dich, er … sich.', 'Verbs learned together with sich.', 'The Perfekt always uses haben.'),
+  sein_fact: rule('The Perfekt uses sein. Learn this with the verb.', 'A small group: bleiben, passieren, gelingen, scheitern.', 'Most verbs without movement or change use haben.'),
+  dative_like: rule('The person who likes it is in the dative: Das Geschenk gefällt mir.', 'Gefallen and a limited group of verbs, such as helfen and danken.', 'The thing that is liked is the subject, so the verb agrees with it.'),
+  adj_base: rule('After sein the adjective has no ending. Before a noun it takes one: ein pünktlicher Zug.', 'All ordinary adjectives.', 'Without an ending the word can also describe a verb: Er kommt pünktlich.'),
+  adverb_first: rule('When this word starts the sentence, the verb comes right after it.', 'Adverbs that link sentences: deshalb, trotzdem, außerdem, dennoch.', 'In the middle of the sentence the word order does not change.'),
+  adverb_fixed: rule('This word never changes its form. It stands next to the part it describes.', 'A fact about this word.', 'It does not change the position of the verb.'),
+  verb_last_any: rule('This word starts a subordinate clause, so the conjugated verb goes to the end.', 'Dass, obwohl, damit, sobald, sofern, indem and similar words.', 'If the clause comes first, the main verb follows straight after the comma.'),
+  prep_genitive: rule('This preposition takes the genitive: des (with -s on the noun) or der.', 'Während, trotz, wegen, aufgrund, hinsichtlich.', 'In conversation people often use the dative after wegen and trotz.'),
 } satisfies Record<string, Rule>
 export type RuleKey = keyof typeof RULES

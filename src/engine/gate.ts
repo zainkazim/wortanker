@@ -1,3 +1,4 @@
+import { activeBatchId, inCurrentLevel } from './levels.ts'
 import { displayStatus } from './reducer.ts'
 import { eligibleAt } from './time.ts'
 import type { Corpus, FacetDisplay, FacetId, Snapshot } from './types.ts'
@@ -17,9 +18,12 @@ export function getGateBlockers(snap: Snapshot, corpus: Corpus, now: number, pen
     out.push({ type: 'version_mismatch', expected: manifest.corpusVersion, found: snap.user.corpusVersion })
   }
   // Every opened batch counts, so an older word that is due or failed blocks too.
+  // After a change of level, words never started in the other level do not.
   for (const batch of manifest.batches) {
-    if (batch.id > snap.user.introducedThrough) continue
+    if (!snap.user.opened.includes(batch.id)) continue
+    const current = inCurrentLevel(snap.user, manifest, batch.id)
     for (const entryId of batch.entryIds) {
+      if (!current && !snap.words.has(entryId)) continue
       const entry = entries.get(entryId)
       if (!entry || entry.publicationStatus === 'suspended') {
         out.push({ type: 'content_repair', entryId, batchId: batch.id })
@@ -46,15 +50,18 @@ export type GateState =
   | { kind: 'all_passed' }
 
 export function getGateState(snap: Snapshot, corpus: Corpus, now: number, pending: number): GateState {
+  const active = activeBatchId(snap.user, corpus.manifest)
+  if (active === null) return { kind: 'waiting_for_content' }
   const blockers = getGateBlockers(snap, corpus, now, pending)
   if (blockers.length > 0) return { kind: 'locked', blockers }
-  const next = snap.user.introducedThrough + 1
+  const next = active + 1
   if (corpus.manifest.batches.some((b) => b.id === next)) return { kind: 'unlockable', nextBatch: next }
   return next > corpus.manifest.plannedBatches ? { kind: 'all_passed' } : { kind: 'waiting_for_content' }
 }
 
 /** Older batches with something to act on pause new words. A check still waiting for its delay does not. */
 export function introductionsPaused(snap: Snapshot, corpus: Corpus, now: number): boolean {
+  const active = activeBatchId(snap.user, corpus.manifest)
   return getGateBlockers(snap, corpus, now, 0).some((b) =>
-    b.type === 'facet' && b.batchId < snap.user.introducedThrough && (b.availableAt === null || b.availableAt <= now))
+    b.type === 'facet' && b.batchId !== active && (b.availableAt === null || b.availableAt <= now))
 }

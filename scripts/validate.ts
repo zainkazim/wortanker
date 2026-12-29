@@ -5,7 +5,8 @@ import { CONTENT } from '../content/config.ts'
 import { evaluate } from '../src/engine/evaluate.ts'
 import { cleanEnglish } from '../src/engine/normalise.ts'
 import { buildQuestion, templatesFor } from '../src/engine/questions.ts'
-import type { Entry } from '../src/engine/types.ts'
+import { levelOfBatch } from '../src/engine/levels.ts'
+import type { Entry, Manifest } from '../src/engine/types.ts'
 
 const ajv = new Ajv2020({ allErrors: true, strict: false })
 addFormats.default(ajv)
@@ -16,7 +17,9 @@ export function validateEntries(entries: Entry[], release = false): string[] {
   const out: string[] = []
   const ids = new Set<string>()
   const words = new Set<string>()
-  entries.forEach((e, i) => {
+  const clues = new Map<string, string>()
+  let order = 0
+  entries.forEach((e) => {
     const bad = (m: string) => out.push(`${e.id}: ${m}`)
     if (!check(e)) for (const err of check.errors ?? []) bad(`schema ${err.instancePath} ${err.message}`)
     if (ids.has(e.id)) bad('duplicate ID')
@@ -24,12 +27,21 @@ export function validateEntries(entries: Entry[], release = false): string[] {
     const key = `${e.headword}|${e.partOfSpeech}`
     if (words.has(key)) bad('duplicate word and type')
     words.add(key)
-    if (e.order !== i + 1) bad(`order ${e.order}, expected ${i + 1}`)
-    if (e.batchId !== Math.ceil(e.order / CONTENT.batchSize)) bad('wrong batch for its order')
+    if (levelOfBatch({ levels: CONTENT.levels } as Manifest, e.batchId)?.level !== e.level) bad('stage does not belong to its level')
+    if (e.partOfSpeech !== 'grammar') {
+      if (e.order <= order) bad(`order ${e.order} does not follow ${order}`)
+      order = e.order
+      if (e.batchId !== Math.ceil(e.order / CONTENT.batchSize)) bad('wrong batch for its order')
+      // The same English prompt for two words would mark a right answer wrong.
+      const clue = `${e.assessment.clueEn}|${e.partOfSpeech}`
+      if (clues.has(clue)) bad(`same English prompt as ${clues.get(clue)}`)
+      clues.set(clue, e.id)
+      if (new Set(e.assessment.distractorsDe).size !== 3) bad('needs three wrong German words')
+    } else if (e.lesson?.tests.length !== 4) bad('a lesson needs four tests')
 
     const f = e.forms
     const req = new Set(e.requiredFacetIds)
-    if (!req.has('headword') || !req.has('meaning')) bad('headword and meaning are always required')
+    if (e.partOfSpeech !== 'grammar' && (!req.has('headword') || !req.has('meaning'))) bad('headword and meaning are always required')
     if (e.partOfSpeech === 'noun') {
       if (!f.pluralApplicability) bad('plural applicability missing')
       if (f.pluralApplicability === 'ordinary' ? !f.plural : !!f.plural) bad('plural does not match its applicability')
@@ -39,7 +51,9 @@ export function validateEntries(entries: Entry[], release = false): string[] {
     if (e.partOfSpeech === 'verb') {
       const pairs = { presentDu: 'present_du', presentEr: 'present_er', participle: 'participle', auxiliary: 'auxiliary' } as const
       for (const [form, facet] of Object.entries(pairs)) {
-        if (!!f[form as keyof typeof pairs] !== req.has(facet)) bad(`${facet} check does not match its form`)
+        const has = !!f[form as keyof typeof pairs]
+        // Predictable present forms are taught in a lesson, so they may be left out here.
+        if (facet.startsWith('present') ? req.has(facet) && !has : has !== req.has(facet)) bad(`${facet} check does not match its form`)
       }
     }
     if (['adverb', 'preposition', 'conjunction', 'pronoun', 'other'].includes(e.partOfSpeech) && !req.has('usage')) bad('usage check missing')
@@ -64,6 +78,6 @@ export function validateEntries(entries: Entry[], release = false): string[] {
     }
   })
   if (release && CONTENT.status !== 'published') out.push('content/config.ts: status is not "published"')
-  if (release && entries.length % CONTENT.batchSize !== 0) out.push(`last batch is incomplete: ${entries.length} entries`)
+  if (release && ids.size && words.size && entries.filter((e) => e.partOfSpeech !== 'grammar').length % CONTENT.batchSize !== 0) out.push('a stage is incomplete')
   return out
 }

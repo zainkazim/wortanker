@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
       includeAssets: ['logo.svg'],
       manifest: {
         name: 'Wortanker', short_name: 'Wortanker', description: 'German words that stay.',
-        theme_color: '#0B6B63', background_color: '#F7F5EF', display: 'standalone', start_url: `${base}today`, scope: base, lang: 'en',
+        theme_color: '#0B6B63', background_color: '#F7F5EF', display: 'standalone', start_url: `${base}journey`, scope: base, lang: 'en',
         icons: [{ src: `${base}logo.svg`, sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
       },
       workbox: {

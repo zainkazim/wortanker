@@ -19,6 +19,7 @@ beforeEach(async () => {
   await env.clearFirestore()
   await env.withSecurityRulesDisabled((c) => setDoc(doc(c.firestore() as unknown as Firestore, 'allowlist/owner'), {}))
 })
+const begin = async (s: FirestoreStore) => { await s.load(corpus); await s.setLevel('A1', corpus) }
 /** Writes a check state directly, to stand in for earlier days. */
 const seed = (state: Partial<FacetState>) => env.withSecurityRulesDisabled((c) =>
   setDoc(doc(c.firestore() as unknown as Firestore, 'users/owner/words/de-a0'), {
@@ -39,14 +40,14 @@ describe('AC18: access', () => {
     await assertFails(setDoc(doc(dbFor('owner'), 'content/x'), {}))
   })
   it('saved answers cannot be changed or removed', async () => {
-    const s = storeFor(); await s.load(corpus)
+    const s = storeFor(); await begin(s)
     const e = attempt(); await s.commitAttempt(e)
     const ref = doc(dbFor('owner'), `users/owner/attempts/${e.eventId}`)
     await assertFails(updateDoc(ref, { outcome: 'wrong' }))
     await assertFails(deleteDoc(ref))
   })
   it('refuses oversized, malformed and wrongly timed answers', async () => {
-    const s = storeFor(); await s.load(corpus)
+    const s = storeFor(); await begin(s)
     await assertFails(s.commitAttempt(attempt({ answer: 'x'.repeat(201) })))
     await assertFails(s.commitAttempt(attempt({ outcome: 'great' as never })))
     await assertFails(s.commitAttempt({ ...attempt(), extra: 1 } as never))
@@ -54,33 +55,36 @@ describe('AC18: access', () => {
     await assertFails(setDoc(doc(dbFor('owner'), `users/owner/attempts/${e.eventId}`), { ...e, confirmedAt: Date.now() - 24 * H, committedAtServer: serverTimestamp() }))
   })
   it('batches cannot be skipped, opened without a receipt, or closed', async () => {
-    await storeFor().load(corpus)
+    await begin(storeFor())
     const me = doc(dbFor('owner'), 'users/owner')
-    await assertFails(updateDoc(me, { introducedThrough: 2 }))
-    await assertFails(updateDoc(me, { introducedThrough: 5 }))
-    await assertFails(updateDoc(me, { introducedThrough: 0 }))
+    await assertFails(updateDoc(me, { opened: [1, 2] }))
+    await assertFails(updateDoc(me, { opened: [1, 5] }))
+    await assertFails(updateDoc(me, { opened: [1, 7, 14] })) // one at a time
+    await assertFails(updateDoc(me, { opened: [] }))
+    await assertFails(updateDoc(me, { level: 'C2' }))
+    await assertSucceeds(updateDoc(me, { level: 'A2', opened: [1, 7] })) // any level may be started
     await assertSucceeds(updateDoc(me, { 'settings.sessionMinutes': 30 }))
   })
 })
 
 describe('transactions', () => {
   it('AC14: a repeated event is applied once', async () => {
-    const s = storeFor(); await s.load(corpus)
+    const s = storeFor(); await begin(s)
     const e = attempt()
     expect((await s.commitAttempt(e)).duplicate).toBe(false)
-    expect(await s.commitAttempt(e)).toMatchObject({ duplicate: true, gateRevision: 1 })
+    expect(await s.commitAttempt(e)).toMatchObject({ duplicate: true, gateRevision: 2 })
   })
   it('AC15: two devices on one word lose nothing', async () => {
     const [a, b] = [storeFor(), storeFor()]
-    await a.load(corpus); await b.load(corpus)
+    await begin(a); await b.load(corpus)
     const es = Array.from({ length: 6 }, (_, i) => attempt({ outcome: 'wrong', seq: i }))
     await Promise.all(es.map((e, i) => (i % 2 ? a : b).commitAttempt(e)))
     const snap = await a.load(corpus)
-    expect(snap.user.gateRevision).toBe(6)
+    expect(snap.user.gateRevision).toBe(7)
     expect(snap.words.get('de-a0')).toMatchObject({ revision: 6, facets: { article: { errorCount: 6 } } })
   })
   it('certifies after the delay; the server refuses it earlier even if the client is wrong', async () => {
-    const s = storeFor(); await s.load(corpus)
+    const s = storeFor(); await begin(s)
     await seed(waiting(48))
     expect((await s.commitAttempt(attempt())).word.facets.article!.status).toBe('certified')
     await seed(waiting(2))
@@ -91,13 +95,13 @@ describe('transactions', () => {
   })
   it('AC10/AC17: two devices at the gate open one batch; a failed review stops it', async () => {
     const [a, b] = [storeFor(), storeFor()]
-    await a.load(corpus); await b.load(corpus)
+    await begin(a); await b.load(corpus)
     await seed({ dueAt: Date.now() - H })
     expect(await a.confirmGate(corpus, 0)).toMatchObject({ ok: false, blockers: [{ status: 'review_due' }] })
     await seed({ dueAt: Date.now() + 48 * H })
     const r = await Promise.all([a.confirmGate(corpus, 0), b.confirmGate(corpus, 0)])
     expect(r.filter((x) => x.ok)).toHaveLength(1)
-    expect((await a.load(corpus)).user.introducedThrough).toBe(2)
+    expect((await a.load(corpus)).user.opened).toEqual([1, 2])
   })
 })
 
@@ -113,7 +117,7 @@ it('AC20: with no connection every save fails instead of hanging', async () => {
 
 describe('own data', () => {
   it('AC22: export is complete; AC21: migration resets the affected check', async () => {
-    const s = storeFor(); await s.load(corpus)
+    const s = storeFor(); await begin(s)
     await s.commitAttempt(attempt())
     await s.saveSession({ id: 's1', startedAt: 1, endedAt: null, activeMs: 5, answered: 1, correct: 1 })
     const d = await s.exportAll()
@@ -123,7 +127,7 @@ describe('own data', () => {
     expect((await s.load(next)).words.get('de-a0')!.facets.article!.status).toBe('needs_practice')
   })
   it('AC19: an interrupted deletion freezes writes, reports its stage and can finish', async () => {
-    const s = storeFor(); await s.load(corpus)
+    const s = storeFor(); await begin(s)
     await s.commitAttempt(attempt())
     const stages: string[] = []
     await expect(s.deleteAll((x) => { stages.push(x); if (x === 'words') throw new Error('cut off') })).rejects.toThrow('cut off')

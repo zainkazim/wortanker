@@ -36,10 +36,20 @@ describe('today', () => {
   it('AC11: never plans words from a locked batch', () => {
     expect(planRound(snapshotOf(b1), corpus, T0)).toEqual([])
   })
+  it('FR-105: a full round is 60% word questions and 40% grammar; one kind fills in when the other is short', () => {
+    const snap = snapshotOf(b1.slice(0, 40))
+    for (const w of snap.words.values()) for (const f of Object.values(w.facets)) f.dueAt = T0 - 1
+    const grammar = (r: RoundItem[]) => questions(r).filter((q) => !['headword', 'meaning', 'context'].includes(q.facetId)).length
+    const r = planRound(snap, corpus, T0)
+    expect([questions(r).length, grammar(r)]).toEqual([20, 8])
+    for (const w of snap.words.values()) { w.facets.headword!.dueAt = T0 + H; w.facets.meaning!.dueAt = T0 + H }
+    const only = planRound(snap, corpus, T0)
+    expect([questions(only).length, grammar(only)]).toEqual([20, 20])
+  })
   it('retries a miss after other questions with another prompt', () => {
     const q = questions(planRound(snapshotOf([]), corpus, T0))
     const next = requeue(q.slice(1), q[0]!)
-    expect(next[3]).toMatchObject({ entryId: q[0]!.entryId, facetId: 'headword', templateId: 'headword.from-sentence' })
+    expect(next[3]).toMatchObject({ entryId: q[0]!.entryId, facetId: 'headword', templateId: 'headword.from-meaning' })
   })
 })
 

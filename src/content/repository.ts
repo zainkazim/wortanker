@@ -1,4 +1,5 @@
 import { cleanEnglish, searchKeys } from '../engine/normalise.ts'
+import { bandOf, type Band } from '../engine/levels.ts'
 import type { Corpus, Entry, Level, Manifest, PartOfSpeech } from '../engine/types.ts'
 
 export async function loadCorpus(root = '/', fetcher: typeof fetch = fetch): Promise<Corpus> {
@@ -14,12 +15,12 @@ export async function loadCorpus(root = '/', fetcher: typeof fetch = fetch): Pro
   return { manifest, entries: new Map(files.flat().map((e) => [e.id, e])) }
 }
 
-export interface Filters { pos?: PartOfSpeech; level?: Level }
+export interface Filters { pos?: PartOfSpeech; level?: Level; band?: Band }
 interface Indexed { entry: Entry; de: string[]; en: string[] }
 
 /** In-memory index; built once per word list. */
 export function createSearch(entries: Iterable<Entry>) {
-  const index: Indexed[] = [...entries].map((entry) => ({
+  const index: Indexed[] = [...entries].filter((e) => e.partOfSpeech !== 'grammar').map((entry) => ({
     entry,
     de: [entry.headword, entry.forms.plural, entry.forms.participle, entry.forms.presentEr].filter((x): x is string => !!x).flatMap(searchKeys),
     en: entry.senses.flatMap((s) => s.meaningEn.split(/[;,]/)).concat(entry.assessment.acceptedEn).map(cleanEnglish),
@@ -32,6 +33,7 @@ export function createSearch(entries: Iterable<Entry>) {
     const scored: { entry: Entry; score: number }[] = []
     for (const i of index) {
       if (filters.pos && i.entry.partOfSpeech !== filters.pos) continue
+      if (filters.band && bandOf(i.entry.difficulty.points) !== filters.band) continue
       if (filters.level && i.entry.level !== filters.level) continue
       if (!en) { scored.push({ entry: i.entry, score: 0 }); continue }
       const rank = (values: string[], q: string) =>

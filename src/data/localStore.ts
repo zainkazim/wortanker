@@ -1,9 +1,10 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import { getGateState } from '../engine/gate.ts'
+import { activeBatchId, levelOfBatch, upgradeUser } from '../engine/levels.ts'
 import { migrateWord, pendingChanges } from '../engine/migrate.ts'
 import { POLICY } from '../engine/policy.ts'
-import type { AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, GateReceipt, SessionRecord, Settings, Snapshot, TonightSet, UserState, WordState } from '../engine/types.ts'
-import { applyAttempt, newUser, type CommitResult, type DeleteStage, type ExportData, type GateResult, type ProgressStore } from './store.ts'
+import type { AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, GateReceipt, Level, SessionRecord, Settings, Snapshot, TonightSet, UserState, WordState } from '../engine/types.ts'
+import { applyAttempt, newUser, withBatch, withLevel, type CommitResult, type DeleteStage, type ExportData, type GateResult, type ProgressStore } from './store.ts'
 
 interface Schema extends DBSchema {
   user: { key: string; value: UserState }
@@ -43,6 +44,7 @@ export class LocalStore implements ProgressStore {
     const tx = this.db.transaction(['user', 'words'], 'readwrite')
     let user = await tx.objectStore('user').get(ME)
     if (!user) await tx.objectStore('user').put(user = newUser(corpus), ME)
+    else if (!user.opened) await tx.objectStore('user').put(user = upgradeUser(user), ME)
     const words = await tx.objectStore('words').getAll()
     await tx.done
     return { user, words: new Map(words.map((w) => [w.entryId, w])) }
@@ -79,12 +81,20 @@ export class LocalStore implements ProgressStore {
     if (state.kind !== 'unlockable') { await tx.done; return { ok: false, blockers: state.kind === 'locked' ? state.blockers : [] } }
     const receipt: GateReceipt = {
       id: `batch-${state.nextBatch}`, corpusVersion: corpus.manifest.corpusVersion, policyVersion: POLICY.version,
-      previousBatch: user.introducedThrough, nextBatch: state.nextBatch, revision: user.gateRevision + 1, evaluatedAt: at,
+      previousBatch: activeBatchId(user, corpus.manifest)!, nextBatch: state.nextBatch, revision: user.gateRevision + 1, evaluatedAt: at,
     }
     tx.objectStore('gates').add(receipt)
-    tx.objectStore('user').put({ ...user, introducedThrough: state.nextBatch, gateRevision: receipt.revision }, ME)
+    tx.objectStore('user').put(withBatch(user, state.nextBatch, levelOfBatch(corpus.manifest, state.nextBatch).level), ME)
     await tx.done
     return { ok: true, receipt }
+  }
+
+  async setLevel(level: Level, corpus: Corpus): Promise<UserState> {
+    const tx = this.db.transaction('user', 'readwrite')
+    const user = withLevel((await tx.store.get(ME))!, level, corpus)
+    await tx.store.put(user, ME)
+    await tx.done
+    return user
   }
 
   async migrate(corpus: Corpus): Promise<number> {
@@ -98,7 +108,7 @@ export class LocalStore implements ProgressStore {
         const next = migrateWord(w, changes, to, this.clock())
         if (next) { tx.objectStore('words').put(next); changed++ }
       }
-      tx.objectStore('user').put({ ...user, corpusVersion: to, gateRevision: user.gateRevision + 1 }, ME)
+      tx.objectStore('user').put({ ...user, corpusVersion: to, policyVersion: POLICY.version, gateRevision: user.gateRevision + 1 }, ME)
     }
     await tx.done
     return changed

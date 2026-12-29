@@ -1,11 +1,4 @@
 {
-  "de-name-noun": {
-    "hash": "f1b966dcd2b4ce75",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10855756,
-    "mismatches": []
-  },
   "de-frau-noun": {
     "hash": "29a20e5fee750841",
     "checkedAt": "2026-12-29",
@@ -13,74 +6,11 @@
     "revision": 10852306,
     "mismatches": []
   },
-  "de-mann-noun": {
-    "hash": "ae9d69139d93cbf6",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10864921,
-    "mismatches": []
-  },
-  "de-kind-noun": {
-    "hash": "71d644f023b64d27",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10856114,
-    "mismatches": []
-  },
-  "de-vater-noun": {
-    "hash": "37eb02901b777b3c",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10849791,
-    "mismatches": []
-  },
-  "de-sein-verb": {
-    "hash": "fc67e5d7432c6baf",
+  "de-wohnen-verb": {
+    "hash": "2089bcf7cb153243",
     "checkedAt": "2026-12-29",
     "compared": 5,
-    "revision": 10498950,
-    "mismatches": []
-  },
-  "de-haben-verb": {
-    "hash": "57e5f83f1563a3e7",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10702789,
-    "mismatches": []
-  },
-  "de-werden-verb": {
-    "hash": "94cc50424829863b",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10827099,
-    "mismatches": []
-  },
-  "de-gut-adjective": {
-    "hash": "1f64066b31fc4da0",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10828801,
-    "mismatches": []
-  },
-  "de-mit-preposition": {
-    "hash": "a88cc97a1214ddf3",
-    "checkedAt": "2026-12-29",
-    "compared": 0,
-    "revision": 10714764,
-    "mismatches": []
-  },
-  "de-mutter-noun": {
-    "hash": "dc309cc4b938c54d",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10808468,
-    "mismatches": []
-  },
-  "de-bruder-noun": {
-    "hash": "6e6e075aa0fd8099",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10849199,
+    "revision": 10814091,
     "mismatches": []
   },
   "de-schwester-noun": {
@@ -90,6 +20,13 @@
     "revision": 10629723,
     "mismatches": []
   },
+  "de-gut-adjective": {
+    "hash": "1f64066b31fc4da0",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10828801,
+    "mismatches": []
+  },
   "de-eltern-noun": {
     "hash": "b0f11159be810526",
     "checkedAt": "2026-12-29",
@@ -97,39 +34,11 @@
     "revision": 10850962,
     "mismatches": []
   },
-  "de-sohn-noun": {
-    "hash": "24c0b2a13337c180",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10580848,
-    "mismatches": []
-  },
-  "de-heissen-verb": {
-    "hash": "904b24cad34e29b4",
+  "de-leben-verb": {
+    "hash": "f04636b7bd96a3c9",
     "checkedAt": "2026-12-29",
     "compared": 5,
-    "revision": 10533324,
-    "mismatches": []
-  },
-  "de-kommen-verb": {
-    "hash": "65072c62cc0de783",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10848439,
-    "mismatches": []
-  },
-  "de-gehen-verb": {
-    "hash": "3dfc3cc8c27c0bfa",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10849576,
-    "mismatches": []
-  },
-  "de-neu-adjective": {
-    "hash": "c7ccfeb045c9184d",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10852076,
+    "revision": 10649237,
     "mismatches": []
   },
   "de-kein-pronoun": {
@@ -139,18 +48,18 @@
     "revision": 10758806,
     "mismatches": []
   },
-  "de-tochter-noun": {
-    "hash": "15a81aef71e238d7",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10629869,
-    "mismatches": []
-  },
   "de-familie-noun": {
     "hash": "06728ae69a4261cf",
     "checkedAt": "2026-12-29",
     "compared": 2,
     "revision": 10712356,
+    "mismatches": []
+  },
+  "de-arbeiten-verb": {
+    "hash": "ce56f63872ae4454",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10145351,
     "mismatches": []
   },
   "de-freund-noun": {
@@ -167,53 +76,25 @@
     "revision": 10658085,
     "mismatches": []
   },
+  "de-lernen-verb": {
+    "hash": "1bf2442a5d828313",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10497386,
+    "mismatches": []
+  },
+  "de-neu-adjective": {
+    "hash": "c7ccfeb045c9184d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10852076,
+    "mismatches": []
+  },
   "de-leute-noun": {
     "hash": "120e0468d38d7072",
     "checkedAt": "2026-12-29",
     "compared": 1,
     "revision": 10672988,
-    "mismatches": []
-  },
-  "de-wohnen-verb": {
-    "hash": "2089bcf7cb153243",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10814091,
-    "mismatches": []
-  },
-  "de-leben-verb": {
-    "hash": "f04636b7bd96a3c9",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10649237,
-    "mismatches": []
-  },
-  "de-arbeiten-verb": {
-    "hash": "ce56f63872ae4454",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10145351,
-    "mismatches": []
-  },
-  "de-alt-adjective": {
-    "hash": "9c3309cbbdb0ae36",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10845553,
-    "mismatches": []
-  },
-  "de-aus-preposition": {
-    "hash": "c3ba61f6326ceffb",
-    "checkedAt": "2026-12-29",
-    "compared": 0,
-    "revision": 10220597,
-    "mismatches": []
-  },
-  "de-mensch-noun": {
-    "hash": "7a738347fcef7f4d",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10759171,
     "mismatches": []
   },
   "de-lehrer-noun": {
@@ -223,102 +104,18 @@
     "revision": 10863688,
     "mismatches": []
   },
-  "de-lehrerin-noun": {
-    "hash": "6ca70ee08892e777",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10830356,
-    "mismatches": []
-  },
-  "de-student-noun": {
-    "hash": "0ebb770ca10d1266",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10682112,
-    "mismatches": []
-  },
-  "de-arzt-noun": {
-    "hash": "3d504e83866f6ea8",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10844675,
-    "mismatches": []
-  },
-  "de-lernen-verb": {
-    "hash": "1bf2442a5d828313",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10497386,
-    "mismatches": []
-  },
-  "de-sprechen-verb": {
-    "hash": "3cd64aa4c020ba94",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10437839,
-    "mismatches": []
-  },
-  "de-verstehen-verb": {
-    "hash": "c53b586744be4ba9",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10685060,
-    "mismatches": []
-  },
-  "de-jung-adjective": {
-    "hash": "7e832586ade6c8f2",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10855081,
-    "mismatches": []
-  },
-  "de-nicht-adverb": {
-    "hash": "5b0114386dd2e358",
-    "checkedAt": "2026-12-29",
-    "compared": 0,
-    "revision": 10563897,
-    "mismatches": []
-  },
-  "de-beruf-noun": {
-    "hash": "3b055a979fb1ff73",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10848423,
-    "mismatches": []
-  },
-  "de-arbeit-noun": {
-    "hash": "59b8391121f23782",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10807693,
-    "mismatches": []
-  },
-  "de-sprache-noun": {
-    "hash": "bf3baa5f926aa850",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10831016,
-    "mismatches": []
-  },
-  "de-land-noun": {
-    "hash": "710310d491742c33",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10861837,
-    "mismatches": []
-  },
-  "de-stadt-noun": {
-    "hash": "20015dcd12f88435",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10807548,
-    "mismatches": []
-  },
   "de-machen-verb": {
     "hash": "a9b51b516a1f3058",
     "checkedAt": "2026-12-29",
     "compared": 5,
     "revision": 10793084,
+    "mismatches": []
+  },
+  "de-lehrerin-noun": {
+    "hash": "6ca70ee08892e777",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10830356,
     "mismatches": []
   },
   "de-sagen-verb": {
@@ -328,81 +125,18 @@
     "revision": 10214415,
     "mismatches": []
   },
-  "de-fragen-verb": {
-    "hash": "af5ac038bf982d4a",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10824447,
-    "mismatches": []
-  },
-  "de-gross-adjective": {
-    "hash": "1cc7ff185024ef7c",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10825069,
-    "mismatches": []
-  },
-  "de-fuer-preposition": {
-    "hash": "f74c98d905bfdcce",
+  "de-nicht-adverb": {
+    "hash": "5b0114386dd2e358",
     "checkedAt": "2026-12-29",
     "compared": 0,
-    "revision": 10500775,
+    "revision": 10563897,
     "mismatches": []
   },
-  "de-strasse-noun": {
-    "hash": "896b88eb41e1f5cb",
+  "de-sprache-noun": {
+    "hash": "bf3baa5f926aa850",
     "checkedAt": "2026-12-29",
     "compared": 2,
-    "revision": 10847376,
-    "mismatches": []
-  },
-  "de-adresse-noun": {
-    "hash": "a408906b4c1f8bd8",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10845066,
-    "mismatches": []
-  },
-  "de-nummer-noun": {
-    "hash": "e46318bcabb19f4d",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10629355,
-    "mismatches": []
-  },
-  "de-telefon-noun": {
-    "hash": "4b86d6a5fd1d6a58",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10861935,
-    "mismatches": []
-  },
-  "de-haus-noun": {
-    "hash": "a13cb38e00817e3b",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10828345,
-    "mismatches": []
-  },
-  "de-antworten-verb": {
-    "hash": "7065291091c8454e",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10151666,
-    "mismatches": []
-  },
-  "de-lesen-verb": {
-    "hash": "172ace76e53abc5e",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10702640,
-    "mismatches": []
-  },
-  "de-schreiben-verb": {
-    "hash": "bca82e21672663f3",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10825906,
+    "revision": 10831016,
     "mismatches": []
   },
   "de-klein-adjective": {
@@ -412,11 +146,25 @@
     "revision": 10858652,
     "mismatches": []
   },
-  "de-gern-adverb": {
-    "hash": "8363186226c73642",
+  "de-strasse-noun": {
+    "hash": "896b88eb41e1f5cb",
     "checkedAt": "2026-12-29",
-    "compared": 0,
-    "revision": 10691553,
+    "compared": 2,
+    "revision": 10847376,
+    "mismatches": []
+  },
+  "de-fragen-verb": {
+    "hash": "af5ac038bf982d4a",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10824447,
+    "mismatches": []
+  },
+  "de-adresse-noun": {
+    "hash": "a408906b4c1f8bd8",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10845066,
     "mismatches": []
   },
   "de-wohnung-noun": {
@@ -426,11 +174,11 @@
     "revision": 10856235,
     "mismatches": []
   },
-  "de-zimmer-noun": {
-    "hash": "1bf1ef6cb9e82cc1",
+  "de-antworten-verb": {
+    "hash": "7065291091c8454e",
     "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10703392,
+    "compared": 5,
+    "revision": 10151666,
     "mismatches": []
   },
   "de-tag-noun": {
@@ -440,20 +188,6 @@
     "revision": 10861956,
     "mismatches": []
   },
-  "de-woche-noun": {
-    "hash": "e47ad7b134a15844",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10666361,
-    "mismatches": []
-  },
-  "de-monat-noun": {
-    "hash": "381aaf19bc3cae03",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10731668,
-    "mismatches": []
-  },
   "de-hoeren-verb": {
     "hash": "bbdf64c46471aaf5",
     "checkedAt": "2026-12-29",
@@ -461,18 +195,11 @@
     "revision": 10845254,
     "mismatches": []
   },
-  "de-sehen-verb": {
-    "hash": "bec801d8053ced9b",
+  "de-woche-noun": {
+    "hash": "e47ad7b134a15844",
     "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10791127,
-    "mismatches": []
-  },
-  "de-finden-verb": {
-    "hash": "606e1d4a98516e65",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10635989,
+    "compared": 2,
+    "revision": 10666361,
     "mismatches": []
   },
   "de-schoen-adjective": {
@@ -482,32 +209,25 @@
     "revision": 10818902,
     "mismatches": []
   },
-  "de-in-preposition": {
-    "hash": "2f076417007941a3",
+  "de-monat-noun": {
+    "hash": "381aaf19bc3cae03",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10731668,
+    "mismatches": []
+  },
+  "de-gern-adverb": {
+    "hash": "8363186226c73642",
     "checkedAt": "2026-12-29",
     "compared": 0,
-    "revision": 10854743,
+    "revision": 10691553,
     "mismatches": []
   },
-  "de-jahr-noun": {
-    "hash": "be3b5da817243f7f",
+  "de-brauchen-verb": {
+    "hash": "7f621acc9a26fa90",
     "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10855549,
-    "mismatches": []
-  },
-  "de-uhr-noun": {
-    "hash": "2b8e017084646338",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10811570,
-    "mismatches": []
-  },
-  "de-zeit-noun": {
-    "hash": "0bafb0e233788a63",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10840895,
+    "compared": 5,
+    "revision": 10850306,
     "mismatches": []
   },
   "de-morgen-noun": {
@@ -524,39 +244,11 @@
     "revision": 10844498,
     "mismatches": []
   },
-  "de-brauchen-verb": {
-    "hash": "7f621acc9a26fa90",
+  "de-haben-verb": {
+    "hash": "57e5f83f1563a3e7",
     "checkedAt": "2026-12-29",
     "compared": 5,
-    "revision": 10850306,
-    "mismatches": []
-  },
-  "de-geben-verb": {
-    "hash": "8d1972850773b297",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10852609,
-    "mismatches": []
-  },
-  "de-nehmen-verb": {
-    "hash": "7b13214cd47bd226",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10623967,
-    "mismatches": []
-  },
-  "de-schlecht-adjective": {
-    "hash": "ed8db651aec8cded",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10462270,
-    "mismatches": []
-  },
-  "de-weil-conjunction": {
-    "hash": "1e2fde9c2a0505f3",
-    "checkedAt": "2026-12-29",
-    "compared": 0,
-    "revision": 10630281,
+    "revision": 10702789,
     "mismatches": []
   },
   "de-frage-noun": {
@@ -566,67 +258,18 @@
     "revision": 10852291,
     "mismatches": []
   },
-  "de-antwort-noun": {
-    "hash": "7abc02b0729e4a7f",
+  "de-schlecht-adjective": {
+    "hash": "ed8db651aec8cded",
     "checkedAt": "2026-12-29",
     "compared": 2,
-    "revision": 10155818,
+    "revision": 10462270,
     "mismatches": []
   },
-  "de-wort-noun": {
-    "hash": "6a3f5a5d97afe66a",
+  "de-heissen-verb": {
+    "hash": "904b24cad34e29b4",
     "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10802169,
-    "mismatches": []
-  },
-  "de-buch-noun": {
-    "hash": "8bfdfbd90ded261e",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10848723,
-    "mismatches": []
-  },
-  "de-kurs-noun": {
-    "hash": "64f47f305e22ba77",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10809818,
-    "mismatches": []
-  },
-  "de-koennen-verb": {
-    "hash": "a7df8b6223a8f581",
-    "checkedAt": "2026-12-29",
-    "compared": 3,
-    "revision": 10850843,
-    "mismatches": []
-  },
-  "de-muessen-verb": {
-    "hash": "c35653be000e71b5",
-    "checkedAt": "2026-12-29",
-    "compared": 3,
-    "revision": 10735295,
-    "mismatches": []
-  },
-  "de-wollen-verb": {
-    "hash": "09500e06351bb839",
-    "checkedAt": "2026-12-29",
-    "compared": 3,
-    "revision": 10699504,
-    "mismatches": []
-  },
-  "de-muede-adjective": {
-    "hash": "38b6f8d97efa1202",
-    "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10637952,
-    "mismatches": []
-  },
-  "de-richtig-adjective": {
-    "hash": "b0ea602524bbd9c0",
-    "checkedAt": "2026-12-29",
-    "compared": 0,
-    "revision": 10532995,
+    "compared": 5,
+    "revision": 10533324,
     "mismatches": []
   },
   "de-schule-noun": {
@@ -643,6 +286,13 @@
     "revision": 10852843,
     "mismatches": []
   },
+  "de-verstehen-verb": {
+    "hash": "c53b586744be4ba9",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10685060,
+    "mismatches": []
+  },
   "de-geburtstag-noun": {
     "hash": "1648e15c663c149a",
     "checkedAt": "2026-12-29",
@@ -650,39 +300,74 @@
     "revision": 10851596,
     "mismatches": []
   },
-  "de-tisch-noun": {
-    "hash": "1e640ba86fd4883e",
+  "de-mit-preposition": {
+    "hash": "a88cc97a1214ddf3",
     "checkedAt": "2026-12-29",
-    "compared": 2,
-    "revision": 10765537,
+    "compared": 0,
+    "revision": 10714764,
     "mismatches": []
   },
-  "de-tuer-noun": {
-    "hash": "b8cab7813d9b353a",
+  "de-mann-noun": {
+    "hash": "ae9d69139d93cbf6",
     "checkedAt": "2026-12-29",
     "compared": 2,
-    "revision": 10703655,
+    "revision": 10864921,
     "mismatches": []
   },
-  "de-moegen-verb": {
-    "hash": "24a823728f2cc4a5",
+  "de-schreiben-verb": {
+    "hash": "bca82e21672663f3",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10825906,
+    "mismatches": []
+  },
+  "de-muede-adjective": {
+    "hash": "38b6f8d97efa1202",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10637952,
+    "mismatches": []
+  },
+  "de-kind-noun": {
+    "hash": "71d644f023b64d27",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10856114,
+    "mismatches": []
+  },
+  "de-finden-verb": {
+    "hash": "606e1d4a98516e65",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10635989,
+    "mismatches": []
+  },
+  "de-vater-noun": {
+    "hash": "37eb02901b777b3c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10849791,
+    "mismatches": []
+  },
+  "de-mutter-noun": {
+    "hash": "dc309cc4b938c54d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10808468,
+    "mismatches": []
+  },
+  "de-koennen-verb": {
+    "hash": "a7df8b6223a8f581",
     "checkedAt": "2026-12-29",
     "compared": 3,
-    "revision": 10864294,
+    "revision": 10850843,
     "mismatches": []
   },
-  "de-aufstehen-verb": {
-    "hash": "e9fa2a57e08b6f03",
+  "de-bruder-noun": {
+    "hash": "6e6e075aa0fd8099",
     "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10801989,
-    "mismatches": []
-  },
-  "de-helfen-verb": {
-    "hash": "2cf666e64e1a9d1d",
-    "checkedAt": "2026-12-29",
-    "compared": 5,
-    "revision": 10630148,
+    "compared": 2,
+    "revision": 10849199,
     "mismatches": []
   },
   "de-wichtig-adjective": {
@@ -692,11 +377,2426 @@
     "revision": 10845479,
     "mismatches": []
   },
+  "de-sohn-noun": {
+    "hash": "24c0b2a13337c180",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10580848,
+    "mismatches": []
+  },
+  "de-muessen-verb": {
+    "hash": "c35653be000e71b5",
+    "checkedAt": "2026-12-29",
+    "compared": 3,
+    "revision": 10735295,
+    "mismatches": []
+  },
+  "de-aus-preposition": {
+    "hash": "c3ba61f6326ceffb",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10220597,
+    "mismatches": []
+  },
+  "de-tochter-noun": {
+    "hash": "15a81aef71e238d7",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10629869,
+    "mismatches": []
+  },
+  "de-moegen-verb": {
+    "hash": "24a823728f2cc4a5",
+    "checkedAt": "2026-12-29",
+    "compared": 3,
+    "revision": 10864294,
+    "mismatches": []
+  },
+  "de-arzt-noun": {
+    "hash": "3d504e83866f6ea8",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10844675,
+    "mismatches": []
+  },
+  "de-beruf-noun": {
+    "hash": "3b055a979fb1ff73",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10848423,
+    "mismatches": []
+  },
+  "de-kommen-verb": {
+    "hash": "65072c62cc0de783",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10848439,
+    "mismatches": []
+  },
+  "de-richtig-adjective": {
+    "hash": "b0ea602524bbd9c0",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10532995,
+    "mismatches": []
+  },
+  "de-arbeit-noun": {
+    "hash": "59b8391121f23782",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10807693,
+    "mismatches": []
+  },
+  "de-nummer-noun": {
+    "hash": "e46318bcabb19f4d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10629355,
+    "mismatches": []
+  },
+  "de-gehen-verb": {
+    "hash": "3dfc3cc8c27c0bfa",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10849576,
+    "mismatches": []
+  },
+  "de-telefon-noun": {
+    "hash": "4b86d6a5fd1d6a58",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10861935,
+    "mismatches": []
+  },
+  "de-sprechen-verb": {
+    "hash": "3cd64aa4c020ba94",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10437839,
+    "mismatches": []
+  },
+  "de-fuer-preposition": {
+    "hash": "f74c98d905bfdcce",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10500775,
+    "mismatches": []
+  },
+  "de-zimmer-noun": {
+    "hash": "1bf1ef6cb9e82cc1",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10703392,
+    "mismatches": []
+  },
   "de-verheiratet-adjective": {
     "hash": "2b4ff671a0b6becc",
     "checkedAt": "2026-12-29",
     "compared": 0,
     "revision": 10010511,
+    "mismatches": []
+  },
+  "de-jahr-noun": {
+    "hash": "be3b5da817243f7f",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10855549,
+    "mismatches": []
+  },
+  "de-lesen-verb": {
+    "hash": "172ace76e53abc5e",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10702640,
+    "mismatches": []
+  },
+  "de-uhr-noun": {
+    "hash": "2b8e017084646338",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10811570,
+    "mismatches": []
+  },
+  "de-zeit-noun": {
+    "hash": "0bafb0e233788a63",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10840895,
+    "mismatches": []
+  },
+  "de-sehen-verb": {
+    "hash": "bec801d8053ced9b",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10791127,
+    "mismatches": []
+  },
+  "de-antwort-noun": {
+    "hash": "7abc02b0729e4a7f",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10155818,
+    "mismatches": []
+  },
+  "de-geben-verb": {
+    "hash": "8d1972850773b297",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10852609,
+    "mismatches": []
+  },
+  "de-kurs-noun": {
+    "hash": "64f47f305e22ba77",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10809818,
+    "mismatches": []
+  },
+  "de-alt-adjective": {
+    "hash": "9c3309cbbdb0ae36",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10845553,
+    "mismatches": []
+  },
+  "de-tisch-noun": {
+    "hash": "1e640ba86fd4883e",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10765537,
+    "mismatches": []
+  },
+  "de-in-preposition": {
+    "hash": "2f076417007941a3",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10854743,
+    "mismatches": []
+  },
+  "de-nehmen-verb": {
+    "hash": "7b13214cd47bd226",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10623967,
+    "mismatches": []
+  },
+  "de-tuer-noun": {
+    "hash": "b8cab7813d9b353a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10703655,
+    "mismatches": []
+  },
+  "de-name-noun": {
+    "hash": "f1b966dcd2b4ce75",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10855756,
+    "mismatches": []
+  },
+  "de-wollen-verb": {
+    "hash": "09500e06351bb839",
+    "checkedAt": "2026-12-29",
+    "compared": 3,
+    "revision": 10699504,
+    "mismatches": []
+  },
+  "de-mensch-noun": {
+    "hash": "7a738347fcef7f4d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10759171,
+    "mismatches": []
+  },
+  "de-jung-adjective": {
+    "hash": "7e832586ade6c8f2",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10855081,
+    "mismatches": []
+  },
+  "de-helfen-verb": {
+    "hash": "2cf666e64e1a9d1d",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10630148,
+    "mismatches": []
+  },
+  "de-student-noun": {
+    "hash": "0ebb770ca10d1266",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10682112,
+    "mismatches": []
+  },
+  "de-land-noun": {
+    "hash": "710310d491742c33",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10861837,
+    "mismatches": []
+  },
+  "de-sein-verb": {
+    "hash": "fc67e5d7432c6baf",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10498950,
+    "mismatches": []
+  },
+  "de-stadt-noun": {
+    "hash": "20015dcd12f88435",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10807548,
+    "mismatches": []
+  },
+  "de-weil-conjunction": {
+    "hash": "1e2fde9c2a0505f3",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10630281,
+    "mismatches": []
+  },
+  "de-haus-noun": {
+    "hash": "a13cb38e00817e3b",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10828345,
+    "mismatches": []
+  },
+  "de-werden-verb": {
+    "hash": "94cc50424829863b",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10827099,
+    "mismatches": []
+  },
+  "de-gross-adjective": {
+    "hash": "1cc7ff185024ef7c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10825069,
+    "mismatches": []
+  },
+  "de-wort-noun": {
+    "hash": "6a3f5a5d97afe66a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10802169,
+    "mismatches": []
+  },
+  "de-aufstehen-verb": {
+    "hash": "e9fa2a57e08b6f03",
+    "checkedAt": "2026-12-29",
+    "compared": 5,
+    "revision": 10801989,
+    "mismatches": []
+  },
+  "de-buch-noun": {
+    "hash": "8bfdfbd90ded261e",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10848723,
+    "mismatches": []
+  },
+  "de-rechnung-noun": {
+    "hash": "07c63ea338a432a3",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10821178,
+    "mismatches": []
+  },
+  "de-mieten-verb": {
+    "hash": "7d7f39423c7cc16d",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10835207,
+    "mismatches": []
+  },
+  "de-einladung-noun": {
+    "hash": "b6b67694dbbff2fd",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10767615,
+    "mismatches": []
+  },
+  "de-puenktlich-adjective": {
+    "hash": "3ab1050de015e447",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10370617,
+    "mismatches": []
+  },
+  "de-bezahlen-verb": {
+    "hash": "1201230c593e4168",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10810255,
+    "mismatches": []
+  },
+  "de-reise-noun": {
+    "hash": "5250b0d8ab68e718",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10762783,
+    "mismatches": []
+  },
+  "de-ungefaehr-adverb": {
+    "hash": "ce462098657b2356",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10827266,
+    "mismatches": []
+  },
+  "de-bestellen-verb": {
+    "hash": "c23621d3dc659afc",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10831342,
+    "mismatches": []
+  },
+  "de-verspaetung-noun": {
+    "hash": "29a02003cc993130",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10600000,
+    "mismatches": []
+  },
+  "de-erfahrung-noun": {
+    "hash": "b132902bc77185dc",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10716134,
+    "mismatches": []
+  },
+  "de-erklaeren-verb": {
+    "hash": "18e90b40ae3df1a4",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10262870,
+    "mismatches": []
+  },
+  "de-krank-adjective": {
+    "hash": "f726e4d87d6557f6",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10862745,
+    "mismatches": []
+  },
+  "de-pruefung-noun": {
+    "hash": "fa01ee2d60971219",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10855518,
+    "mismatches": []
+  },
+  "de-erzaehlen-verb": {
+    "hash": "3e4fb65b984893c8",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10282022,
+    "mismatches": []
+  },
+  "de-ausbildung-noun": {
+    "hash": "37b753f738df4458",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10632002,
+    "mismatches": []
+  },
+  "de-versuchen-verb": {
+    "hash": "4c56b9c28cf7914a",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10650424,
+    "mismatches": []
+  },
+  "de-besprechung-noun": {
+    "hash": "a69ff34db2504268",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10642333,
+    "mismatches": []
+  },
+  "de-gesundheit-noun": {
+    "hash": "8503c9db7e6d1935",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10853158,
+    "mismatches": []
+  },
+  "de-besuchen-verb": {
+    "hash": "e2bcbbb42785de41",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10745340,
+    "mismatches": []
+  },
+  "de-gesund-adjective": {
+    "hash": "c08bf402797f002c",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10853878,
+    "mismatches": []
+  },
+  "de-krankheit-noun": {
+    "hash": "cb6e756c43b40d5a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10862750,
+    "mismatches": []
+  },
+  "de-trotzdem-adverb": {
+    "hash": "8428b2759952ea16",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10774019,
+    "mismatches": []
+  },
+  "de-suchen-verb": {
+    "hash": "78ffb7fd74887206",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10850220,
+    "mismatches": []
+  },
+  "de-miete-noun": {
+    "hash": "c9c5e7def1e83506",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10865064,
+    "mismatches": []
+  },
+  "de-kleidung-noun": {
+    "hash": "33ef575f25db42e3",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10664705,
+    "mismatches": []
+  },
+  "de-lachen-verb": {
+    "hash": "a633429e2f83c6e9",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10849488,
+    "mismatches": []
+  },
+  "de-billig-adjective": {
+    "hash": "927f47c0e2361e1b",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10702217,
+    "mismatches": []
+  },
+  "de-groesse-noun": {
+    "hash": "eee6baf18420319a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10851672,
+    "mismatches": []
+  },
+  "de-schicken-verb": {
+    "hash": "c962f034620cbbd0",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10506077,
+    "mismatches": []
+  },
+  "de-kasse-noun": {
+    "hash": "0786f7f8a17f15fa",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10652411,
+    "mismatches": []
+  },
+  "de-absagen-verb": {
+    "hash": "c09c6fb4ca5fe629",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10134906,
+    "mismatches": []
+  },
+  "de-quittung-noun": {
+    "hash": "7b67cf73f85bf0da",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10807742,
+    "mismatches": []
+  },
+  "de-richtung-noun": {
+    "hash": "bb66b293f254ee7f",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10708420,
+    "mismatches": []
+  },
+  "de-verschieben-verb": {
+    "hash": "47346068589aabdb",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10560591,
+    "mismatches": []
+  },
+  "de-teuer-adjective": {
+    "hash": "e25336ff4626a04c",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10735250,
+    "mismatches": []
+  },
+  "de-deshalb-adverb": {
+    "hash": "0d5e3f503cc83582",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10613123,
+    "mismatches": []
+  },
+  "de-haltestelle-noun": {
+    "hash": "72197e44eab673ae",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10853899,
+    "mismatches": []
+  },
+  "de-verlieren-verb": {
+    "hash": "1da5149ecb50d055",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10602658,
+    "mismatches": []
+  },
+  "de-meinung-noun": {
+    "hash": "f0dbb83c6d80e206",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10865030,
+    "mismatches": []
+  },
+  "de-gewinnen-verb": {
+    "hash": "109734129295f5d0",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10805315,
+    "mismatches": []
+  },
+  "de-hilfe-noun": {
+    "hash": "8fd04999f58f48f7",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10861894,
+    "mismatches": []
+  },
+  "de-gemuetlich-adjective": {
+    "hash": "bf80641122be4c97",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10730749,
+    "mismatches": []
+  },
+  "de-beziehung-noun": {
+    "hash": "aae17d98922298f5",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10848631,
+    "mismatches": []
+  },
+  "de-beginnen-verb": {
+    "hash": "d35bd7b19f595846",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10719074,
+    "mismatches": []
+  },
+  "de-termin-noun": {
+    "hash": "ae308b2fcdc95e2f",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10649428,
+    "mismatches": []
+  },
+  "de-unterstuetzen-verb": {
+    "hash": "61842b2f61ca87ae",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10658074,
+    "mismatches": []
+  },
+  "de-urlaub-noun": {
+    "hash": "2ff30c2a069ba7a5",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10843656,
+    "mismatches": []
+  },
+  "de-einkaufen-verb": {
+    "hash": "79cfeeb36e48f0bd",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10554426,
+    "mismatches": []
+  },
+  "de-gepaeck-noun": {
+    "hash": "e26e0c785f1d3a82",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10685444,
+    "mismatches": []
+  },
+  "de-freundlich-adjective": {
+    "hash": "c3c28047ed88d024",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10852321,
+    "mismatches": []
+  },
+  "de-vielleicht-adverb": {
+    "hash": "374f1f7019e15732",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 9931424,
+    "mismatches": []
+  },
+  "de-schmerz-noun": {
+    "hash": "266b6aaa89a52d1c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10843653,
+    "mismatches": []
+  },
+  "de-aufhoeren-verb": {
+    "hash": "6883a3d82c5909ba",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10582298,
+    "mismatches": []
+  },
+  "de-schluessel-noun": {
+    "hash": "18e0f805a032bc93",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10846387,
+    "mismatches": []
+  },
+  "de-vorbereiten-verb": {
+    "hash": "c9a085ffe647c4a8",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10810183,
+    "mismatches": []
+  },
+  "de-muell-noun": {
+    "hash": "46f8221655ca8a4e",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10633315,
+    "mismatches": []
+  },
+  "de-passieren-verb": {
+    "hash": "5c4cf37bd7f0a28c",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10238564,
+    "mismatches": []
+  },
+  "de-angebot-noun": {
+    "hash": "e09c0e4a8e5029ea",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10841989,
+    "mismatches": []
+  },
+  "de-langweilig-adjective": {
+    "hash": "7ba3e2de9685c10b",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10387538,
+    "mismatches": []
+  },
+  "de-geschenk-noun": {
+    "hash": "23b3d4c73314e319",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10853085,
+    "mismatches": []
+  },
+  "de-denken-verb": {
+    "hash": "b4a034ea1a5d3a82",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 9719916,
+    "mismatches": []
+  },
+  "de-feier-noun": {
+    "hash": "6b6dff8ff8dccec2",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10829702,
+    "mismatches": []
+  },
+  "de-anrufen-verb": {
+    "hash": "c91c935724d2b1c5",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10204290,
+    "mismatches": []
+  },
+  "de-wetter-noun": {
+    "hash": "1806368b5faaddcb",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10856098,
+    "mismatches": []
+  },
+  "de-gegen-preposition": {
+    "hash": "fdc0acf2a66d2d4f",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10213907,
+    "mismatches": []
+  },
+  "de-spannend-adjective": {
+    "hash": "cf623fce5e9737f5",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10566572,
+    "mismatches": []
+  },
+  "de-vergessen-verb": {
+    "hash": "943e34e7619a893f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10668189,
+    "mismatches": []
+  },
+  "de-verkehr-noun": {
+    "hash": "73c7f3e741e561df",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10662315,
+    "mismatches": []
+  },
+  "de-nachricht-noun": {
+    "hash": "99c27964720e8d1e",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10770744,
+    "mismatches": []
+  },
+  "de-bekommen-verb": {
+    "hash": "dad4ce65be1b9428",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10211370,
+    "mismatches": []
+  },
+  "de-gespraech-noun": {
+    "hash": "3c13b605ddeaa688",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10832087,
+    "mismatches": []
+  },
+  "de-kennenlernen-verb": {
+    "hash": "428270a37e5051bd",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10636284,
+    "mismatches": []
+  },
+  "de-fehler-noun": {
+    "hash": "206c8b72ef16d5fe",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10851704,
+    "mismatches": []
+  },
+  "de-schwierig-adjective": {
+    "hash": "b2b5dd41ebcfcf54",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10728099,
+    "mismatches": []
+  },
+  "de-freizeit-noun": {
+    "hash": "6987c9e0c215e82e",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10703474,
+    "mismatches": []
+  },
+  "de-empfehlen-verb": {
+    "hash": "cb84f538af9b4f42",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10850984,
+    "mismatches": []
+  },
+  "de-hochzeit-noun": {
+    "hash": "2f8317a4b2c4a5e1",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10655384,
+    "mismatches": []
+  },
+  "de-gefallen-verb": {
+    "hash": "9d27202928257d90",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10519315,
+    "mismatches": []
+  },
+  "de-dass-conjunction": {
+    "hash": "dca9659356755a81",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10702251,
+    "mismatches": []
+  },
+  "de-bahnhof-noun": {
+    "hash": "57022d317c1636c8",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10852830,
+    "mismatches": []
+  },
+  "de-zufrieden-adjective": {
+    "hash": "a201592e2d8eb522",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10288683,
+    "mismatches": []
+  },
+  "de-bleiben-verb": {
+    "hash": "8e40a59167134e7e",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10700746,
+    "mismatches": []
+  },
+  "de-flughafen-noun": {
+    "hash": "271f92fbb8bcd73d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10852262,
+    "mismatches": []
+  },
+  "de-kollege-noun": {
+    "hash": "231ac071134d5a02",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10861861,
+    "mismatches": []
+  },
+  "de-vorschlagen-verb": {
+    "hash": "e026574e5d033d9b",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10394956,
+    "mismatches": []
+  },
+  "de-rezept-noun": {
+    "hash": "f5d04c8e1090faa0",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10532260,
+    "mismatches": []
+  },
+  "de-einladen-verb": {
+    "hash": "f672d75eae251730",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10765762,
+    "mismatches": []
+  },
+  "de-rat-noun": {
+    "hash": "9436cf2ac3f77e42",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10784157,
+    "mismatches": []
+  },
+  "de-lebendig-adjective": {
+    "hash": "d90c6f916d959326",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10863678,
+    "mismatches": []
+  },
+  "de-ankommen-verb": {
+    "hash": "21664d89f163c32b",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10693151,
+    "mismatches": []
+  },
+  "de-umzug-noun": {
+    "hash": "9a6cfc7fa5434349",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10833895,
+    "mismatches": []
+  },
+  "de-nachbar-noun": {
+    "hash": "ebc4a7cd7f81af69",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10672513,
+    "mismatches": []
+  },
+  "de-umziehen-verb": {
+    "hash": "e15d7a90a6d9e0ca",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10558681,
+    "mismatches": []
+  },
+  "de-waehrend-preposition": {
+    "hash": "da2c11adfbdb29fe",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10730108,
+    "mismatches": []
+  },
+  "de-unfall-noun": {
+    "hash": "7a56f436aaf98a5c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10855552,
+    "mismatches": []
+  },
+  "de-anfangen-verb": {
+    "hash": "019c242da3378b59",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10637315,
+    "mismatches": []
+  },
+  "de-besetzt-adjective": {
+    "hash": "0ef16d51fb653206",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10639567,
+    "mismatches": []
+  },
+  "de-grund-noun": {
+    "hash": "8a174b4a645fbfa6",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10853828,
+    "mismatches": []
+  },
+  "de-abfahren-verb": {
+    "hash": "55bed071f66ed1fe",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10717577,
+    "mismatches": []
+  },
+  "de-ausflug-noun": {
+    "hash": "9ce4f03b162bde52",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10853410,
+    "mismatches": []
+  },
+  "de-bewerbung-noun": {
+    "hash": "6643afea7c53f6df",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10637298,
+    "mismatches": []
+  },
+  "de-kuendigen-verb": {
+    "hash": "e5ca1fa3df67685e",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10827608,
+    "mismatches": []
+  },
+  "de-faehigkeit-noun": {
+    "hash": "794013b2273adf4d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10835205,
+    "mismatches": []
+  },
+  "de-zuverlaessig-adjective": {
+    "hash": "851b3dbf7d0f285c",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10666697,
+    "mismatches": []
+  },
+  "de-verdienen-verb": {
+    "hash": "6989e1b9be1594ee",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10592085,
+    "mismatches": []
+  },
+  "de-kuendigung-noun": {
+    "hash": "44f68dc547f62ef0",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 9860961,
+    "mismatches": []
+  },
+  "de-ausserdem-adverb": {
+    "hash": "e95be7a81a9a92bc",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 9883405,
+    "mismatches": []
+  },
+  "de-verbessern-verb": {
+    "hash": "347c6f54e99dbc03",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10636512,
+    "mismatches": []
+  },
+  "de-beschwerde-noun": {
+    "hash": "f52a807f5ced0875",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10834984,
+    "mismatches": []
+  },
+  "de-loesung-noun": {
+    "hash": "d89ee2009f53630a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10805993,
+    "mismatches": []
+  },
+  "de-veraendern-verb": {
+    "hash": "e6df3bd29bc4e976",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10530935,
+    "mismatches": []
+  },
+  "de-ehrgeizig-adjective": {
+    "hash": "907ed69529b3c2de",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10450478,
+    "mismatches": []
+  },
+  "de-entwicklung-noun": {
+    "hash": "723ac342d7d4d3aa",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10851093,
+    "mismatches": []
+  },
+  "de-entwickeln-verb": {
+    "hash": "88a78f9d883b2863",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10615800,
+    "mismatches": []
+  },
+  "de-mannschaft-noun": {
+    "hash": "420576c00aecf0be",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10862685,
+    "mismatches": []
+  },
+  "de-erreichen-verb": {
+    "hash": "8d0f3ff447ecec7d",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10396112,
+    "mismatches": []
+  },
+  "de-verhalten-noun": {
+    "hash": "1c91c99a62208f3e",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10658682,
+    "mismatches": []
+  },
+  "de-werbung-noun": {
+    "hash": "1c51c18d8cdad137",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10658933,
+    "mismatches": []
+  },
+  "de-verhindern-verb": {
+    "hash": "50be933428c9cf22",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10310648,
+    "mismatches": []
+  },
+  "de-notwendig-adjective": {
+    "hash": "162cefa74ee8d49a",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10079297,
+    "mismatches": []
+  },
+  "de-sendung-noun": {
+    "hash": "7e4e1752dc1acfaf",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10311764,
+    "mismatches": []
+  },
+  "de-allerdings-adverb": {
+    "hash": "b66cf56a2aea3d76",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10628397,
+    "mismatches": []
+  },
+  "de-behaupten-verb": {
+    "hash": "27e9714e062df650",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10527845,
+    "mismatches": []
+  },
+  "de-forschung-noun": {
+    "hash": "4f19e6dc8dc02e83",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10819801,
+    "mismatches": []
+  },
+  "de-gelegenheit-noun": {
+    "hash": "35f890b1a31455f6",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10471322,
+    "mismatches": []
+  },
+  "de-ueberzeugen-verb": {
+    "hash": "093103d9129c8024",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10810199,
+    "mismatches": []
+  },
+  "de-abhaengig-adjective": {
+    "hash": "9a3417e754962ed9",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10845042,
+    "mismatches": []
+  },
+  "de-moeglichkeit-noun": {
+    "hash": "826a955cb393515b",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10835157,
+    "mismatches": []
+  },
+  "de-vereinbaren-verb": {
+    "hash": "3a40f301f7ab89d7",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10521369,
+    "mismatches": []
+  },
+  "de-gewohnheit-noun": {
+    "hash": "bd8d68f4d71efdda",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10628913,
+    "mismatches": []
+  },
+  "de-beantragen-verb": {
+    "hash": "593d296c01b9af5f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10521310,
+    "mismatches": []
+  },
+  "de-vertrauen-noun": {
+    "hash": "70c12af111315e91",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10640801,
+    "mismatches": []
+  },
+  "de-behoerde-noun": {
+    "hash": "13d3940847a5dd73",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10848375,
+    "mismatches": []
+  },
+  "de-erledigen-verb": {
+    "hash": "8b44422c90c4e12f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10263437,
+    "mismatches": []
+  },
+  "de-gemeinsam-adjective": {
+    "hash": "0594555a6c640aef",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10852848,
+    "mismatches": []
+  },
+  "de-obwohl-conjunction": {
+    "hash": "90c62093c87ec4a6",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10636861,
+    "mismatches": []
+  },
+  "de-genehmigung-noun": {
+    "hash": "a93d74ee830484db",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10715289,
+    "mismatches": []
+  },
+  "de-verlangen-verb": {
+    "hash": "992161599e61d183",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10633501,
+    "mismatches": []
+  },
+  "de-schulden-noun": {
+    "hash": "b6d8c257155c7818",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10690698,
+    "mismatches": []
+  },
+  "de-trennen-verb": {
+    "hash": "27e61bf698e31759",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10562369,
+    "mismatches": []
+  },
+  "de-verbindung-noun": {
+    "hash": "33ba7b806f39549e",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10743805,
+    "mismatches": []
+  },
+  "de-oeffentlich-adjective": {
+    "hash": "e96642efb2f9d179",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10537776,
+    "mismatches": []
+  },
+  "de-bedingung-noun": {
+    "hash": "1e514ccaa726e813",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10855475,
+    "mismatches": []
+  },
+  "de-loesen-verb": {
+    "hash": "95cba5fd176fb87c",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10716721,
+    "mismatches": []
+  },
+  "de-voraussetzung-noun": {
+    "hash": "5fbae3a5476e2e65",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10602799,
+    "mismatches": []
+  },
+  "de-sich-beschweren-verb": {
+    "hash": "64954457cb5b5b4f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10278306,
+    "mismatches": []
+  },
+  "de-verantwortung-noun": {
+    "hash": "73077a171ce6986b",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10524436,
+    "mismatches": []
+  },
+  "de-sparen-verb": {
+    "hash": "22a09c5314ac8dfd",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10525103,
+    "mismatches": []
+  },
+  "de-versicherung-noun": {
+    "hash": "8c99a864e0843b98",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10855557,
+    "mismatches": []
+  },
+  "de-verschieden-adjective": {
+    "hash": "7d7a87ea8ee8e849",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10672923,
+    "mismatches": []
+  },
+  "de-damit-conjunction": {
+    "hash": "97e759697b1f44d0",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10850898,
+    "mismatches": []
+  },
+  "de-vorteil-noun": {
+    "hash": "f287b53b11e4d5bc",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10526025,
+    "mismatches": []
+  },
+  "de-vergleichen-verb": {
+    "hash": "02a23da96a3d21b9",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10565676,
+    "mismatches": []
+  },
+  "de-nachteil-noun": {
+    "hash": "622f10c3e40e5b64",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10641247,
+    "mismatches": []
+  },
+  "de-vermeiden-verb": {
+    "hash": "9333e54a206c082e",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10236005,
+    "mismatches": []
+  },
+  "de-umwelt-noun": {
+    "hash": "8f03b60f33828582",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10392662,
+    "mismatches": []
+  },
+  "de-beweisen-verb": {
+    "hash": "9ab995eb4d698d79",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10562214,
+    "mismatches": []
+  },
+  "de-gesellschaft-noun": {
+    "hash": "f7152fa3e3088e8c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10861963,
+    "mismatches": []
+  },
+  "de-aufmerksam-adjective": {
+    "hash": "38c3ee98f01f44a7",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10521323,
+    "mismatches": []
+  },
+  "de-entscheidung-noun": {
+    "hash": "03fe2669e1acea48",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10847221,
+    "mismatches": []
+  },
+  "de-ablehnen-verb": {
+    "hash": "bc51138d3c3dfb4b",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10623380,
+    "mismatches": []
+  },
+  "de-unterschied-noun": {
+    "hash": "9124251423437709",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10720215,
+    "mismatches": []
+  },
+  "de-scheitern-verb": {
+    "hash": "5f8ab6f679d374dc",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10309751,
+    "mismatches": []
+  },
+  "de-verhaeltnis-noun": {
+    "hash": "05a065ca7c835b91",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10630898,
+    "mismatches": []
+  },
+  "de-sobald-conjunction": {
+    "hash": "e6ce451b224e65c4",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10349201,
+    "mismatches": []
+  },
+  "de-enttaeuscht-adjective": {
+    "hash": "a207ec7ddfb5f204",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10338694,
+    "mismatches": []
+  },
+  "de-beeinflussen-verb": {
+    "hash": "d7606a12fc22343f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10521351,
+    "mismatches": []
+  },
+  "de-verstaendnis-noun": {
+    "hash": "222018b1cd15e152",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10855556,
+    "mismatches": []
+  },
+  "de-fortschritt-noun": {
+    "hash": "b0e5e45d29f22f0c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10852282,
+    "mismatches": []
+  },
+  "de-sich-gewoehnen-verb": {
+    "hash": "b9b7b6c224d1e789",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10303329,
+    "mismatches": []
+  },
+  "de-ziel-noun": {
+    "hash": "932540f3442110d2",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10862882,
+    "mismatches": []
+  },
+  "de-sich-entscheiden-verb": {
+    "hash": "55fcceb577d6e4e8",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10738001,
+    "mismatches": []
+  },
+  "de-erfolg-noun": {
+    "hash": "823a0e16100dee2b",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10851133,
+    "mismatches": []
+  },
+  "de-ueberrascht-adjective": {
+    "hash": "549e995da5c2b44e",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10394651,
+    "mismatches": []
+  },
+  "de-steuer-noun": {
+    "hash": "37818489ba62cee9",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10718849,
+    "mismatches": []
+  },
+  "de-unterschreiben-verb": {
+    "hash": "cddae1afd6b4fe91",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10589596,
+    "mismatches": []
+  },
+  "de-haushalt-noun": {
+    "hash": "9e6f01fad4cf9807",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10850816,
+    "mismatches": []
+  },
+  "de-stattfinden-verb": {
+    "hash": "67aaf03baa767d1a",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10521348,
+    "mismatches": []
+  },
+  "de-trotz-preposition": {
+    "hash": "43f10f1c78f18e8f",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10717722,
+    "mismatches": []
+  },
+  "de-geraet-noun": {
+    "hash": "5d52cc5b991020c8",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10849974,
+    "mismatches": []
+  },
+  "de-vernuenftig-adjective": {
+    "hash": "68fa2091e764ad1c",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10645983,
+    "mismatches": []
+  },
+  "de-gelingen-verb": {
+    "hash": "b2b4ed89624008e9",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10341712,
+    "mismatches": []
+  },
+  "de-veranstaltung-noun": {
+    "hash": "f2a180369b550f65",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10823525,
+    "mismatches": []
+  },
+  "de-vorstellungsgespraech-noun": {
+    "hash": "f0d68f85c5777639",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10612920,
+    "mismatches": []
+  },
+  "de-auswandern-verb": {
+    "hash": "039b36b895c608ae",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10636248,
+    "mismatches": []
+  },
+  "de-vertrag-noun": {
+    "hash": "8695c82c077cd563",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10861834,
+    "mismatches": []
+  },
+  "de-sich-bewerben-verb": {
+    "hash": "ec6ac446850a4b9e",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10553589,
+    "mismatches": []
+  },
+  "de-gehalt-noun": {
+    "hash": "bb7f65214d193798",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10659452,
+    "mismatches": []
+  },
+  "de-dringend-adjective": {
+    "hash": "1f7edddb683a1e8d",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10533734,
+    "mismatches": []
+  },
+  "de-ausgeben-verb": {
+    "hash": "d73fb7e8b643c9d1",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10765766,
+    "mismatches": []
+  },
+  "de-schaden-noun": {
+    "hash": "9765b7c53dbb6d61",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10853409,
+    "mismatches": []
+  },
+  "de-eindruck-noun": {
+    "hash": "0a24c3a19f5ff97c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10850685,
+    "mismatches": []
+  },
+  "de-annehmen-verb": {
+    "hash": "e5c6a8085477d9b9",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10864337,
+    "mismatches": []
+  },
+  "de-wegen-preposition": {
+    "hash": "c40954f7691761fe",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10633507,
+    "mismatches": []
+  },
+  "de-einfluss-noun": {
+    "hash": "7fd0e3237ffeec3a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10847485,
+    "mismatches": []
+  },
+  "de-teilnehmen-verb": {
+    "hash": "c458473c2138902f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10485402,
+    "mismatches": []
+  },
+  "de-selbststaendig-adjective": {
+    "hash": "2a1e32d7b42f279e",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10308549,
+    "mismatches": []
+  },
+  "de-beitrag-noun": {
+    "hash": "feece5c25c965d46",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10736802,
+    "mismatches": []
+  },
+  "de-aufwachsen-verb": {
+    "hash": "8483d81bed5f9219",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10377915,
+    "mismatches": []
+  },
+  "de-antrag-noun": {
+    "hash": "29fde36bc3e4037a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10833388,
+    "mismatches": []
+  },
+  "de-auswirkung-noun": {
+    "hash": "a2ef9b6de35292cb",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10523656,
+    "mismatches": []
+  },
+  "de-beurteilen-verb": {
+    "hash": "79dd22b0ce2f09d8",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10234084,
+    "mismatches": []
+  },
+  "de-massnahme-noun": {
+    "hash": "facb12fc10433e0d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10864972,
+    "mismatches": []
+  },
+  "de-nachhaltig-adjective": {
+    "hash": "45fce8eabe954e1f",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10685176,
+    "mismatches": []
+  },
+  "de-bewaeltigen-verb": {
+    "hash": "b43e882997e67487",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10234598,
+    "mismatches": []
+  },
+  "de-unternehmen-noun": {
+    "hash": "e6d0acb239c9c814",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10847160,
+    "mismatches": []
+  },
+  "de-hingegen-adverb": {
+    "hash": "c140b05091708fd7",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10706210,
+    "mismatches": []
+  },
+  "de-verfuegen-verb": {
+    "hash": "c85afcbda729a2e2",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10703139,
+    "mismatches": []
+  },
+  "de-nachfrage-noun": {
+    "hash": "628c155a19d2d166",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10508008,
+    "mismatches": []
+  },
+  "de-verhandlung-noun": {
+    "hash": "3a1dc86a2c145d40",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10530019,
+    "mismatches": []
+  },
+  "de-verzichten-verb": {
+    "hash": "55d4ba57f8ad3cce",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10853524,
+    "mismatches": []
+  },
+  "de-umstritten-adjective": {
+    "hash": "19e5aee6407cd7f7",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10521406,
+    "mismatches": []
+  },
+  "de-zustimmung-noun": {
+    "hash": "054a3e31fb51d304",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10179543,
+    "mismatches": []
+  },
+  "de-foerdern-verb": {
+    "hash": "71fafc6609bec6a6",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10388526,
+    "mismatches": []
+  },
+  "de-wahrnehmung-noun": {
+    "hash": "3d0d0199c0ba22fc",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10358674,
+    "mismatches": []
+  },
+  "de-fordern-verb": {
+    "hash": "83ac392f662af5f3",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10827090,
+    "mismatches": []
+  },
+  "de-bevoelkerung-noun": {
+    "hash": "fa6c99006f954e03",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10770426,
+    "mismatches": []
+  },
+  "de-entstehung-noun": {
+    "hash": "f893c9f6290f8112",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10602009,
+    "mismatches": []
+  },
+  "de-gefaehrden-verb": {
+    "hash": "37b31832d9094aff",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10710106,
+    "mismatches": []
+  },
+  "de-angemessen-adjective": {
+    "hash": "0a38a58b7ecaaa37",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10852452,
+    "mismatches": []
+  },
+  "de-annahme-noun": {
+    "hash": "1f05571dea31b36f",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10606488,
+    "mismatches": []
+  },
+  "de-dennoch-adverb": {
+    "hash": "322d741a51745417",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10539324,
+    "mismatches": []
+  },
+  "de-begruenden-verb": {
+    "hash": "11a7adcf98b098cf",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10257473,
+    "mismatches": []
+  },
+  "de-ausnahme-noun": {
+    "hash": "77de29e81ad09a14",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10602074,
+    "mismatches": []
+  },
+  "de-leistung-noun": {
+    "hash": "5a333ae079d4b567",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10825029,
+    "mismatches": []
+  },
+  "de-verursachen-verb": {
+    "hash": "64f29b711484f315",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10521307,
+    "mismatches": []
+  },
+  "de-erheblich-adjective": {
+    "hash": "73e79028076a64c1",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10636822,
+    "mismatches": []
+  },
+  "de-abschaffung-noun": {
+    "hash": "6b0ccc12ad84271b",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10217941,
+    "mismatches": []
+  },
+  "de-ersetzen-verb": {
+    "hash": "0802ccca39baa871",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10268376,
+    "mismatches": []
+  },
+  "de-einfuehrung-noun": {
+    "hash": "a131d3ae6c3bcd27",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10827085,
+    "mismatches": []
+  },
+  "de-erweitern-verb": {
+    "hash": "fe50fc9bb4642f4d",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10271065,
+    "mismatches": []
+  },
+  "de-quelle-noun": {
+    "hash": "c4debc9b98cb306c",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10829839,
+    "mismatches": []
+  },
+  "de-haltung-noun": {
+    "hash": "89709c34bec273ac",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10853901,
+    "mismatches": []
+  },
+  "de-vermitteln-verb": {
+    "hash": "6c5aa274da3ea0a1",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10303098,
+    "mismatches": []
+  },
+  "de-wesentlich-adjective": {
+    "hash": "0a1f889feebb3c50",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10159839,
+    "mismatches": []
+  },
+  "de-folglich-adverb": {
+    "hash": "f6d78fc3e60d4a4e",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10612801,
+    "mismatches": []
+  },
+  "de-vorgehen-noun": {
+    "hash": "1df4c0661e2238c4",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10798448,
+    "mismatches": []
+  },
+  "de-betonen-verb": {
+    "hash": "cd06d3f12f0235f7",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10506261,
+    "mismatches": []
+  },
+  "de-herausforderung-noun": {
+    "hash": "e16e81f27cef703a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10601119,
+    "mismatches": []
+  },
+  "de-erwaehnen-verb": {
+    "hash": "ece8b3eda89db8ec",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10785332,
+    "mismatches": []
+  },
+  "de-aussicht-noun": {
+    "hash": "5d53af3330f2117f",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10812188,
+    "mismatches": []
+  },
+  "de-ausreichend-adjective": {
+    "hash": "f565768dc68784f5",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10331167,
+    "mismatches": []
+  },
+  "de-nachhaltigkeit-noun": {
+    "hash": "419a6412f2acc7a4",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10579543,
+    "mismatches": []
+  },
+  "de-verdraengen-verb": {
+    "hash": "4ae83bb595e3b89f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10369880,
+    "mismatches": []
+  },
+  "de-wettbewerb-noun": {
+    "hash": "85bba5c1b2027476",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10461818,
+    "mismatches": []
+  },
+  "de-beruecksichtigen-verb": {
+    "hash": "d7856922fb8915dd",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10605836,
+    "mismatches": []
+  },
+  "de-gewinn-noun": {
+    "hash": "f17bfb174a9f43ed",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10847110,
+    "mismatches": []
+  },
+  "de-durchfuehren-verb": {
+    "hash": "7ec5a0a52bcf0cae",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10805986,
+    "mismatches": []
+  },
+  "de-verlust-noun": {
+    "hash": "72ae84ec59af1e7d",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10829895,
+    "mismatches": []
+  },
+  "de-eindeutig-adjective": {
+    "hash": "5e2801bfe65365b9",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 9982654,
+    "mismatches": []
+  },
+  "de-sofern-conjunction": {
+    "hash": "6dceba61361387d7",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10822241,
+    "mismatches": []
+  },
+  "de-kompromiss-noun": {
+    "hash": "598a1afa365a0add",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10533091,
+    "mismatches": []
+  },
+  "de-umsetzen-verb": {
+    "hash": "f1e5cbe739cd4c6c",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10826882,
+    "mismatches": []
+  },
+  "de-vereinbarung-noun": {
+    "hash": "53880afff04c3ac3",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10539169,
+    "mismatches": []
+  },
+  "de-zustimmen-verb": {
+    "hash": "9b1210177b5c6829",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10810201,
+    "mismatches": []
+  },
+  "de-bewusstsein-noun": {
+    "hash": "d85cf780242f3257",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10576834,
+    "mismatches": []
+  },
+  "de-ausloesen-verb": {
+    "hash": "cbb750ad6538f9dd",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10638531,
+    "mismatches": []
+  },
+  "de-vorurteil-noun": {
+    "hash": "d2fe91f4f36ea025",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10581726,
+    "mismatches": []
+  },
+  "de-voreilig-adjective": {
+    "hash": "53014875d9974716",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10864282,
+    "mismatches": []
+  },
+  "de-gerechtigkeit-noun": {
+    "hash": "7671698bf5c83750",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10274119,
+    "mismatches": []
+  },
+  "de-bestehen-verb": {
+    "hash": "adebc450139dafdf",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10672924,
+    "mismatches": []
+  },
+  "de-gleichberechtigung-noun": {
+    "hash": "d2d239cb6ede8b28",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10523405,
+    "mismatches": []
+  },
+  "de-ueberwinden-verb": {
+    "hash": "7ed33d2613241a62",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10668080,
+    "mismatches": []
+  },
+  "de-wohlstand-noun": {
+    "hash": "c0ee904bc2e6d2c8",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10258614,
+    "mismatches": []
+  },
+  "de-indem-conjunction": {
+    "hash": "003facebc400a152",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10828375,
+    "mismatches": []
+  },
+  "de-unabhaengig-adjective": {
+    "hash": "2a0f3a2e8f9a8e2e",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10458971,
+    "mismatches": []
+  },
+  "de-anpassen-verb": {
+    "hash": "9e81e1f6d22f292d",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10408174,
+    "mismatches": []
+  },
+  "de-armut-noun": {
+    "hash": "140f618954710352",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10846989,
+    "mismatches": []
+  },
+  "de-einwanderung-noun": {
+    "hash": "31bfeed2b7a383df",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10850731,
+    "mismatches": []
+  },
+  "de-einschraenken-verb": {
+    "hash": "4800e4c34fcb8770",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10781844,
+    "mismatches": []
+  },
+  "de-erkenntnis-noun": {
+    "hash": "12bad089b862e5bb",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10825168,
+    "mismatches": []
+  },
+  "de-unterscheiden-verb": {
+    "hash": "30e8002c88e0b5a5",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10310633,
+    "mismatches": []
+  },
+  "de-untersuchung-noun": {
+    "hash": "daf3239831b73bee",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10662474,
+    "mismatches": []
+  },
+  "de-glaubwuerdig-adjective": {
+    "hash": "2d1c49da23399c92",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 9644366,
+    "mismatches": []
+  },
+  "de-nachweis-noun": {
+    "hash": "7ec57eec03865faf",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10181455,
+    "mismatches": []
+  },
+  "de-entsprechen-verb": {
+    "hash": "c75fd3b3e3fd1b73",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10558029,
+    "mismatches": []
+  },
+  "de-aufwand-noun": {
+    "hash": "b40c748165136913",
+    "checkedAt": "2026-12-29",
+    "compared": 1,
+    "revision": 10801497,
+    "mismatches": []
+  },
+  "de-hinweisen-verb": {
+    "hash": "f5f73a55388fe038",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10376183,
+    "mismatches": []
+  },
+  "de-aufgrund-preposition": {
+    "hash": "70a4f695899bc427",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10831012,
+    "mismatches": []
+  },
+  "de-verpflichtung-noun": {
+    "hash": "b9695b5d27e7f84f",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10728468,
+    "mismatches": []
+  },
+  "de-vielfaeltig-adjective": {
+    "hash": "8851dca24c7ee7ec",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10149812,
+    "mismatches": []
+  },
+  "de-voraussetzen-verb": {
+    "hash": "7a4c0e0f22662e1b",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10633809,
+    "mismatches": []
+  },
+  "de-einschraenkung-noun": {
+    "hash": "725970933ba56632",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10850729,
+    "mismatches": []
+  },
+  "de-schwerpunkt-noun": {
+    "hash": "7cd83cd7cca76f5a",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10178140,
+    "mismatches": []
+  },
+  "de-beitragen-verb": {
+    "hash": "9708248a0a58addf",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10501638,
+    "mismatches": []
+  },
+  "de-umsatz-noun": {
+    "hash": "a8ab838f363ca419",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10852622,
+    "mismatches": []
+  },
+  "de-widersprechen-verb": {
+    "hash": "28cd2c4c14da8c70",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10196298,
+    "mismatches": []
+  },
+  "de-widerspruch-noun": {
+    "hash": "84879850f4347730",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10692511,
+    "mismatches": []
+  },
+  "de-ueberfluessig-adjective": {
+    "hash": "63fb6835337c475a",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10862690,
+    "mismatches": []
+  },
+  "de-abnehmen-verb": {
+    "hash": "cca438f8c4a5a8ca",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10827690,
+    "mismatches": []
+  },
+  "de-widerstand-noun": {
+    "hash": "fab6cd75591fac30",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10564019,
+    "mismatches": []
+  },
+  "de-anspruch-noun": {
+    "hash": "25046dcfcd5a35cb",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10825132,
+    "mismatches": []
+  },
+  "de-zunehmen-verb": {
+    "hash": "87602f38c1486930",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10587228,
+    "mismatches": []
+  },
+  "de-hinsichtlich-preposition": {
+    "hash": "e8637cfce811d9ad",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10383361,
+    "mismatches": []
+  },
+  "de-hintergrund-noun": {
+    "hash": "ecb917972bfcde38",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10826143,
+    "mismatches": []
+  },
+  "de-sich-auseinandersetzen-verb": {
+    "hash": "0fc693669bfec355",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10233047,
+    "mismatches": []
+  },
+  "de-offensichtlich-adjective": {
+    "hash": "b205c2ffa191aa7c",
+    "checkedAt": "2026-12-29",
+    "compared": 0,
+    "revision": 10800073,
+    "mismatches": []
+  },
+  "de-fachkraft-noun": {
+    "hash": "65593309ccd49565",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10814903,
+    "mismatches": []
+  },
+  "de-nachvollziehen-verb": {
+    "hash": "763e712aec4e490f",
+    "checkedAt": "2026-12-29",
+    "compared": 4,
+    "revision": 10199267,
+    "mismatches": []
+  },
+  "de-zusammenhang-noun": {
+    "hash": "c230f5ddb4585e40",
+    "checkedAt": "2026-12-29",
+    "compared": 2,
+    "revision": 10502074,
     "mismatches": []
   }
 }
