@@ -2,9 +2,11 @@
 
 A German pocket dictionary with a fixed word list and strict recall. The next batch opens only when every required check has been passed on two separate days.
 
-**State (29 December 2026):** working app with 100 draft words, stored in your browser. Not deployed. The words still need a German-language reviewer.
+**State (29 December 2026):** working app with 100 draft words, stored in your browser. The words still need a German-language reviewer.
 
-## Use it
+**Try it:** https://zainkazim.github.io/wortanker/ (draft; your progress stays in your own browser). Found a mistake in the German? Please open an issue.
+
+## Use it on your computer
 
 ```sh
 npm install
@@ -22,6 +24,7 @@ Always use the same address and browser: progress is stored there. Export a copy
 | `npm run test:rules` | Security rules on the Firestore emulator (needs Java 25) |
 | `npm run test:e2e` | Browser tests in Chrome |
 | `npm run content:factcheck` | Compares word forms with German Wiktionary |
+| `npm run deploy:pages` | Publishes the draft app to GitHub Pages |
 | `npm run build:release` | Release build; fails until every word is approved |
 
 ## Where things are

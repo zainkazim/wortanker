@@ -1,14 +1,14 @@
 import { cleanEnglish, searchKeys } from '../engine/normalise.ts'
 import type { Corpus, Entry, Level, Manifest, PartOfSpeech } from '../engine/types.ts'
 
-export async function loadCorpus(fetcher: typeof fetch = fetch): Promise<Corpus> {
+export async function loadCorpus(root = '/', fetcher: typeof fetch = fetch): Promise<Corpus> {
   const get = async <T,>(path: string): Promise<T> => {
     const res = await fetcher(path)
     if (!res.ok) throw new Error(`Could not load the word list (${res.status}).`)
     return res.json() as Promise<T>
   }
-  const { corpusVersion } = await get<{ corpusVersion: string }>('/content/current.json')
-  const base = `/content/${corpusVersion}`
+  const { corpusVersion } = await get<{ corpusVersion: string }>(`${root}content/current.json`)
+  const base = `${root}content/${corpusVersion}`
   const manifest = await get<Manifest>(`${base}/manifest.json`)
   const files = await Promise.all(manifest.batches.map((b) => get<Entry[]>(`${base}/${b.file}`)))
   return { manifest, entries: new Map(files.flat().map((e) => [e.id, e])) }

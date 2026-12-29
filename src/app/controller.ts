@@ -77,7 +77,7 @@ export class Controller {
 
   private async open(account: Account) {
     this.set({ account, phase: 'loading', error: null })
-    const corpus = await loadCorpus()
+    const corpus = await loadCorpus(import.meta.env.BASE_URL)
     this.search = createSearch(corpus.entries.values())
     this.outbox = await Outbox.open(account.uid)
     this.store = await this.backend.openStore(account)
