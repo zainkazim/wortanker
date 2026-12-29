@@ -25,7 +25,7 @@ export function Speak({ text, label, quiet = false }: { text: string; label: str
   const { snapshot } = useApp()
   const { available, speak } = useSpeech()
   if (!snapshot?.user.settings.sound) return null
-  if (!available) return quiet ? null : <span className="muted small">No German voice on this device. Text practice still works.</span>
+  if (!available) return quiet ? null : <span className="muted small voice">No German voice on this device. Text practice still works.</span>
   return <button type="button" className="quiet" onClick={() => speak(text)}><span aria-hidden="true">🔊</span> {label}</button>
 }
 
@@ -39,7 +39,8 @@ export function Dialog({ title, open, onClose, children }: { title: string; open
     if (!open && d.open) d.close()
   }, [open])
   return (
-    <dialog ref={ref} aria-labelledby={id} onClose={onClose}>
+    // The close event arrives late. If the dialog is open again by then, it belongs to the previous time.
+    <dialog ref={ref} aria-labelledby={id} onClose={() => { if (!ref.current?.open) onClose() }}>
       {open && <><h2 id={id}>{title}</h2>{children}</>}
     </dialog>
   )

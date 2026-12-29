@@ -1,10 +1,11 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router'
+import { Link, useNavigate } from 'react-router'
 import { useApp } from '../app/context.tsx'
 import { message } from '../app/controller.ts'
 import { levelPlan, wordIds } from '../engine/levels.ts'
 import type { Level } from '../engine/types.ts'
 import { German, Page } from '../ui/components.tsx'
+import { HomeScreenCard } from '../ui/HomeScreen.tsx'
 import { Balance, LEVEL_TEXT, PlanSteps, WhyUse } from '../ui/plan.tsx'
 
 const TITLES = ['Welcome to Wortanker', 'How you will learn', 'Where do you want to start?']
@@ -17,6 +18,8 @@ export function Welcome() {
   return (
     <Page title={TITLES[step]!} key={step}>
       <p className="muted small">Step {step + 1} of 3</p>
+      {step === 0 && <HomeScreenCard />}
+      {step === 0 && <p className="small">Already using Wortanker on another device? <Link to="/settings">Restore your backup</Link>.</p>}
       {step === 0 && (
         <section className="card">
           <p>Learn German words so that they stay in your head. The road goes from A1 to B1 with 2,500 words, then on to B2 with {words} in total. The first 100 words of each level are ready now.</p>

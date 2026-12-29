@@ -1,0 +1,23 @@
+# Tasks
+
+## Step 1: Home Screen app
+
+- [X] T201 Icons, title and full-screen settings in `index.html`, `vite.config.ts`, `scripts/icons.ts`
+- [X] T202 Safe areas and touch behaviour in `src/ui/styles.css`
+- [X] T203 Home Screen guide in `src/ui/HomeScreen.tsx`
+- [X] T204 Backup through the share sheet, and restore with checks in `src/app/phone.ts`, `src/data/backup.ts`
+- [X] T205 Tests in Safari's engine in `tests/e2e/phone.spec.ts`
+- [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
+- [ ] T207 OWNER Seven days of phone-only study (SC-202)
+
+## Step 2: Flutter prototype
+
+- [ ] T210 OWNER Decide: weekly install for free, 99 USD a year, or stay with step 1
+- [ ] T211 Export engine test cases to JSON
+- [ ] T212 `mobile/` project and GitHub Actions macOS build
+- [ ] T213 Port the learning rules to Dart; pass T211
+- [ ] T214 Storage, bundled words, backup import and export
+- [ ] T215 Roadmap, practice and progress screens
+- [ ] T216 OWNER First install on the iPhone
+- [ ] T217 Daily local reminder
+- [ ] T218 Widget with questions due

@@ -1,0 +1,31 @@
+# Feature: Wortanker on the iPhone
+
+**Status**: step 1 built 2026-12-29 and tested in Safari's engine, not yet on a real iPhone; step 2 needs the owner's decision.
+**Asked for by the owner**: use the app mainly on an iPhone, without needing the PC, without API or other costs, with progress always at hand. Flutter was suggested.
+
+The reasons and the experience behind this are in [why.md](why.md).
+
+## User stories
+
+1. **P1** I open Wortanker from an icon on my iPhone, on the train, without internet, and continue where I stopped.
+2. **P1** I bring the progress I already have to the phone.
+3. **P2** I have a native app with a daily reminder and a widget that shows what is due.
+
+## Requirements
+
+- **FR-201** An iPhone visitor in a browser sees how to add the app to the Home Screen before starting, because the icon has its own storage.
+- **FR-202** The app runs full screen, keeps clear of the notch and the home bar, works offline, and works in Safari's engine.
+  The next button is in view without scrolling, does not move, and never loses a tap.
+- **FR-203** A backup file moves all progress to another device. A damaged or foreign file changes nothing.
+- **FR-204** Running costs are zero: no paid API, no server, no account.
+- **FR-205** (step 2) The Flutter app reads the same word files and the same backup file, and follows the same learning rules.
+
+## Success
+
+- **SC-201** Opening from the icon to the first question takes under 3 seconds after the first visit.
+- **SC-202** Seven days of phone-only study with no lost answer.
+- **SC-203** A backup from the web app opens in the Flutter app with the same counts.
+
+## Not included
+
+App Store release, Android release, push messages from a server.

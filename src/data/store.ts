@@ -38,6 +38,8 @@ export interface ProgressStore {
   saveSettings(s: Settings): Promise<void>
   report(r: ContentReport): Promise<void>
   exportAll(): Promise<ExportData>
+  /** Replaces everything on this device, all or nothing. Local mode only: an account syncs instead. */
+  restore?(data: ExportData): Promise<void>
   /** Can be run again after an interruption. */
   deleteAll(onStage: (s: DeleteStage) => void): Promise<void>
   /** True when an earlier deletion did not finish. */

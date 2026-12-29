@@ -83,6 +83,20 @@ it('ending a session never waits for the server', async () => {
   await c.endSession()
   expect(c.state.draft).toBeNull()
 })
+it('a tap on a card the moment it appears is not lost', async () => {
+  const c = await boot()
+  await c.startRound('today')
+  const first = c.state.draft!.queue.length
+  await new Promise<void>((done) => {
+    const stop = c.subscribe(() => {
+      if (c.state.draft!.queue.length !== first - 1) return
+      stop()
+      setTimeout(() => void c.continue().then(() => done()), 0)
+    })
+    void c.continue()
+  })
+  expect(c.state.draft!.queue.length).toBe(first - 2)
+})
 it('a double click neither doubles an answer nor skips a question', async () => {
   const c = await boot()
   await toQuestion(c)

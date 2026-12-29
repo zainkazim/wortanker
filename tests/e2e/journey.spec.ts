@@ -122,7 +122,7 @@ test('AC19, AC22: export downloads; delete needs typing and clears everything', 
   await finishRound(page)
   await page.goto('/settings')
   const download = page.waitForEvent('download')
-  await page.getByRole('button', { name: 'Export my data' }).click()
+  await page.getByRole('button', { name: 'Save a backup' }).click()
   expect((await download).suggestedFilename()).toMatch(/^wortanker-export-.*\.json$/)
   await expect(page.getByText('Exported 8 confirmed answers.')).toBeVisible()
   await page.getByRole('button', { name: 'Delete all my data' }).click()

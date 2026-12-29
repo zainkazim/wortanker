@@ -47,8 +47,16 @@ export function Practice() {
   )
 }
 
-function StudyCard({ entry }: { entry: Entry }) {
+/** Takes the focus for keyboard users without moving the page. */
+function NextButton({ big = false }: { big?: boolean }) {
   const { app } = useApp()
+  const ref = useRef<HTMLButtonElement>(null)
+  useEffect(() => { ref.current?.focus({ preventScroll: true }) }, [])
+  return <button ref={ref} className={big ? 'primary big' : 'primary'} onClick={() => void app.continue()}>Continue</button>
+}
+
+function StudyCard({ entry }: { entry: Entry }) {
+  useEffect(() => { window.scrollTo(0, 0) }, []) // each card starts at its top
   const sense = entry.senses[0]!
   if (entry.lesson) return (
     <section className="card" aria-label="Grammar lesson">
@@ -56,7 +64,7 @@ function StudyCard({ entry }: { entry: Entry }) {
       <p className="word lessontitle">{entry.headword}</p>
       <LessonText entry={entry} />
       <p className="muted small">Exception: {entry.explanation.exceptions}</p>
-      <button className="primary big" autoFocus onClick={() => void app.continue()}>Continue</button>
+      <div className="thumb"><NextButton big /></div>
     </section>
   )
   return (
@@ -69,7 +77,7 @@ function StudyCard({ entry }: { entry: Entry }) {
       <p><German>{sense.exampleDe}</German><br /><span className="muted">{sense.exampleEn}</span></p>
       <p>{entry.explanation.summaryEn}</p>
       <p><Difficulty entry={entry} why /></p>
-      <button className="primary big" autoFocus onClick={() => void app.continue()}>Continue</button>
+      <div className="thumb"><NextButton big /></div>
     </section>
   )
 }
@@ -78,6 +86,7 @@ function QuestionCard({ active, entry }: { active: ActiveQuestion; entry: Entry 
   const { app } = useApp()
   const { question: q, feedback, assistance } = active
   const input = useRef<HTMLInputElement>(null)
+  useEffect(() => { window.scrollTo(0, 0) }, [])
   const [hint, setHint] = useState(assistance.includes('hint'))
   useEffect(() => { if (!feedback) input.current?.focus() }, [feedback])
 
@@ -170,12 +179,13 @@ function FeedbackActions({ active: { question: q }, entry }: { active: ActiveQue
   const sense = entry.senses[0]!
   return (
     <>
-      {pending.length > 0 && <p className="muted small">Saved on this device, waiting for sync.</p>}
-      <div className="row">
-        <button className="primary" autoFocus onClick={() => void app.continue()}>Continue</button>
+      <div className="row thumb">
+        <NextButton />
         <button onClick={() => setWhy(true)}>Why?</button>
         {!entry.lesson && <Speak text={entry.headword} label="Listen" quiet />}
       </div>
+      {/* Below the buttons: a line that comes and goes above them would move Continue under the finger. */}
+      {app.backend.kind === 'firebase' && pending.length > 0 && <p className="muted small">Saved on this device, waiting for sync.</p>}
       <Dialog title={`Why? ${entry.headword}`} open={why} onClose={() => setWhy(false)}>
         <Explanation entry={entry} />
         <p><German>{sense.exampleDe}</German><br /><span className="muted">{sense.exampleEn}</span></p>

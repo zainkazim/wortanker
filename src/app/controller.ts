@@ -1,5 +1,6 @@
 import { createSearch, loadCorpus } from '../content/repository.ts'
 import type { Account, Backend } from '../data/backend.ts'
+import { parseBackup } from '../data/backup.ts'
 import { Outbox } from '../data/outbox.ts'
 import { withPending, type DeleteStage, type GateResult, type ProgressStore } from '../data/store.ts'
 import { evaluate, type Evaluation } from '../engine/evaluate.ts'
@@ -160,6 +161,14 @@ export class Controller {
   }
   private async setDraft(draft: Draft) { this.set({ draft }); await this.outbox!.saveDraft(draft) }
 
+  /** For steps: saves first, then shows. A new card on screen is therefore always ready for a tap. */
+  private async showSaved(draft: Draft) {
+    await this.outbox!.saveDraft(draft)
+    const live = this.state.draft?.session // study time may have been added while saving
+    const activeMs = live?.id === draft.session.id ? Math.max(live.activeMs, draft.session.activeMs) : draft.session.activeMs
+    this.set({ draft: { ...draft, session: { ...draft.session, activeMs } } })
+  }
+
   /** One session per sitting and Berlin date. */
   private session(): SessionRecord {
     const s = this.state.draft?.session
@@ -195,17 +204,16 @@ export class Controller {
     const queue = this.planFor(kind)
     if (queue.length === 0) return null
     const session = this.session()
-    await this.setDraft({ session, corpusVersion: this.state.corpus!.manifest.corpusVersion, kind, queue, done: 0, active: null })
-    await this.openNext()
+    await this.showSaved(this.withNext({ session, corpusVersion: this.state.corpus!.manifest.corpusVersion, kind, queue, done: 0, active: null }))
     return session.id
   })
-  private async openNext() {
-    const d = this.state.draft!
+  /** Opens the question at the head of the queue, if it is one. */
+  private withNext(d: Draft): Draft {
     const item = d.queue[0]
     const active = item?.kind === 'question'
       ? { question: buildQuestion(this.state.corpus!.entries.get(item.entryId)!, item.facetId, item.templateId, d.session.id), assistance: [], input: '', feedback: null }
       : null
-    await this.setDraft({ ...d, active })
+    return { ...d, active }
   }
   continue = () => this.step(async () => {
     const d = this.state.draft!
@@ -215,8 +223,7 @@ export class Controller {
     const f = d.active?.feedback
     // Anything short of a clean pass comes back later in the round.
     if (item.kind === 'question' && f && (f.outcome !== 'correct' || f.practiceOnly)) queue = requeue(queue, item)
-    await this.setDraft({ ...d, queue, done: d.done + (item.kind === 'question' ? 1 : 0), active: null })
-    await this.openNext()
+    await this.showSaved(this.withNext({ ...d, queue, done: d.done + (item.kind === 'question' ? 1 : 0), active: null }))
   })
   setInput(input: string) {
     const d = this.state.draft
@@ -247,7 +254,7 @@ export class Controller {
     this.set({ pending: [...this.state.pending, event] })
     const state = facetOf()!
     const session = { ...d.session, answered: d.session.answered + 1, correct: d.session.correct + (result.outcome === 'correct' && !assistance.length ? 1 : 0) }
-    await this.setDraft({
+    await this.showSaved({
       ...d, session,
       active: { ...a, input: response, feedback: { ...result, before, after: displayStatus(state, this.now()), state, practiceOnly: assistance.length > 0 || result.outcome === 'near_miss' } },
     })
@@ -316,6 +323,18 @@ export class Controller {
   // ---- own data ----
   async exportData() {
     return { ...await this.store!.exportAll(), pendingNotConfirmed: await this.outbox!.pending(), rejected: await this.outbox!.rejected() }
+  }
+  /** Replaces the results on this device with a backup. Returns how many words it holds. */
+  async restoreBackup(text: string): Promise<number> {
+    const data = parseBackup(text, this.state.corpus!)
+    if (!this.store?.restore) throw new Error('With an account, your progress syncs by itself.')
+    await this.syncNow() // nothing old may be sent into the restored results
+    if ((await this.outbox!.pending()).length > 0) throw new Error('Some answers are still being saved. Try again in a moment.')
+    await this.store.restore(data)
+    await this.outbox!.clearDraft()
+    this.set({ draft: null })
+    await this.refresh()
+    return data.words.filter((w) => !w.entryId.startsWith('grammar-')).length
   }
   async signOut() {
     clearTimeout(this.cacheTimer)
