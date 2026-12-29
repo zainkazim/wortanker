@@ -28,6 +28,16 @@ So the move to the phone is about the method, not about having an app.
 
 Testing in Safari's engine found four problems that desktop testing had missed: a fast tap could be lost, the Continue button could move under the finger, it could start out of view, and a dialog could close by itself. All four are fixed.
 
+## Decisions after the first version
+
+| What happened | Decision |
+|---|---|
+| Only 400 words were ready, so a learner would soon run out | Write A1, A2 and B1 in full: 2,500 words and 125 lessons |
+| Teal meant both "tap here" and "correct" | One meaning per colour, as iPhone users expect; dark mode follows the phone |
+| A second opening took 23 seconds with 27 downloads | One word file and a retry; openings from the phone now take under half a second |
+| The draft notice pushed the answer down while practising | Show it only where there is room |
+| No German teacher is available | Compare word forms with Wiktionary; the owner reports the rest while studying |
+
 ## What would show that it made a difference
 
 The number of words opened proves little. These would show a change:
