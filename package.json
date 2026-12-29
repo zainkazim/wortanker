@@ -21,6 +21,7 @@
     "test:e2e": "npm run build && playwright test",
     "build": "npm run content:validate && npm run content:build && npm run typecheck && vite build",
     "build:release": "npm run content:validate:release && npm run build",
+    "deploy:pages": "npm run build && vite build --mode pages --outDir dist-pages --emptyOutDir && node scripts/pages.ts",
     "preview": "vite preview"
   },
   "dependencies": {

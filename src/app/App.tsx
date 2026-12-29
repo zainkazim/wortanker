@@ -42,7 +42,7 @@ function Shell() {
     <div className={snapshot!.user.settings.reduceMotion ? 'app still' : 'app'}>
       <a href="#main" className="skip">Skip to content</a>
       <header>
-        <Link to="/today" className="brand"><img src="/logo.svg" alt="" width="28" height="28" /> Wortanker</Link>
+        <Link to="/today" className="brand"><img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="28" height="28" /> Wortanker</Link>
         <SyncLine />
         <Link to="/settings">Settings</Link>
       </header>
@@ -59,11 +59,11 @@ function Shell() {
 export function App() {
   const { phase, error, app } = useApp()
   if (phase === 'loading') return <main className="login"><p role="status">Loading…</p></main>
-  if (phase === 'signed_out') return <BrowserRouter><Login /></BrowserRouter>
+  if (phase === 'signed_out') return <BrowserRouter basename={import.meta.env.BASE_URL}><Login /></BrowserRouter>
   if (phase === 'deletion_pending') return <main className="login"><h1>Deletion not finished</h1><p>An earlier deletion was interrupted. Some of your data is still stored.</p><DeleteButton label="Finish deleting" /></main>
   if (phase === 'failed') return <main className="login"><h1>Could not start</h1><p role="alert">{error}</p><p>Your saved answers are still on this device. The first start on a device needs a connection.</p><button className="primary" onClick={() => void app.start()}>Try again</button></main>
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route element={<Shell />}>
           <Route path="/today" element={<Today />} />

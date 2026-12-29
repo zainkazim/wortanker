@@ -9,7 +9,7 @@ export function Login() {
   const problem = failed || error
   return (
     <main className="login">
-      <img src="/logo.svg" alt="" width="72" height="72" />
+      <img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="72" height="72" />
       <Page title="Wortanker">
         <p className="meaning">Words that stay.</p>
         <p>A German pocket dictionary with a fixed word list. A new batch opens only when you can recall every word on two separate days.</p>
