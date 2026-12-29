@@ -1,40 +1,77 @@
 # Wortanker
 
-A German pocket dictionary with a fixed word list and strict recall. Start at A1, A2, B1 or B2. A word is finished only when you get it right on two different days.
+German words that stay. You type each word yourself, and it is finished only when you get it right on **two different days**.
 
-**State (29 December 2026):** working app with all of A1, A2 and B1 (2,500 words) and the first 100 words of B2, plus 130 grammar lessons, stored in your browser. It is a draft: word forms are compared with German Wiktionary, but no German teacher has checked it.
+**Open it:** https://zainkazim.github.io/wortanker/ · **Guide:** [install and use, 2 pages](docs/how-to-use.pdf)
 
-**Try it:** https://zainkazim.github.io/wortanker/ (draft; your progress stays in your own browser). On an iPhone, open it in Safari and choose Share, then Add to Home Screen. Found a mistake in the German? Please open an issue.
+It is free, needs no account, and works offline on a phone after the first visit.
 
-## Use it on your computer
+## How you learn
+
+```mermaid
+flowchart LR
+  A[5 new words] --> B[Answer questions]
+  B -- wrong --> B
+  B -- right --> C[Wait 20 hours]
+  C --> D[Right again]
+  D --> E[Finished]
+  E -- after 3, 7, 14, 30 days --> D
+```
+
+| Level | Words | Ready |
+|---|---|---|
+| A1 | 600 | all |
+| A2 | 700 | all |
+| B1 | 1,200 | all |
+| B2 | 1,500 | first 100 |
+
+Each stage has 100 words and 5 grammar lessons. This is a draft: word forms are compared with German Wiktionary, but no German teacher has checked it. Found a mistake? Please open an issue.
+
+## Why it exists
+
+- **Tapping is not knowing.** Many apps let you pick the right answer. Here you mostly have to remember it.
+- **One right answer can be luck.** So a second day is needed.
+- **You must come back on the right day.** A PC is often off and a phone is not, so the app moved to the phone.
+
+The full story, with what is still unknown: [why.md](specs/003-iphone-app/why.md).
+
+## How it is built
+
+```mermaid
+flowchart LR
+  W[Word files] --> C[Checks]
+  C --> F[One word list]
+  F --> P[App on your phone]
+  P <--> S[(Progress on your phone)]
+  S <--> B[Backup file]
+```
+
+There is no server. React and TypeScript, installed from the browser.
+
+## Run it on a computer
 
 ```sh
 npm install
 npm start        # then open http://localhost:4173
 ```
 
-Always use the same address and browser: progress is stored there. Save a backup from Settings now and then; the same file moves your progress to another device.
-
-## Develop
-
 | Command | What it does |
 |---|---|
-| `npm run dev` | Development server (separate progress from `npm start`) |
-| `npm test` | Rules, content and data tests |
-| `npm run test:rules` | Security rules on the Firestore emulator (needs Java 25) |
-| `npm run test:e2e` | Browser tests in Chrome |
-| `node scripts/check-stages.ts` | Counts words and lessons in each stage, and finds repeats |
-| `npm run content:factcheck` | Compares word forms with German Wiktionary |
-| `npm run deploy:pages` | Publishes the draft app to GitHub Pages |
-| `npm run build:release` | Release build; fails until every word is approved |
+| `npm run dev` | Development server |
+| `npm test` | Tests for rules, words and data |
+| `npm run test:e2e` | Tests in Chrome and Safari's engine |
+| `npm run test:rules` | Database rules (needs Java 25) |
+| `node scripts/check-stages.ts` | Counts words, finds repeats |
+| `npm run content:factcheck` | Compares word forms with Wiktionary |
+| `node scripts/guide.ts` | Makes the PDF guide again |
+| `npm run deploy:pages` | Publishes the app |
 
 ## Where things are
 
-- `specs/001-vocabulary-journey/`: Spec Kit spec, plan, tasks and **status**
-- `specs/003-iphone-app/`: iPhone app now, Flutter plan
-- `specs/002-levels-and-roadmap/`: levels, difficulty points, 60/40 split
-- `.specify/memory/constitution.md`: rules the project must keep
-- `src/engine/`: all learning rules, with no storage or UI
-- `content/`: word list source. How to review it: `docs/content-review.md`
-- `docs/deploy.md`: Firebase setup
-- `docs/handoff/`: the original brief
+| Folder | Contents |
+|---|---|
+| `content/` | Words and lessons |
+| `src/engine/` | Learning rules |
+| `src/screens/` | What you see |
+| `specs/` | Spec Kit: what, why, plan and tasks |
+| `docs/` | Guide, review and setup notes |
