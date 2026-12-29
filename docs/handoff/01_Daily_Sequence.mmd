@@ -1,0 +1,30 @@
+sequenceDiagram
+    actor Z as Zain
+    participant U as Website
+    participant E as Learning engine
+    participant L as Local outbox
+    participant D as Firestore
+    Z->>U: Open Today and sign in
+    U->>D: Read confirmed progress
+    D-->>U: Current state and due facets
+    U->>E: Build session within active batch
+    E-->>U: Review and learning questions
+    Z->>U: Answer question
+    U->>E: Evaluate answer and assistance
+    E-->>U: Feedback, explanation and source
+    U->>L: Persist attempt with unique ID
+    alt Online
+        L->>D: Transaction, deduplicate and reduce state
+        D-->>U: Confirmed evidence and revision
+    else Offline
+        L-->>U: Pending sync, no advancement
+    end
+    Z->>U: Request next batch
+    U->>D: Validate current gate transaction
+    alt Every required check passed and no older due reviews
+        D-->>U: Record next batch opened
+    else Any blocker remains
+        D-->>U: Exact words, facets or delay blocking gate
+    end
+    U->>E: Build bedtime selection from results
+    E-->>U: Priority set with selection reasons

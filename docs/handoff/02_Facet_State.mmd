@@ -1,0 +1,12 @@
+stateDiagram-v2
+    [*] --> NotStarted
+    NotStarted --> Learning: Entry introduced
+    Learning --> AwaitingDelay: First unassisted pass
+    Learning --> NeedsPractice: Wrong or revealed
+    NeedsPractice --> AwaitingDelay: New first unassisted pass
+    AwaitingDelay --> AwaitingDelay: Correct but delay not eligible
+    AwaitingDelay --> NeedsPractice: Wrong or revealed
+    AwaitingDelay --> Certified: Eligible delayed pass
+    Certified --> ReviewDue: Due time reached
+    ReviewDue --> Certified: Unassisted review pass
+    ReviewDue --> NeedsPractice: Wrong or revealed

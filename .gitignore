@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.tools/
+.env*
+!.env.example
+*.log
+test-results/
+playwright-report/
+.firebase/
+tsconfig.tsbuildinfo
+.claude/settings.local.json
+firestore-debug.log

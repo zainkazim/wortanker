@@ -1,0 +1,447 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/wortanker/entry.schema.v2.json",
+  "title": "Wortanker editorial entry v2 (adds assessment data)",
+  "type": "object",
+  "required": [
+    "id",
+    "headword",
+    "partOfSpeech",
+    "level",
+    "order",
+    "batchId",
+    "publicationStatus",
+    "senses",
+    "forms",
+    "requiredFacetIds",
+    "explanation",
+    "sources",
+    "review",
+    "assessment"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^de-[a-z0-9-]+$"
+    },
+    "headword": {
+      "type": "string",
+      "minLength": 1
+    },
+    "partOfSpeech": {
+      "enum": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb",
+        "preposition",
+        "conjunction",
+        "pronoun",
+        "other"
+      ]
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1"
+      ]
+    },
+    "order": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2500
+    },
+    "batchId": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25
+    },
+    "publicationStatus": {
+      "enum": [
+        "draft",
+        "reviewed",
+        "published",
+        "suspended"
+      ]
+    },
+    "senses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "meaningEn",
+          "exampleDe",
+          "exampleEn"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "meaningEn": {
+            "type": "string"
+          },
+          "exampleDe": {
+            "type": "string"
+          },
+          "exampleEn": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "forms": {
+      "type": "object",
+      "properties": {
+        "article": {
+          "enum": [
+            "der",
+            "die",
+            "das",
+            null
+          ]
+        },
+        "plural": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pluralApplicability": {
+          "enum": [
+            "ordinary",
+            "none",
+            "plural_only",
+            "sense_dependent"
+          ]
+        },
+        "presentDu": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "presentEr": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "participle": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "auxiliary": {
+          "enum": [
+            "haben",
+            "sein",
+            "both",
+            null
+          ]
+        },
+        "preteritum": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "separable": {
+          "type": "boolean"
+        },
+        "reflexive": {
+          "type": "boolean"
+        },
+        "comparative": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "superlative": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "governs": {
+          "enum": [
+            "accusative",
+            "dative",
+            "two_way",
+            "genitive",
+            null
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "requiredFacetIds": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "headword",
+          "meaning",
+          "article",
+          "plural",
+          "present_du",
+          "present_er",
+          "participle",
+          "auxiliary",
+          "preteritum",
+          "comparative",
+          "superlative",
+          "usage"
+        ]
+      }
+    },
+    "explanation": {
+      "type": "object",
+      "required": [
+        "summaryEn",
+        "scope",
+        "exceptions"
+      ],
+      "properties": {
+        "summaryEn": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "exceptions": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "url",
+          "role",
+          "permissionStatus"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "fact_verification",
+              "rule_justification",
+              "licensed_text",
+              "audio",
+              "reference_only"
+            ]
+          },
+          "permissionStatus": {
+            "enum": [
+              "reference_only",
+              "original",
+              "licensed_verified",
+              "pending"
+            ]
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "attribution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "status",
+        "reviewer",
+        "reviewedAt"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "clueEn",
+        "acceptedDe",
+        "acceptedEn",
+        "distractorsEn",
+        "cloze"
+      ],
+      "properties": {
+        "clueEn": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acceptedDe": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "acceptedEn": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "distractorsEn": {
+          "type": "array",
+          "minItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "cloze": {
+          "type": "object",
+          "required": [
+            "de",
+            "en",
+            "accepted"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "de": {
+              "type": "string",
+              "pattern": "___"
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1
+            },
+            "accepted": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "acceptedForms": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "headword",
+              "meaning",
+              "article",
+              "plural",
+              "present_du",
+              "present_er",
+              "participle",
+              "auxiliary",
+              "preteritum",
+              "comparative",
+              "superlative",
+              "usage"
+            ]
+          },
+          "additionalProperties": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "usage": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "de",
+              "en",
+              "accepted"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "de": {
+                "type": "string",
+                "pattern": "___"
+              },
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "accepted": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

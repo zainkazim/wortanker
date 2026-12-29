@@ -1,0 +1,150 @@
+import 'fake-indexeddb/auto'
+import { beforeEach, describe, expect, it } from 'vitest'
+import { LocalStore } from '../../src/data/localStore.ts'
+import { Outbox, type NewEvent } from '../../src/data/outbox.ts'
+import { withPending, type ProgressStore } from '../../src/data/store.ts'
+import { getGateState } from '../../src/engine/gate.ts'
+import { attempt, corpusOf, H, noun, T0, V } from './fixtures.ts'
+
+const corpus = corpusOf([[noun('de-a0', 1, 1, { requiredFacetIds: ['article'] })], [noun('de-b0', 2, 2)]])
+let now = T0
+let n = 0
+let store: LocalStore
+let box: Outbox
+beforeEach(async () => {
+  now = T0
+  n++
+  store = await LocalStore.open(`s${n}`, () => now)
+  box = await Outbox.open(`u${n}`)
+  await store.load(corpus)
+})
+const ev = (over: Partial<NewEvent> = {}): NewEvent => {
+  const { eventId: _e, seq: _s, deviceId: _d, ...rest } = attempt()
+  return { ...rest, ...over }
+}
+/** A store that can be cut off, before or after the write lands. */
+const flaky = (mode: { fail: 'before' | 'after' | null }): ProgressStore => new Proxy(store, {
+  get(target, key) {
+    if (key !== 'commitAttempt') return (target as never)[key]
+    return async (e: Parameters<LocalStore['commitAttempt']>[0]) => {
+      if (mode.fail === 'before') throw new Error('offline')
+      const r = await target.commitAttempt(e)
+      if (mode.fail === 'after') throw new Error('connection lost')
+      return r
+    }
+  },
+})
+const second = { sessionId: 's2', templateId: 'article.typed' }
+const pass = async () => {
+  await store.commitAttempt(attempt())
+  now = T0 + 24 * H
+  await store.commitAttempt(attempt(second))
+}
+
+describe('answers survive', () => {
+  it('AC14: the same event twice changes state once', async () => {
+    const e = attempt()
+    expect((await store.commitAttempt(e)).duplicate).toBe(false)
+    now += H
+    expect(await store.commitAttempt(e)).toMatchObject({ duplicate: true, gateRevision: 1, word: { revision: 1 } })
+    expect(await store.attemptsSince(0)).toHaveLength(1)
+  })
+  it('AC14/AC20: a write that lands but loses its reply is not doubled', async () => {
+    const mode = { fail: 'after' as 'after' | null }
+    await box.enqueue(ev())
+    expect(await box.drain(flaky(mode))).toMatchObject({ remaining: 1, error: { message: 'connection lost' } })
+    mode.fail = null
+    expect(await box.drain(flaky(mode))).toMatchObject({ sent: 1, remaining: 0 })
+    expect(await store.attemptsSince(0)).toHaveLength(1)
+  })
+  it('AC16: offline answers stay pending, block the gate and gain no time', async () => {
+    const mode = { fail: 'before' as 'before' | null }
+    await box.enqueue(ev({ observedAt: T0 }))
+    await box.enqueue(ev({ ...second, observedAt: T0 + 24 * H }))
+    now = T0 + 24 * H
+    await box.drain(flaky(mode))
+    const waiting = await box.pending()
+    expect(waiting).toHaveLength(2)
+    expect(await store.confirmGate(corpus, waiting.length)).toMatchObject({ ok: false, blockers: [{ type: 'pending_sync', count: 2 }, { type: 'facet' }] })
+    mode.fail = null
+    await box.drain(flaky(mode))
+    const snap = await store.load(corpus)
+    expect(snap.words.get('de-a0')!.facets.article).toMatchObject({ status: 'awaiting_delay', firstPass: { at: now } })
+  })
+  it('replays in order', async () => {
+    for (const a of ['der', 'das', 'die']) await box.enqueue(ev({ answer: a }))
+    await Promise.all([box.drain(store), box.drain(store)]) // a second call joins the first
+    const saved = (await store.attemptsSince(0)).sort((a, b) => a.seq - b.seq)
+    expect(saved.map((a) => a.answer)).toEqual(['der', 'das', 'die'])
+  })
+  it('pending answers survive a restart', async () => {
+    await box.enqueue(ev())
+    box.close()
+    expect(await (await Outbox.open(`u${n}`)).pending()).toHaveLength(1)
+  })
+  it('AC11: an answer for a locked batch is refused, set aside, and does not block the queue', async () => {
+    await box.enqueue(ev({ entryId: 'de-b0', batchId: 2 }))
+    await box.enqueue(ev())
+    expect(await box.drain(store)).toMatchObject({ sent: 1, remaining: 0 })
+    expect(await box.rejected()).toHaveLength(1)
+    expect((await store.load(corpus)).words.has('de-b0')).toBe(false)
+  })
+  it('AC15: two devices on one word keep both answers', async () => {
+    const other = await LocalStore.open(`s${n}`, () => now)
+    await Promise.all([store.commitAttempt(attempt()), other.commitAttempt(attempt({ facetId: 'plural', templateId: 'plural.from-singular' }))])
+    expect(Object.keys((await store.load(corpus)).words.get('de-a0')!.facets).sort()).toEqual(['article', 'plural'])
+  })
+  it('pending answers guide planning without touching confirmed state', async () => {
+    const snap = await store.load(corpus)
+    const view = withPending(snap, [attempt()], now)
+    expect(view.words.get('de-a0')!.facets.article!.status).toBe('awaiting_delay')
+    expect(snap.words.size).toBe(0)
+    expect(getGateState(snap, corpus, now, 1).kind).toBe('locked')
+  })
+})
+
+describe('gate transaction', () => {
+  it('AC10/AC17: two devices open one batch, once', async () => {
+    await pass()
+    const other = await LocalStore.open(`s${n}`, () => now)
+    const r = await Promise.all([store.confirmGate(corpus, 0), other.confirmGate(corpus, 0)])
+    expect(r.filter((x) => x.ok)).toHaveLength(1)
+    expect((await store.load(corpus)).user.introducedThrough).toBe(2)
+  })
+  it('AC17: a review failing at the same moment stops the gate', async () => {
+    await pass()
+    now += 3 * 24 * H
+    await store.commitAttempt(attempt({ outcome: 'wrong' }))
+    expect((await store.confirmGate(corpus, 0)).ok).toBe(false)
+  })
+})
+
+describe('own data', () => {
+  it('AC21: a content update migrates once', async () => {
+    await pass()
+    const next = structuredClone(corpus)
+    next.manifest = { ...next.manifest, corpusVersion: 'test-2', history: [V, 'test-2'], changes: [{ fromVersion: V, entryId: 'de-a0', facetIds: ['article'], reason: 'x' }] }
+    expect(await store.migrate(next)).toBe(1)
+    expect(await store.migrate(next)).toBe(0)
+    const snap = await store.load(next)
+    expect(snap.user.corpusVersion).toBe('test-2')
+    expect(snap.words.get('de-a0')!.facets.article!.status).toBe('needs_practice')
+    expect(await store.attemptsSince(0)).toHaveLength(2)
+  })
+  it('AC22: export holds versions and every confirmed record', async () => {
+    await pass()
+    await store.confirmGate(corpus, 0)
+    const d = await store.exportAll()
+    expect(d).toMatchObject({ formatVersion: 1, corpusVersion: V, user: { introducedThrough: 2 } })
+    expect([d.attempts.length, d.words.length, d.gates.length]).toEqual([2, 1, 1])
+  })
+  it('AC19: purge and delete leave nothing behind', async () => {
+    await pass()
+    await box.enqueue(ev())
+    await box.saveDraft({ x: 1 })
+    await box.purge()
+    expect([await box.pending(), await box.draft()]).toEqual([[], null])
+    await store.deleteAll(() => {})
+    expect((await store.load(corpus)).words.size).toBe(0)
+  })
+})
