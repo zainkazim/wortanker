@@ -6,6 +6,7 @@ import { Journey } from '../screens/Journey.tsx'
 import { Login } from '../screens/Login.tsx'
 import { Practice } from '../screens/Practice.tsx'
 import { Progress } from '../screens/Progress.tsx'
+import { Reports } from '../screens/Reports.tsx'
 import { References } from '../screens/References.tsx'
 import { DeleteButton, Settings } from '../screens/Settings.tsx'
 import { Today } from '../screens/Today.tsx'
@@ -38,13 +39,13 @@ const TABS = [
 ] as const
 
 function Shell() {
-  const { app, corpus, snapshot } = useApp()
+  const { app, corpus, snapshot, saveFailed } = useApp()
   useStudyTimer()
   // Study needs a starting level; reading and settings do not.
   const { pathname } = useLocation()
   const choosing = !snapshot!.user.level && /^\/(today|journey|practice|progress|tonight)/.test(pathname)
   useEffect(() => {
-    const visible = () => { if (document.visibilityState === 'visible') void app.onVisible(); else void app.saveSession() }
+    const visible = () => { if (document.visibilityState === 'visible') void app.storageWorks().then((ok) => (ok ? app.onVisible() : location.reload())); else void app.saveSession() }
     const online = () => void app.syncNow()
     const retry = setInterval(() => { if (app.state.sync === 'waiting') void app.syncNow() }, 30_000)
     document.addEventListener('visibilitychange', visible)
@@ -62,6 +63,7 @@ function Shell() {
       {/* Not while practising: there the question needs the space, and has its own button for mistakes. */}
       {corpus!.manifest.status === 'draft' && /^\/(journey|dictionary|word)/.test(pathname) && <p className="draft">Draft word list, not checked by a German teacher. Found a mistake? Tap “Report a mistake” on that word.</p>}
       <UpdatePrompt />
+      {saveFailed && <div className="notice" role="alert"><p><strong>Your last step was not saved.</strong> The answers before it are safe. If this keeps happening, free some space on your phone.</p><button onClick={() => location.reload()}>Open again</button></div>}
       <main id="main">{choosing ? <Welcome /> : <Outlet />}</main>
       <nav aria-label="Main">
         {TABS.map(([to, label, d]) => <NavLink key={to} to={to}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>{label}</NavLink>)}
@@ -89,6 +91,7 @@ export function App() {
           <Route path="/tonight" element={<Tonight />} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/guide" element={<Guide />} />
+          <Route path="/reports" element={<Reports />} />
           <Route path="/references" element={<References />} />
           <Route path="*" element={<Navigate to="/journey" replace />} />
         </Route>

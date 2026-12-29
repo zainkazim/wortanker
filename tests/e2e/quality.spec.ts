@@ -38,7 +38,7 @@ for (const colorScheme of ['light', 'dark'] as const) test(`AC26: every screen p
   await check(page, 'why dialog')
   await page.keyboard.press('Escape')
   await expect(page.getByRole('button', { name: 'Why?' })).toBeFocused()
-  for (const p of ['/dictionary', '/word/de-strasse-noun', '/word/de-aufstehen-verb', '/journey', '/progress', '/tonight', '/settings', '/references', '/guide', '/word/grammar-accusative']) {
+  for (const p of ['/dictionary', '/word/de-strasse-noun', '/word/de-aufstehen-verb', '/journey', '/progress', '/tonight', '/settings', '/references', '/reports', '/guide', '/word/grammar-accusative']) {
     await page.goto(p)
     await check(page, p)
   }

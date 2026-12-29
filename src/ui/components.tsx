@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react'
+import { Link } from 'react-router'
 import { useApp } from '../app/context.tsx'
 import { useSpeech } from '../app/speech.ts'
 import type { Entry, FacetDisplay, FacetId } from '../engine/types.ts'
@@ -74,15 +75,16 @@ export function ReportProblem({ entryId, facetId = null, templateId = null }: { 
   const [open, setOpen] = useState(false)
   const [text, setText] = useState('')
   const [note, setNote] = useState('')
+  const [saved, setSaved] = useState(false)
   const id = useId()
   const send = async () => {
-    try { await app.report(entryId, facetId, templateId, text.trim()); setNote('Report saved.'); setText(''); setOpen(false) }
+    try { await app.report(entryId, facetId, templateId, text.trim()); setNote('Report saved.'); setSaved(true); setText(''); setOpen(false) }
     catch { setNote('The report could not be saved. Try again when you are online.') }
   }
   return (
     <>
       <button type="button" className="quiet" onClick={() => setOpen(true)}>Report a mistake</button>
-      <span role="status" className="muted small">{note}</span>
+      <span role="status" className="muted small">{note}</span>{saved && <> <Link to="/reports">See your reports</Link></>}
       <Dialog title="Report a mistake" open={open} onClose={() => setOpen(false)}>
         <form onSubmit={(e) => { e.preventDefault(); void send() }}>
           <label htmlFor={id}>What is wrong?</label>

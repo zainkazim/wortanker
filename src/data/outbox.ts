@@ -78,6 +78,9 @@ export class Outbox {
   async draft<T>(): Promise<T | null> { return ((await this.db.get('meta', 'draft')) as T | undefined) ?? null }
   async clearDraft() { await this.db.delete('meta', 'draft') }
 
+  async setBackupAt(ms: number) { await this.db.put('meta', ms, 'backupAt') }
+  async backupAt(): Promise<number | null> { return ((await this.db.get('meta', 'backupAt')) as number | undefined) ?? null }
+
   /** Last confirmed state, for starting offline. */
   async cache(s: Snapshot) { await this.db.put('meta', s, 'snapshot') }
   async cached(): Promise<Snapshot | null> { return ((await this.db.get('meta', 'snapshot')) as Snapshot | undefined) ?? null }

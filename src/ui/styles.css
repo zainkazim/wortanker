@@ -21,7 +21,7 @@
 /* iPhone only: follow the text size chosen in the phone's settings. */
 @supports (-webkit-touch-callout: none) { :root { font: -apple-system-body; font-family: system-ui, sans-serif; line-height: 1.5; } }
 * { box-sizing: border-box; }
-body { margin: 0; }
+body { margin: 0; color: var(--ink); background: var(--canvas); }
 h1 { font-size: 1.75rem; line-height: 1.25; margin: 1rem 0; overflow-wrap: anywhere; }
 h1:focus { outline: none; }
 h2 { font-size: 1.15rem; margin: 0 0 .5rem; }
@@ -156,3 +156,4 @@ button, a, summary, label { -webkit-tap-highlight-color: transparent; touch-acti
 html { scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
 .thumb { position: sticky; bottom: calc(64px + env(safe-area-inset-bottom)); z-index: 1; background: var(--surface); padding: .5rem 0; margin: .5rem 0 0; }
 .thumb .big { margin-top: 0; }
+.wrap { overflow-wrap: anywhere; white-space: pre-wrap; }

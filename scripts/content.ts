@@ -4,6 +4,8 @@ import { allItems, type FactRecord, type ReviewRecord } from '../content/expand.
 import { CONTENT } from '../content/config.ts'
 import { POLICY } from '../src/engine/policy.ts'
 import type { Manifest } from '../src/engine/types.ts'
+import { createHash } from 'node:crypto'
+import { pack } from '../src/content/pack.ts'
 import { factCheck } from './factcheck.ts'
 import { parseCsv, toCsv } from './csv.ts'
 import { validateEntries } from './validate.ts'
@@ -29,17 +31,20 @@ switch (cmd) {
     rmSync('public/content', { recursive: true, force: true }) // generated folder only
     mkdirSync(dir, { recursive: true })
     const batchIds = [...new Set(entries.map((e) => e.batchId))]
+    const words = JSON.stringify(pack(entries))
+    // The name changes with the text, so a browser can keep the file for good and download it once.
+    const file = `words-${createHash('sha256').update(words).digest('hex').slice(0, 10)}.json`
     const manifest: Manifest = {
       corpusVersion: CONTENT.corpusVersion, policyVersion: POLICY.version, status: CONTENT.status,
       plannedEntries: CONTENT.plannedEntries, plannedBatches: CONTENT.plannedBatches, levels: CONTENT.levels,
       batches: batchIds.map((id) => {
         const list = entries.filter((e) => e.batchId === id)
-        return { id, title: CONTENT.titles[id] ?? `Batch ${id}`, file: 'words.json', entryIds: list.map((e) => e.id) }
+        return { id, title: CONTENT.titles[id] ?? `Batch ${id}`, file, entryIds: list.map((e) => e.id) }
       }),
       history: CONTENT.history, changes: CONTENT.changes,
     }
     // One file for all stages: many small downloads mean one stalled connection keeps the app from opening.
-    writeFileSync(`${dir}/words.json`, JSON.stringify(entries))
+    writeFileSync(`${dir}/${file}`, words)
     writeFileSync(`${dir}/manifest.json`, JSON.stringify(manifest))
     writeFileSync('public/content/current.json', JSON.stringify({ corpusVersion: CONTENT.corpusVersion }))
     console.log(`Built ${entries.length} entries in ${batchIds.length} batch(es), version ${CONTENT.corpusVersion}.`)

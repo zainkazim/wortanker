@@ -1,6 +1,7 @@
 import { cleanEnglish, searchKeys } from '../engine/normalise.ts'
 import { bandOf, type Band } from '../engine/levels.ts'
 import type { Corpus, Entry, Level, Manifest, PartOfSpeech } from '../engine/types.ts'
+import { unpack, type Packed } from './pack.ts'
 
 export async function loadCorpus(root = '/', fetcher: typeof fetch = fetch): Promise<Corpus> {
   const get = async <T,>(path: string): Promise<T> => {
@@ -13,23 +14,26 @@ export async function loadCorpus(root = '/', fetcher: typeof fetch = fetch): Pro
   const base = `${root}content/${corpusVersion}`
   const manifest = await get<Manifest>(`${base}/manifest.json`)
   const names = [...new Set(manifest.batches.map((b) => b.file))]
-  const files = await Promise.all(names.map((f) => get<Entry[]>(`${base}/${f}`)))
-  return { manifest, entries: new Map(files.flat().map((e) => [e.id, e])) }
+  const files = await Promise.all(names.map((f) => get<Packed | Entry[]>(`${base}/${f}`)))
+  return { manifest, entries: new Map(files.flatMap(unpack).map((e) => [e.id, e])) }
 }
 
 export interface Filters { pos?: PartOfSpeech; level?: Level; band?: Band }
 interface Indexed { entry: Entry; de: string[]; en: string[] }
 
-/** In-memory index; built once per word list. */
+const german = new Intl.Collator('de') // far quicker than localeCompare for thousands of words
+
+/** In-memory index; built once per word list, at the first search, so it does not hold up the start. */
 export function createSearch(entries: Iterable<Entry>) {
-  const index: Indexed[] = [...entries].filter((e) => e.partOfSpeech !== 'grammar').map((entry) => ({
+  let index: Indexed[] | null = null
+  const build = () => [...entries].filter((e) => e.partOfSpeech !== 'grammar').map((entry): Indexed => ({
     entry,
     de: [entry.headword, entry.forms.plural, entry.forms.participle, entry.forms.presentEr].filter((x): x is string => !!x).flatMap(searchKeys),
     en: entry.senses.flatMap((s) => s.meaningEn.split(/[;,]/)).concat(entry.assessment.acceptedEn).map(cleanEnglish),
-  }))
-  index.sort((a, b) => a.entry.headword.localeCompare(b.entry.headword, 'de'))
+  })).sort((a, b) => german.compare(a.entry.headword, b.entry.headword))
 
   return (query: string, filters: Filters = {}): Entry[] => {
+    index ??= build()
     const keys = searchKeys(query.replace(/^(der|die|das)\s+/i, ''))
     const en = cleanEnglish(query)
     const scored: { entry: Entry; score: number }[] = []

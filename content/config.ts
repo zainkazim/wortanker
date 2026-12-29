@@ -3,8 +3,8 @@ import { readStage } from './stage-files.ts'
 import type { ContentChange } from '../src/engine/types.ts'
 /** Bump `corpusVersion` and append to `history` for every content release. */
 export const CONTENT = {
-  corpusVersion: '2026.12.3-draft',
-  history: ['2026.12.0-draft', '2026.12.1-draft', '2026.12.2-draft', '2026.12.3-draft'],
+  corpusVersion: '2026.12.4-draft',
+  history: ['2026.12.0-draft', '2026.12.1-draft', '2026.12.2-draft', '2026.12.3-draft', '2026.12.4-draft'],
   status: 'draft' as 'draft' | 'published',
   plannedEntries: LEVELS.at(-1)!.last * 100,
   plannedBatches: LEVELS.at(-1)!.last,
