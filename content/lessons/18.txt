@@ -1,0 +1,70 @@
+@ passive-past | wurde gemacht: the passive in the past
+= The past passive uses wurde + participle: Das Handy wurde repariert.
++ News, reports and processes in the past.
+- In the Perfekt it is worden, not geworden: Das Handy ist repariert worden.
+* ich wurde, du wurdest, er wurde
+* wir wurden, ihr wurdet, sie wurden
+* The participle goes to the end.
+> Die Datei wurde gelöscht. | The file was deleted.
+> Die Fotos wurden gestern gemacht. | The photos were taken yesterday.
+> Das Passwort ist geändert worden. | The password has been changed.
+? Die E-Mail ___ gestern geschickt. | The email was sent yesterday. | wurde || Der Computer ___ 1941 gebaut. | The computer was built in 1941. | wurde
+? Die Daten ___ gelöscht. | The data were deleted. | wurden || Zwei Handys ___ gestohlen. | Two phones were stolen. | wurden
+? Das Programm wurde ___. (installieren) | The program was installed. | installiert || Der Artikel wurde schnell ___. (schreiben) | The article was written quickly. | geschrieben
+? Das Handy ist repariert ___. (worden / geworden) | The phone has been repaired. | worden || Die Nachricht ist gelesen ___. (worden / geworden) | The message has been read. | worden
+@ passive-modal | muss gemacht werden
+= With a modal verb the passive ends in participle + werden: Der Akku muss geladen werden.
++ Rules, instructions, things that need doing.
+- In the past only the modal changes: Der Akku musste geladen werden.
+* kann geöffnet werden = can be opened
+* darf nicht kopiert werden = must not be copied
+* Order at the end: participle, then werden
+> Das Passwort muss geändert werden. | The password has to be changed.
+> Die Datei kann nicht geöffnet werden. | The file cannot be opened.
+> Das darf nicht vergessen werden. | That must not be forgotten.
+? Der Akku muss geladen ___. | The battery has to be charged. | werden || Das Bild kann gespeichert ___. | The picture can be saved. | werden
+? Das Gerät muss ___ werden. (reparieren) | The device has to be repaired. | repariert || Die Datei kann ___ werden. (löschen) | The file can be deleted. | gelöscht
+? Der Text darf nicht ___. (kopieren, Passiv) | The text must not be copied. | kopiert werden || Das Update muss ___. (installieren, Passiv) | The update has to be installed. | installiert werden
+? Gestern ___ alles neu gestartet werden. (müssen) | Yesterday everything had to be restarted. | musste || Das Problem ___ gestern nicht gelöst werden. (können) | The problem could not be solved yesterday. | konnte
+@ relative-prepositions | das Handy, mit dem ich telefoniere
+= The preposition comes before the relative word and decides the case: der Freund, mit dem ich spreche.
++ Verbs and phrases with a preposition.
+- For places you can also use wo: die Stadt, wo ich wohne.
+* mit + dative: mit dem, mit der, mit denen
+* für + accusative: für den, für die, für das
+* The verb goes to the end.
+> Das ist die App, mit der ich lerne. | That is the app I learn with.
+> Der Film, über den alle reden, ist langweilig. | The film everyone is talking about is boring.
+> Die Leute, mit denen ich arbeite, sind nett. | The people I work with are nice.
+? Das ist der Computer, mit ___ ich arbeite. | That is the computer I work with. | dem || Das ist das Handy, mit ___ ich fotografiere. | That is the phone I take photos with. | dem
+? Das ist die App, mit ___ ich lerne. | That is the app I learn with. | der || Das ist die Freundin, von ___ ich erzählt habe. | That is the friend I told you about. | der
+? Der Film, für ___ ich bezahlt habe, war schlecht. | The film I paid for was bad. | den || Der Bus, auf ___ ich warte, kommt nicht. | The bus I am waiting for is not coming. | den
+? Die Leute, mit ___ ich chatte, wohnen weit weg. | The people I chat with live far away. | denen || Das sind Freunde, bei ___ ich gewohnt habe. | Those are friends I lived with. | denen
+@ relative-was | alles, was ich weiß
+= After alles, etwas, nichts, vieles and das, use was as the relative word: Das ist alles, was ich weiß.
++ Also for a whole sentence: Er kam nicht, was mich ärgerte.
+- After a normal noun use der, die, das: das Buch, das ich lese.
+* alles, was du brauchst
+* nichts, was hilft
+* das, was er sagt
+> Glaub nicht alles, was im Internet steht! | Do not believe everything on the internet!
+> Es gibt nichts, was mich stört. | There is nothing that bothers me.
+> Das, was sie schreibt, ist falsch. | What she writes is wrong.
+? Das ist alles, ___ ich weiß. | That is all I know. | was || Es gibt nichts, ___ ich lieber mache. | There is nothing I would rather do. | was
+? Das ist das Programm, ___ ich benutze. (was / das) | That is the program I use. | das || Das ist etwas, ___ ich nicht verstehe. (was / das) | That is something I do not understand. | was
+? Er hat nicht geantwortet, ___ mich ärgert. | He has not replied, which annoys me. | was || Sie hat gewonnen, ___ uns alle freut. | She has won, which makes us all happy. | was
+? Alles, was er ___, ist wahr. (sagen) | Everything he says is true. | sagt || Das, was du ___, ist interessant. (lesen) | What you are reading is interesting. | liest
+@ brauchen-zu | nicht brauchen zu: you do not have to
+= Du brauchst nicht zu kommen = you do not have to come. Use it with nicht, kein or nur.
++ The negative of müssen.
+- Nicht dürfen is a ban: Du darfst nicht kommen = you must not come.
+* Du brauchst nicht zu warten.
+* Du brauchst nur zu klicken.
+* Separable: Du brauchst nicht anzurufen.
+> Sie brauchen kein Passwort einzugeben. | You do not have to enter a password.
+> Du brauchst nur hier zu klicken. | You only have to click here.
+> Er braucht morgen nicht zu arbeiten. | He does not have to work tomorrow.
+? Du brauchst nicht ___ warten. | You do not have to wait. | zu || Du brauchst nur hier ___ klicken. | You only have to click here. | zu
+? Du ___ das nicht zu lesen. (kein Muss) | You do not have to read that. | brauchst || Er ___ heute nicht zu kochen. (kein Muss) | He does not have to cook today. | braucht
+? Sie brauchen nicht ___. (anrufen) | You do not have to call. | anzurufen || Du brauchst das nicht ___. (ausdrucken) | You do not have to print that out. | auszudrucken
+? Hier ist es verboten: Du ___ hier nicht telefonieren. (brauchst / darfst) | It is forbidden here: you must not make calls here. | darfst || Es ist freiwillig: Du ___ nicht mitzumachen. (brauchst / darfst) | It is voluntary: you do not have to join in. | brauchst

@@ -1,0 +1,105 @@
+# Work, school and learning
+[nouns]
+das Büro|+s|office|Ich bin heute im ___.|I am in the office today.
+die Firma|Firmen|company,firm|Die ___ ist in Stuttgart.|The company is in Stuttgart.
+der Chef|+s|boss|Mein ___ ist sehr nett.|My boss is very nice.|male
+die Chefin|+nen|boss|Die ___ ist heute krank.|The boss is ill today.|female
+die Kollegin|+nen|colleague|Meine ___ hilft mir oft.|My colleague often helps me.|female
+die Stelle|+n|job,position,place|Ich suche eine neue ___.|I am looking for a new job.
+der Arbeitsplatz|Arbeitsplätze|workplace,job|Mein ___ ist am Fenster.|My workplace is by the window.
+der Lohn|Löhne|wage,pay,wages|Der ___ kommt am Ende des Monats.|The wages come at the end of the month.
+der Feierabend|+e|end of the working day,finishing time|Um fünf habe ich ___.|I finish work at five.
+der Handwerker|=|craftsman,workman,tradesman|Der ___ kommt um acht.|The workman is coming at eight.
+der Techniker|=|technician|Der ___ repariert den Computer.|The technician is repairing the computer.
+der Ingenieur|+e|engineer|Mein Vater ist ___.|My father is an engineer.|male
+der Mechaniker|=|mechanic|Der ___ prüft das Auto.|The mechanic is checking the car.
+der Polizist|+en|policeman,police officer|Der ___ hilft uns.|The policeman is helping us.|male
+der Friseursalon|+s|hair salon,hairdresser's|Sie arbeitet in einem ___.|She works in a hair salon.
+der Sekretär|+e|secretary|Der ___ schreibt den Brief.|The secretary is writing the letter.|male
+die Hausfrau|+en|housewife|Meine Oma war ___.|My grandma was a housewife.
+der Rentner|=|pensioner,retired person|Mein Opa ist ___.|My grandpa is a pensioner.
+das Formular|+e|form|Bitte füllen Sie das ___ aus!|Please fill in the form!
+die Unterschrift|+en|signature|Hier fehlt noch Ihre ___.|Your signature is still missing here.
+der Schüler|=|pupil,student|Der ___ macht seine Aufgaben.|The pupil is doing his homework.|at school
+die Klasse|+n|class,grade|In der ___ sind 25 Kinder.|There are 25 children in the class.
+der Unterricht|-|lessons,classes,teaching|Der ___ beginnt um acht.|Lessons begin at eight.
+das Fach|Fächer|subject|Mein liebstes ___ ist Mathe.|My favourite subject is maths.|school
+die Hausaufgabe|+n|homework|Die ___ ist sehr schwer.|The homework is very hard.
+der Test|+s|test|Der ___ war leicht.|The test was easy.
+die Note|+n|mark,grade,musical note|Ich habe eine gute ___ in Deutsch.|I have a good mark in German.
+das Zeugnis|+se|school report,certificate|Im Juli gibt es das ___.|The school report comes in July.
+die Übung|+en|exercise,practice|Diese ___ ist wichtig.|This exercise is important.
+die Aufgabe|+n|task,exercise|Diese ___ ist leicht.|This task is easy.
+das Beispiel|+e|example|Können Sie mir ein ___ geben?|Can you give me an example?
+der Satz|Sätze|sentence|Dieser ___ ist falsch.|This sentence is wrong.|words
+der Text|+e|text|Lesen Sie bitte den ___!|Please read the text!
+die Seite|+n|page,side|Das steht auf ___ zehn.|It is on page ten.
+der Buchstabe|+n|letter|Der erste ___ ist ein A.|The first letter is an A.|a, b, c
+die Grammatik|+en|grammar|Die deutsche ___ ist nicht leicht.|German grammar is not easy.
+das Wörterbuch|Wörterbücher|dictionary|Das Wort steht im ___.|The word is in the dictionary.
+die Universität|+en|university|Sie studiert an der ___ in Wien.|She studies at the university in Vienna.
+das Studium|Studien|studies,university course|Das ___ dauert drei Jahre.|The studies take three years.
+das Praktikum|Praktika|internship,work placement|Ich mache ein ___ bei einer Zeitung.|I am doing an internship at a newspaper.
+der Kindergarten|Kindergärten|kindergarten,nursery school|Mein Sohn geht in den ___.|My son goes to kindergarten.
+die Bibliothek|+en|library|Ich lerne in der ___.|I study in the library.
+die Kenntnis|+se|knowledge|Seine ___ der Stadt ist gut.|His knowledge of the city is good.
+die Information|+en|information|Diese ___ ist wichtig.|This information is important.
+der Zettel|=|note,slip of paper|Auf dem ___ steht eine Nummer.|There is a number on the note.
+der Drucker|=|printer|Der ___ hat kein Papier.|The printer has no paper.
+der Ordner|=|folder,file|Die Rechnung ist im ___.|The bill is in the folder.
+der Stundenplan|Stundenpläne|timetable,schedule|Der ___ hängt an der Wand.|The timetable is on the wall.|at school
+die Tafel|+n|board,blackboard|Die Lehrerin schreibt an die ___.|The teacher writes on the board.
+der Bleistift|+e|pencil|Bitte schreiben Sie mit ___!|Please write in pencil!
+der Kugelschreiber|=|ballpoint pen,biro|Der ___ schreibt nicht mehr.|The ballpoint pen does not write any more.
+die Mathematik|-|mathematics,maths,math|Er ist gut in ___.|He is good at mathematics.
+[verbs]
+studieren|~|study|Sie möchte in Berlin ___.|She would like to study in Berlin.|at university
+üben|~|practise,practice|Du musst jeden Tag ___.|You have to practise every day.
+unterrichten|~|teach|Sie will Deutsch ___.|She wants to teach German.
+korrigieren|~|correct|Können Sie bitte meinen Text ___?|Can you correct my text, please?
+prüfen|~|check,test,examine|Der Mechaniker muss das Auto ___.|The mechanic has to check the car.
+rechnen|rechnet|hat gerechnet|rechnete|calculate,do sums|Er kann gut ___.|He is good at calculating.
+notieren|~|note down,write down|Ich will die Nummer ___.|I want to note down the number.
+unterstreichen|unterstreicht|hat unterstrichen|unterstrich|underline|Bitte das Verb ___!|Please underline the verb!
+an+kreuzen|~|tick,mark with a cross|Bitte die richtige Antwort ___!|Please tick the right answer!
+übersetzen|~|translate|Kannst du den Satz ___?|Can you translate the sentence?
+nennen|nennt|hat genannt|nannte|name,call|Können Sie ein Beispiel ___?|Can you name an example?
+bedeuten|~|mean|Was soll das ___?|What is that supposed to mean?|a word
+kopieren|~|copy|Ich muss diese Seite ___.|I have to copy this page.
+telefonieren|~|talk on the phone,phone,make a call|Ich muss kurz ___.|I have to make a quick call.
+organisieren|~|organise,organize|Wir müssen das Fest ___.|We have to organise the party.
+leiten|~|lead,manage,run|Sie soll die Gruppe ___.|She is supposed to lead the group.
+sich an+strengen|~|make an effort,try hard|Du musst dich mehr ___.|You have to make more effort.|with sich
+verpassen|~|miss|Ich darf den Kurs nicht ___.|I must not miss the course.|bus, train or event
+fehlen|~|be missing,be absent|Ohne Grund darf man nicht ___.|You must not be absent without a reason.
+bitten|bittet|hat gebeten|bat|ask,request|Ich möchte Sie um Hilfe ___.|I would like to ask you for help.|for something; with um
+raten|rät|hat geraten|riet|guess,advise|Du darfst dreimal ___.|You may guess three times.
+aufschreiben|schreibt auf|hat aufgeschrieben|schrieb auf|write down|Ich muss mir das ___.|I have to write that down.
+nachschlagen|schlägt nach|hat nachgeschlagen|schlug nach|look up|Das Wort muss ich ___.|I have to look up the word.|in a dictionary
+klappen|~|work out,go well|Das wird schon ___!|It will work out!
+[adjectives]
+arbeitslos|unemployed,out of work|Mein Freund ist seit Mai ___.|My friend has been unemployed since May.
+beschäftigt|busy,employed|Ich bin gerade sehr ___.|I am very busy right now.
+fleißig|hard-working,diligent|Die Schüler sind sehr ___.|The pupils are very hard-working.
+faul|lazy,rotten|Mein Bruder ist sehr ___.|My brother is very lazy.
+klug|clever,smart|Das Mädchen ist sehr ___.|The girl is very clever.
+intelligent|intelligent|Affen sind sehr ___.|Monkeys are very intelligent.
+klar|clear|Ist alles ___?|Is everything clear?
+genau|exact,precise,exactly|Die Uhr ist sehr ___.|The clock is very precise.
+möglich|possible|Ist das heute noch ___?|Is that still possible today?
+nötig|necessary|Das ist nicht ___.|That is not necessary.|everyday word
+schriftlich|written,in writing|Die Prüfung ist ___.|The exam is written.
+mündlich|oral,spoken|Der zweite Teil ist ___.|The second part is oral.
+beruflich|professional,for work|Ich fahre ___ nach Wien.|I am going to Vienna for work.
+dumm|stupid,silly|Die Frage war nicht ___.|The question was not stupid.
+neugierig|curious|Kinder sind sehr ___.|Children are very curious.
+schulfrei|off school,free from school|Morgen ist ___.|There is no school tomorrow.
+[others]
+denn:conjunction|because,for|Ich lerne viel, ___ ich habe bald eine Prüfung.|I am studying a lot because I have an exam soon.|does not move the verb|conj_zero|Ich bleibe hier, denn ich ___ viel Arbeit. (ich habe)~I am staying here because I have a lot of work.~habe|Sie kommt nicht, denn sie ___ krank. (sie ist)~She is not coming because she is ill.~ist
+sondern:conjunction|but,but rather|Das ist kein Test, ___ eine Übung.|That is not a test but an exercise.|after a negative|conj_zero|Er arbeitet nicht, sondern er ___. (er schläft)~He is not working but sleeping.~schläft|Wir fahren nicht, sondern wir ___. (wir laufen)~We are not driving but walking.~laufen
+ob:conjunction|whether,if|Ich weiß nicht, ___ er kommt.|I do not know whether he is coming.||verb_last_any|Weißt du, ob sie heute ___? (sie arbeitet)~Do you know whether she is working today?~arbeitet|Ich frage, ob das richtig ___. (es ist)~I am asking whether that is right.~ist
+eigentlich:adverb|actually,really|Ich wollte ___ früher kommen.|I actually wanted to come earlier.||adverb_fixed|___ bin ich Lehrer, aber heute arbeite ich als Koch. (Eigentlich / Endlich)~Actually I am a teacher, but today I am working as a cook.~Eigentlich|Ich wollte ___ lernen, aber dann bin ich eingeschlafen. (eigentlich / endlich)~I actually wanted to study, but then I fell asleep.~eigentlich
+endlich:adverb|finally,at last|Wir haben ___ Ferien!|We finally have holidays!||adverb_first|Endlich ___ Pause! (wir haben)~At last we have a break!~haben wir|Endlich ___ fertig! (ich bin)~I am finally finished!~bin ich
+leider:adverb|unfortunately|Ich kann ___ nicht kommen.|Unfortunately I cannot come.||adverb_first|Leider ___ keine Zeit. (ich habe)~Unfortunately I have no time.~habe ich|Leider ___ die Bibliothek zu. (sein)~Unfortunately the library is closed.~ist
+natürlich:adverb|of course,naturally|Ich helfe dir ___!|Of course I will help you!||adverb_first|Natürlich ___ dir. (ich helfe)~Of course I will help you.~helfe ich|Natürlich ___ kommen. (du kannst)~Of course you can come.~kannst du
+als:conjunction|when,than|Ich war krank, ___ du angerufen hast.|I was ill when you called.|one time in the past|verb_last_any|Als ich klein ___, wohnten wir in Bonn. (ich war)~When I was little, we lived in Bonn.~war|Als er ankam, ___ alle. (alle schliefen: verb only)~When he arrived, everyone was asleep.~schliefen

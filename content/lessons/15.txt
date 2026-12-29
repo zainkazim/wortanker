@@ -1,0 +1,70 @@
+@ praeteritum-regular | The written past: ich reiste, er wartete
+= Regular verbs add -te in the simple past: er reiste, wir buchten. After t or d add -ete: er wartete.
++ Written stories, news and reports.
+- In conversation most people use the Perfekt: Ich habe gewartet.
+* ich reiste, du reistest, er reiste
+* wir reisten, ihr reistet, sie reisten
+* ich and er are the same; no -t at the end
+> Wir warteten zwei Stunden. | We waited for two hours.
+> Sie buchte ein Hotel. | She booked a hotel.
+> Er arbeitete am Flughafen. | He worked at the airport.
+? Er ___ den Flug. (buchen) | He booked the flight. | buchte || Sie ___ nach Rom. (reisen; eine Frau) | She travelled to Rome. | reiste
+? Wir ___ lange. (warten) | We waited for a long time. | warteten || Er ___ in Berlin. (arbeiten) | He worked in Berlin. | arbeitete
+? Ich ___ den Koffer. (packen) | I packed the suitcase. | packte || Ich ___ die Reise. (planen) | I planned the trip. | plante
+? Die Kinder ___ am Strand. (spielen) | The children played on the beach. | spielten || Die Leute ___ viele Fragen. (stellen) | The people asked many questions. | stellten
+@ praeteritum-irregular | The written past: er ging, sie kam
+= Irregular verbs change their vowel. Ich and er have no ending: ich ging, er ging.
++ Learn the form together with the verb.
+- Mixed verbs change the vowel and add -te: brachte, dachte, kannte, wusste.
+* gehen → ging, kommen → kam, fahren → fuhr
+* sehen → sah, geben → gab, nehmen → nahm
+* du gingst, wir gingen, ihr gingt
+> Der Zug kam zu spät. | The train came too late.
+> Wir fuhren durch die Nacht. | We drove through the night.
+> Ich wusste das nicht. | I did not know that.
+? Der Bus ___ nicht. (kommen) | The bus did not come. | kam || Er ___ zu Fuß. (gehen) | He went on foot. | ging
+? Wir ___ ans Meer. (fahren) | We drove to the sea. | fuhren || Wir ___ ein Taxi. (nehmen) | We took a taxi. | nahmen
+? Ich ___ den Unfall. (sehen) | I saw the accident. | sah || Sie ___ mir das Ticket. (geben; eine Frau) | She gave me the ticket. | gab
+? Ich ___ den Weg nicht. (kennen) | I did not know the way. | kannte || Er ___ mich zum Bahnhof. (bringen) | He took me to the station. | brachte
+@ plusquamperfekt | Before the past: nachdem ich gegessen hatte
+= For something that happened earlier than another past event, use hatte or war + participle.
++ Often with nachdem.
+- For present habits, nachdem goes with the Perfekt: Nachdem ich gegessen habe, lese ich.
+* haben verbs: ich hatte gebucht
+* sein verbs: der Zug war abgefahren
+* Nachdem wir gegessen hatten, gingen wir los.
+> Der Zug war schon abgefahren. | The train had already left.
+> Nachdem er angekommen war, rief er an. | After he had arrived, he called.
+> Ich hatte den Pass vergessen. | I had forgotten the passport.
+? Der Zug ___ schon abgefahren, als ich kam. | The train had already left when I came. | war || Sie ___ schon gegangen, als ich ankam. (eine Frau) | She had already gone when I arrived. | war
+? Ich ___ das Ticket vergessen und musste zurück. | I had forgotten the ticket and had to go back. | hatte || Wir ___ schon gegessen, als er kam. | We had already eaten when he came. | hatten
+? Nachdem ich gepackt ___, ging ich schlafen. | After I had packed, I went to bed. | hatte || Nachdem er aufgestanden ___, trank er Kaffee. | After he had got up, he drank coffee. | war
+? ___ wir gelandet waren, suchten wir ein Taxi. | After we had landed, we looked for a taxi. | Nachdem || ___ sie angerufen hatte, fuhr sie los. | After she had called, she set off. | Nachdem
+@ bevor-waehrend | bevor, während, bis, sobald
+= These time words send the verb to the end: Bevor ich fahre, tanke ich.
++ Ordering events in time.
+- Während is also a preposition: während der Reise.
+* bevor = before, während = while
+* bis = until, sobald = as soon as
+* Clause first, then the main verb: Bevor ich fahre, tanke ich.
+> Warte, bis der Zug hält! | Wait until the train stops!
+> Während ich fahre, hörst du Musik. | While I drive, you listen to music.
+> Ich rufe an, sobald ich da bin. | I will call as soon as I am there.
+? ___ wir losfahren, müssen wir tanken. | Before we set off, we have to fill up. | Bevor || Pack den Koffer, ___ du schlafen gehst! | Pack the suitcase before you go to bed! | bevor
+? ___ er fuhr, schlief ich. (zur gleichen Zeit) | While he was driving, I slept. | Während || Ich warte hier, ___ du zurückkommst. (Ende) | I will wait here until you come back. | bis
+? Ich rufe dich an, sobald ich angekommen ___. (sein) | I will call you as soon as I have arrived. | bin || Bevor der Flug ___, essen wir etwas. (beginnen) | Before the flight begins, we will eat something. | beginnt
+? Bevor ich reise, ___ das Hotel. (ich buche) | Before I travel, I book the hotel. | buche ich || Während wir warten, ___ Karten. (wir spielen) | While we wait, we play cards. | spielen wir
+@ obwohl-trotzdem | obwohl and trotzdem
+= Obwohl means although and sends the verb to the end. Trotzdem means still or anyway and the verb comes right after it.
++ Unexpected results.
+- Trotz (in spite of) stands before a noun: trotz des Wetters.
+* Obwohl es regnet, gehen wir los.
+* Es regnet. Trotzdem gehen wir los.
+* Same meaning, different word order.
+> Er fährt, obwohl er müde ist. | He is driving although he is tired.
+> Der Zug war voll. Trotzdem fand ich einen Platz. | The train was full. I found a seat anyway.
+> Obwohl wir früh losfuhren, kamen wir zu spät. | Although we set off early, we arrived late.
+? ___ es schneit, fährt der Bus. | Although it is snowing, the bus is running. | Obwohl || Er kam pünktlich, ___ es Stau gab. | He arrived on time although there was a traffic jam. | obwohl
+? Es schneit. ___ fährt der Bus. | It is snowing. The bus is running anyway. | Trotzdem || Ich bin müde, ___ fahre ich weiter. | I am tired, but I am still driving on. | trotzdem
+? Obwohl das Hotel teuer ___, war es schmutzig. (sein) | Although the hotel was expensive, it was dirty. | war || Sie reist allein, obwohl sie Angst ___. (haben) | She travels alone although she is afraid. | hat
+? Es regnet. Trotzdem ___ spazieren. (wir gehen) | It is raining. We are going for a walk anyway. | gehen wir || Es ist spät. Trotzdem ___ noch. (ich arbeite) | It is late. I am still working anyway. | arbeite ich

@@ -1,0 +1,70 @@
+@ dass-clauses | Ich glaube, dass …
+= Dass joins a thought to a sentence, and the verb goes to the end: Ich hoffe, dass du kommst.
++ After glauben, hoffen, wissen, sagen, finden, es ist schön.
+- You can leave out dass and use normal order: Ich hoffe, du kommst.
+* dass (conjunction) has two s; das is the article or pronoun
+* Ich finde, dass der Film gut ist.
+* The comma comes before dass.
+> Ich weiß, dass er recht hat. | I know that he is right.
+> Es ist schön, dass du da bist. | It is nice that you are here.
+> Sie sagt, dass sie keine Zeit hat. | She says that she has no time.
+? Ich hoffe, dass du bald ___. (kommen) | I hope that you will come soon. | kommst || Ich glaube, dass sie traurig ___. (sein) | I think that she is sad. | ist
+? Ich weiß, ___ er lügt. (das / dass) | I know that he is lying. | dass || ___ ist ein Geheimnis. (Das / Dass) | That is a secret. | Das
+? Er sagt, dass ___. (er hat Angst / er Angst hat) | He says that he is afraid. | er Angst hat || Ich finde, ___. (dass ist er nett / dass er nett ist) | I think that he is nice. | dass er nett ist
+? Ich hoffe, du ___ Zeit. (haben; ohne dass) | I hope you have time. | hast || Ich glaube, er ___ morgen. (kommen; ohne dass) | I think he is coming tomorrow. | kommt
+@ dative-accusative-order | Ich schenke dir das Buch: who gets what
+= The person is in the dative, the thing in the accusative. Usually the person comes first: Ich gebe meinem Bruder das Buch.
++ geben, schenken, zeigen, erzählen, schicken, bringen.
+- If the thing is a pronoun, it comes first: Ich gebe es ihm.
+* Ich schenke der Oma Blumen.
+* Ich zeige dir das Foto.
+* Ich zeige es dir.
+> Er schenkt seiner Frau einen Ring. | He gives his wife a ring.
+> Kannst du mir die Geschichte erzählen? | Can you tell me the story?
+> Ich schicke es dir morgen. | I will send it to you tomorrow.
+? Ich schenke ___ Mutter Blumen. (mein, die Mutter) | I am giving my mother flowers. | meiner || Er zeigt ___ Freund das Foto. (sein, der Freund) | He is showing his friend the photo. | seinem
+? Ich schenke meinem Opa ___ Krimi. (ein, der Krimi) | I am giving my grandpa a crime novel. | einen || Sie erzählt dem Kind ___ Witz. (ein, der Witz) | She tells the child a joke. | einen
+? Wo ist das Foto? – Ich zeige ___. (dir es / es dir) | Where is the photo? – I will show it to you. | es dir || Das Buch ist gut. Ich gebe ___. (es ihm / ihm es) | The book is good. I will give it to him. | es ihm
+? Kannst du ___ helfen? (wir) | Can you help us? | uns || Schreib ___ bitte eine Nachricht! (ich) | Please write me a message! | mir
+@ reflexive-prepositions | sich freuen auf, sich freuen über
+= Many feeling verbs have a fixed preposition with the accusative: sich freuen über (now), sich freuen auf (future).
++ sich ärgern über, sich interessieren für, sich verlieben in, sich erinnern an.
+- Angst haben vor takes the dative: Angst vor dem Hund.
+* Ich freue mich über das Geschenk. (I have it.)
+* Ich freue mich auf den Urlaub. (It is coming.)
+* Er interessiert sich für Musik.
+> Sie ärgert sich über den Lärm. | She is annoyed about the noise.
+> Ich erinnere mich an dich. | I remember you.
+> Er hat sich in sie verliebt. | He has fallen in love with her.
+? Ich freue mich ___ das Konzert morgen. | I am looking forward to the concert tomorrow. | auf || Danke! Ich freue mich sehr ___ dein Geschenk. | Thank you! I am very happy about your present. | über
+? Interessierst du dich ___ Kunst? | Are you interested in art? | für || Sie interessiert sich nicht ___ Sport. | She is not interested in sport. | für
+? Ich ärgere mich ___ das Wetter. | I am annoyed about the weather. | über || Erinnerst du dich ___ unseren Lehrer? | Do you remember our teacher? | an
+? Ich habe Angst vor ___ Hund. (der Hund) | I am afraid of the dog. | dem || Sie freut sich auf ___ Film. (der Film) | She is looking forward to the film. | den
+@ word-order-middle | Time, reason, how, place
+= In the middle of a German sentence the order is time, reason, how, place: Ich fahre morgen mit dem Bus nach Köln.
++ Longer main clauses.
+- You can move one part to the front for emphasis; the verb stays second.
+* wann? before wo?
+* wie? before wo?
+* Morgen fahre ich mit dem Bus nach Köln.
+> Wir gehen heute ins Theater. | We are going to the theatre today.
+> Er fährt am Montag mit dem Rad zur Arbeit. | On Monday he is cycling to work.
+> Sie war gestern allein im Kino. | She was at the cinema alone yesterday.
+? Wir gehen ___. (ins Kino heute / heute ins Kino) | We are going to the cinema today. | heute ins Kino || Ich war ___. (gestern im Theater / im Theater gestern) | I was at the theatre yesterday. | gestern im Theater
+? Er fährt ___. (mit dem Bus nach Bonn / nach Bonn mit dem Bus) | He is going to Bonn by bus. | mit dem Bus nach Bonn || Sie geht ___. (ins Konzert allein / allein ins Konzert) | She is going to the concert alone. | allein ins Konzert
+? Am Samstag ___ ins Stadion. (wir gehen) | On Saturday we are going to the stadium. | gehen wir || Heute Abend ___ einen Krimi. (ich lese) | This evening I am reading a crime novel. | lese ich
+? Ich treffe sie ___. (am Freitag im Café / im Café am Freitag) | I am meeting her at the café on Friday. | am Freitag im Café || Wir fahren ___. (ans Meer im Juli / im Juli ans Meer) | We are going to the sea in July. | im Juli ans Meer
+@ etwas-schoenes | etwas Schönes, nichts Neues
+= After etwas, nichts, viel and wenig an adjective becomes a noun with a capital letter and -es: etwas Schönes.
++ Things without a name.
+- After alles the ending is -e: alles Gute!
+* etwas Neues, nichts Besonderes
+* viel Interessantes
+* Alles Gute zum Geburtstag!
+> Ich möchte etwas Warmes trinken. | I would like to drink something warm.
+> Es gibt nichts Neues. | There is nothing new.
+> Alles Gute! | All the best!
+? Ich habe etwas ___ gehört. (lustig) | I heard something funny. | Lustiges || Möchtest du etwas ___? (süß) | Would you like something sweet? | Süßes
+? Es gibt nichts ___. (neu) | There is nothing new. | Neues || Das ist nichts ___. (schlimm) | That is nothing bad. | Schlimmes
+? Alles ___ zum Geburtstag! (gut) | Happy birthday! | Gute || Ich wünsche dir alles ___. (lieb) | I wish you all the best. | Liebe
+? Wir haben viel ___ gesehen. (interessant) | We saw a lot of interesting things. | Interessantes || Er erzählt wenig ___. (persönlich) | He tells little that is personal. | Persönliches

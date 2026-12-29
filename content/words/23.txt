@@ -1,0 +1,105 @@
+# Living, building and neighbourhood
+[nouns]
+das Gebäude|=|building|Das ___ ist hundert Jahre alt.|The building is a hundred years old.
+das Hochhaus|Hochhäuser|high-rise building,tower block,skyscraper|Sie wohnt in einem ___.|She lives in a high-rise building.
+das Einfamilienhaus|Einfamilienhäuser|detached house,single-family house|Sie bauen ein ___ am Stadtrand.|They are building a detached house on the edge of town.
+das Grundstück|+e|plot of land,property|Das ___ ist 500 Quadratmeter groß.|The plot of land is 500 square metres.
+das Stockwerk|+e|floor,storey|Der Aufzug hält in jedem ___.|The lift stops on every floor.|longer word for Stock
+der Dachboden|Dachböden|attic,loft|Auf dem ___ liegen alte Sachen.|There are old things in the attic.
+der Raum|Räume|room,space|Dieser ___ ist zu dunkel.|This room is too dark.|general word, not Zimmer
+der Zaun|Zäune|fence|Um den Garten steht ein ___.|There is a fence around the garden.
+die Mauer|+n|wall|Hinter der ___ ist ein Garten.|Behind the wall there is a garden.|outside, made of stone
+das Tor|+e|gate,goal|Das ___ zum Hof ist offen.|The gate to the yard is open.
+der Rasen|=|lawn|Der ___ ist zu hoch.|The lawn is too high.
+die Hecke|+n|hedge|Die ___ muss geschnitten werden.|The hedge has to be cut.
+das Beet|+e|flower bed,vegetable patch|Im ___ wachsen Tomaten.|Tomatoes are growing in the bed.
+die Umgebung|+en|surroundings,area|Die ___ ist sehr grün.|The surroundings are very green.
+der Stadtteil|+e|district,part of town|Dieser ___ ist sehr beliebt.|This district is very popular.
+die Nachbarschaft|+en|neighbourhood,neighborhood|In unserer ___ kennt man sich.|People know each other in our neighbourhood.
+die Einrichtung|+en|furnishings,institution,facility|Die ___ ist sehr modern.|The furnishings are very modern.
+die Ausstattung|+en|equipment,fittings|Die ___ der Küche ist gut.|The kitchen is well equipped.
+der Wasserhahn|Wasserhähne|tap,faucet|Der ___ tropft.|The tap is dripping.
+das Rohr|+e|pipe|Das ___ ist undicht.|The pipe is leaking.
+die Leitung|+en|pipe,line,management|Die elektrische ___ ist alt.|The electric line is old.|water, phone or power
+die Schraube|+n|screw|Am Regal fehlt eine ___.|A screw is missing from the shelf.
+der Schraubenzieher|=|screwdriver|Hast du einen ___?|Do you have a screwdriver?
+die Bohrmaschine|+n|drill|Der Nachbar leiht mir seine ___.|The neighbour is lending me his drill.
+die Stufe|+n|step,stair,level|Vorsicht, die letzte ___ ist hoch!|Careful, the last step is high!
+die Farbe|+n|colour,paint,color|Welche ___ soll die Wand haben?|What colour should the wall be?
+der Pinsel|=|paintbrush,brush|Der ___ ist zu dick.|The paintbrush is too thick.
+die Tapete|+n|wallpaper|Die alte ___ muss weg.|The old wallpaper has to go.
+der Stoff|+e|fabric,material,substance|Der ___ für die Vorhänge ist teuer.|The fabric for the curtains is expensive.
+das Leder|=|leather|Das Sofa ist aus ___.|The sofa is made of leather.
+die Baumwolle|-|cotton|Das Kissen ist aus ___.|The pillow is made of cotton.
+das Material|+ien|material|Dieses ___ ist sehr leicht.|This material is very light.
+der Schreibtisch|+e|desk|Mein ___ steht am Fenster.|My desk is by the window.
+die Kommode|+n|chest of drawers|Die Socken sind in der ___.|The socks are in the chest of drawers.
+der Kleiderschrank|Kleiderschränke|wardrobe,closet|Der ___ ist zu klein.|The wardrobe is too small.|only for clothes
+der Papierkorb|Papierkörbe|waste paper basket,wastepaper bin|Wirf das in den ___!|Throw that in the waste paper basket!
+der Korb|Körbe|basket|Im ___ liegt frisches Brot.|There is fresh bread in the basket.
+die Kerze|+n|candle|Auf dem Tisch brennt eine ___.|A candle is burning on the table.
+das Streichholz|Streichhölzer|match|Hast du ein ___ für die Kerze?|Do you have a match for the candle?
+das Feuerzeug|+e|lighter|Mein ___ ist leer.|My lighter is empty.
+der Staub|-|dust|Auf dem Regal liegt viel ___.|There is a lot of dust on the shelf.
+der Dreck|-|dirt,muck|Woher kommt der ganze ___?|Where does all the dirt come from?|spoken word
+der Fleck|+en|stain,spot|Auf dem Teppich ist ein ___.|There is a stain on the carpet.
+der Lappen|=|cloth,rag|Mit dem ___ wische ich den Tisch ab.|I wipe the table with the cloth.
+der Besen|=|broom|Der ___ steht in der Ecke.|The broom is in the corner.
+das Waschmittel|=|washing powder,detergent|Das ___ ist leer.|The washing powder has run out.
+der Wäschetrockner|=|tumble dryer,dryer|Der ___ braucht viel Strom.|The tumble dryer uses a lot of electricity.
+das Spielzeug|+e|toy|Das ___ liegt im ganzen Zimmer.|The toy is lying around the room.
+die Puppe|+n|doll|Die ___ hat blonde Haare.|The doll has blonde hair.
+die Wohngemeinschaft|+en|shared flat,flat share|Als Studentin lebte sie in einer ___.|As a student she lived in a shared flat.
+der Mitbewohner|=|flatmate,roommate|Mein ___ kocht sehr gut.|My flatmate cooks very well.
+der Makler|=|estate agent,real estate agent|Der ___ zeigt uns die Wohnung.|The estate agent is showing us the flat.
+[verbs]
+umbauen|baut um|hat umgebaut|baute um|convert,rebuild,renovate|Wir wollen den Dachboden ___.|We want to convert the attic.
+ab+reißen|reißt ab|hat abgerissen|riss ab|demolish,tear down|Sie wollen das alte Haus ___.|They want to demolish the old house.
+streichen|streicht|hat gestrichen|strich|paint,cancel|Ich will die Wand gelb ___.|I want to paint the wall yellow.|a wall or door
+bohren|~|drill|Ich muss ein Loch in die Wand ___.|I have to drill a hole in the wall.
+montieren|~|assemble,mount,install|Der Techniker soll die Lampe ___.|The technician is supposed to mount the lamp.
+befestigen|~|fasten,fix,attach|Du musst das Regal an der Wand ___.|You have to fix the shelf to the wall.
+wischen|~|wipe,mop|Ich muss noch den Boden ___.|I still have to mop the floor.
+fegen|~|sweep|Kannst du den Hof ___?|Can you sweep the yard?
+entfernen|~|remove|Den Fleck kann man leicht ___.|The stain is easy to remove.
+reinigen|~|clean|Der Teppich ist schmutzig, wir lassen ihn ___.|The carpet is dirty, we are having it cleaned.|formal word
+tropfen|~|drip|Der Wasserhahn darf nicht ___.|The tap must not drip.
+verstecken|~|hide|Wo soll ich den Schlüssel ___?|Where should I hide the key?
+schieben|schiebt|hat geschoben|schob|push|Wir müssen den Schrank an die Wand ___.|We have to push the cupboard to the wall.|along the floor
+heben|hebt|hat gehoben|hob|lift,raise|Allein kann ich das Sofa nicht ___.|I cannot lift the sofa on my own.
+werfen|wirft|hat geworfen|warf|throw|Du sollst den Ball nicht im Haus ___.|You should not throw the ball in the house.
+fassen|~|grasp,touch,hold|Kannst du das Seil ___?|Can you grasp the rope?
+an+fassen|~|touch|Bitte nichts ___!|Please do not touch anything!|with your hand
+klagen|~|complain,sue|Die Mieter ___ über den Lärm.|The tenants complain about the noise.|not reflexive
+sich ein+leben|~|settle in|In der neuen Stadt konnte er sich schnell ___.|He was able to settle in quickly in the new town.|with sich
+zusammen+leben|~|live together|Drei Generationen können gut ___.|Three generations can live together well.
+beenden|~|end,finish|Wir müssen die Arbeiten bis Mai ___.|We have to finish the work by May.
+erwarten|~|expect|Wir ___ heute Besuch.|We are expecting visitors today.
+zählen|~|count|Kannst du die Stühle ___?|Can you count the chairs?
+gucken|~|look,watch|Lass mich mal ___!|Let me have a look!|spoken word
+[adjectives]
+geräumig|spacious,roomy|Die Wohnung ist hell und ___.|The flat is bright and spacious.
+renovierungsbedürftig|in need of renovation|Das Haus ist billig, aber ___.|The house is cheap but in need of renovation.
+barrierefrei|accessible,barrier-free|Der Eingang ist ___.|The entrance is accessible.
+undicht|leaking,leaky|Das Dach ist ___.|The roof is leaking.
+stabil|stable,sturdy|Der Tisch ist sehr ___.|The table is very sturdy.
+locker|loose,relaxed|Die Schraube ist ___.|The screw is loose.
+steil|steep|Die Treppe ist sehr ___.|The stairs are very steep.
+schmal|narrow,slim|Der Flur ist lang und ___.|The hall is long and narrow.
+schief|crooked,leaning|Das Bild hängt ___.|The picture is hanging crooked.
+gerade|straight|Die Linie ist nicht ___.|The line is not straight.
+altmodisch|old-fashioned|Die Möbel sind ___.|The furniture is old-fashioned.
+ländlich|rural|Die Gegend ist sehr ___.|The area is very rural.
+städtisch|urban,municipal|Das Schwimmbad ist ___.|The swimming pool is municipal.
+bewohnt|inhabited,occupied|Das Haus ist nicht mehr ___.|The house is no longer inhabited.
+gepflegt|well-kept,well looked after|Der Garten ist sehr ___.|The garden is very well-kept.
+eingerichtet|furnished,equipped|Die Wohnung ist modern ___.|The flat is furnished in a modern way.|with style
+[others]
+herein:adverb|in,into here|Kommen Sie bitte ___!|Please come in!||adverb_fixed|Ich bin drinnen. Komm ___! (herein / hinaus)~I am inside. Come in!~herein|Es ist kalt, lass die Katze ___! (herein / nirgendwo)~It is cold, let the cat in!~herein
+hinaus:adverb|out,out there|Er geht in den Garten ___.|He goes out into the garden.||adverb_fixed|Ich bin drinnen und gehe jetzt ___. (hinaus / herein)~I am inside and am going out now.~hinaus|Sie sah zum Fenster ___. (hinaus / herein)~She looked out of the window.~hinaus
+daneben:adverb|next to it,beside it|Das Haus ist alt, die Garage ___ ist neu.|The house is old, the garage next to it is new.||adverb_fixed|Siehst du die Kirche? Direkt ___ wohne ich. (daneben / darunter)~Do you see the church? I live right next to it.~daneben|Hier ist der Tisch, der Stuhl steht ___. (daneben / darin)~Here is the table, the chair is next to it.~daneben
+darin:adverb|in it,inside it|Der Schrank ist voll, ___ sind alte Kleider.|The wardrobe is full; there are old clothes in it.||adverb_fixed|Ich habe einen Korb. ___ liegen Äpfel. (Darin / Daneben: im Korb)~I have a basket. There are apples in it.~Darin|Das ist mein Koffer. Was ist ___? (darin / daneben: im Koffer)~That is my suitcase. What is in it?~darin
+darunter:adverb|underneath,under it,below it|Wir wohnen im dritten Stock, ___ ist ein Büro.|We live on the third floor; there is an office underneath.||adverb_fixed|Heb das Kissen hoch, der Schlüssel liegt ___! (darunter / darin)~Lift the pillow, the key is underneath!~darunter|Ich wohne im 2. Stock, meine Oma ___ im 1. Stock. (darunter / hinaus)~I live on the second floor, my grandma below it on the first.~darunter
+mitten:adverb|in the middle,right in the middle|Das Haus steht ___ im Wald.|The house stands right in the middle of the forest.||adverb_fixed|Der Brunnen steht nicht am Rand, sondern ___ auf dem Platz. (mitten / hinaus)~The fountain is not at the edge but right in the middle of the square.~mitten|Es klingelte ___ in der Nacht, um drei Uhr. (mitten / daneben)~The bell rang in the middle of the night, at three o'clock.~mitten
+irgendwohin:adverb|somewhere,to some place|Ich habe den Hammer ___ gelegt.|I have put the hammer somewhere.|movement to a place|adverb_fixed|Ich möchte ___ fahren, egal wohin. (irgendwohin / nirgends)~I would like to go somewhere, no matter where.~irgendwohin|Stell die Kiste ___, wo Platz ist! (irgendwohin / daneben)~Put the box somewhere where there is space!~irgendwohin
+drüben:adverb|over there,on the other side|Unsere Nachbarn wohnen ___.|Our neighbours live over there.||adverb_fixed|Siehst du das Haus auf der anderen Seite, da ___? (drüben / herein)~Do you see the house on the other side, over there?~drüben|Hier ist es laut, aber ___ im Park ist es ruhig. (drüben / herein)~It is loud here, but over there in the park it is quiet.~drüben

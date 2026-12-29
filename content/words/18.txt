@@ -1,0 +1,105 @@
+# Media and technology
+[nouns]
+die Medien|ONLY|media|Die ___ berichten jeden Tag darüber.|The media report on it every day.
+das Netz|+e|network,net,internet|Hier habe ich kein ___.|I have no network here.
+die Webseite|+n|website,web page|Die ___ ist nur auf Deutsch.|The website is only in German.
+der Link|+s|link|Klick bitte auf den ___!|Please click on the link!|on a web page
+das Netzwerk|+e|network|In diesem ___ bin ich nicht angemeldet.|I am not registered on this network.|social or computer
+die Anwendung|+en|application,use|Diese ___ läuft auf jedem Handy.|This application runs on every phone.|software or use
+die Software|-|software|Die ___ muss aktualisiert werden.|The software has to be updated.
+das Betriebssystem|+e|operating system|Das ___ ist veraltet.|The operating system is outdated.
+die Festplatte|+n|hard drive,hard disk|Die ___ ist voll.|The hard drive is full.
+der Speicher|=|memory,storage|Der ___ von meinem Handy ist voll.|My phone's memory is full.
+das Ladegerät|+e|charger|Hast du ein ___ für mein Handy?|Do you have a charger for my phone?
+der Akku|+s|rechargeable battery,battery|Mein ___ ist gleich leer.|My battery is nearly empty.|in a phone
+die Taste|+n|key,button|Drücken Sie bitte die rote ___!|Please press the red button!|on a keyboard or device
+der Knopf|Knöpfe|button|Der grüne ___ startet die Maschine.|The green button starts the machine.|machine or shirt
+die Maus|Mäuse|mouse|Die ___ funktioniert nicht.|The mouse does not work.
+der Kopfhörer|=|headphones,pair of headphones|Der ___ ist sehr leicht.|The headphones are very light.
+der Lautsprecher|=|loudspeaker,speaker|Aus dem ___ kommt kein Ton.|No sound is coming from the loudspeaker.
+der Ton|Töne|sound,tone|Der Film hat keinen ___.|The film has no sound.
+das Mikrofon|+e|microphone|Sprechen Sie bitte ins ___!|Please speak into the microphone!
+die Aufnahme|+n|recording,admission,shot|Die ___ ist sehr alt.|The recording is very old.
+die Technik|+en|technology,technique|Die ___ entwickelt sich schnell.|Technology is developing quickly.
+die Erfindung|+en|invention|Das Rad ist eine wichtige ___.|The wheel is an important invention.
+der Erfinder|=|inventor|Der ___ wurde reich.|The inventor became rich.
+der Roboter|=|robot|Ein ___ putzt die Wohnung.|A robot is cleaning the flat.
+das Modell|+e|model|Das neue ___ ist kleiner.|The new model is smaller.
+die Störung|+en|fault,disturbance,disruption|Die ___ wird gerade repariert.|The fault is being repaired right now.|technical
+der Fernsehsender|=|TV channel,TV station|Dieser ___ zeigt nur Sport.|This TV channel shows only sport.
+der Sender|=|channel,station,transmitter|Auf welchem ___ läuft der Film?|Which channel is the film on?
+der Zuschauer|=|viewer,spectator|Der ___ kann per Telefon abstimmen.|The viewer can vote by phone.
+der Zuhörer|=|listener|Ein ___ stellte eine Frage.|A listener asked a question.
+der Leser|=|reader|Der ___ erfährt erst am Ende die Wahrheit.|The reader only learns the truth at the end.
+der Nutzer|=|user|Jeder ___ braucht ein Passwort.|Every user needs a password.
+der Kommentar|+e|comment,commentary|Unter dem Video steht ein böser ___.|There is a nasty comment under the video.
+der Journalismus|-|journalism|Guter ___ kostet Geld.|Good journalism costs money.
+die Presse|-|press|Die ___ schreibt viel über den Fall.|The press is writing a lot about the case.
+die Schlagzeile|+n|headline|Hast du die ___ gelesen?|Have you read the headline?
+das Interview|+s|interview|Der Minister gab ein ___.|The minister gave an interview.|in the media
+die Umfrage|+n|survey,poll|Laut einer ___ lesen viele keine Zeitung mehr.|According to a survey, many people no longer read a newspaper.
+das Thema|Themen|topic,subject,theme|Das ___ ist sehr aktuell.|The topic is very current.
+der Inhalt|+e|content,contents|Der ___ des Artikels ist falsch.|The content of the article is wrong.
+der Titel|=|title|Wie ist der ___ des Films?|What is the title of the film?
+die Serie|+n|series|Die ___ hat drei Staffeln.|The series has three seasons.
+die Folge|+n|episode,consequence|Heute kommt die letzte ___.|The last episode is on today.
+der Datenschutz|-|data protection,privacy|Der ___ ist im Internet wichtig.|Data protection is important on the internet.
+die Daten|ONLY|data|Ihre ___ sind bei uns sicher.|Your data is safe with us.
+die Sicherheit|+en|safety,security|Zur ___ solltest du das Passwort ändern.|For security you should change the password.
+der Zugang|Zugänge|access|Ich habe keinen ___ zum Internet.|I have no access to the internet.
+der Eintrag|Einträge|entry|Der ___ im Wörterbuch ist lang.|The entry in the dictionary is long.
+der Rundfunk|-|broadcasting,radio|Das Orchester spielt im ___.|The orchestra is playing on the radio.|formal word
+die Quizsendung|+en|quiz show|Mein Opa sieht gern eine ___.|My grandpa likes watching a quiz show.
+die Regel|+n|rule|Im Chat gibt es eine ___: Sei höflich!|There is one rule in the chat: be polite!
+[verbs]
+berichten|~|report|Die Zeitung will darüber ___.|The newspaper wants to report on it.|tell the news
+veröffentlichen|~|publish|Sie möchte ein Buch ___.|She would like to publish a book.
+erfinden|erfindet|hat erfunden|erfand|invent,make up|Er wollte eine neue Maschine ___.|He wanted to invent a new machine.
+klicken|~|click|Sie müssen hier ___.|You have to click here.
+tippen|~|type,tap|Sie kann sehr schnell ___.|She can type very fast.
+installieren|~|install|Du musst erst das Programm ___.|You have to install the program first.
+aktualisieren|~|update|Ich muss die App ___.|I have to update the app.
+herunter+fahren|fährt herunter|hat heruntergefahren|fuhr herunter|shut down|Bitte den Computer ___!|Please shut down the computer!
+aus+schalten|~|switch off,turn off|Bitte alle Handys ___!|Please switch off all mobile phones!|a device
+ein+schalten|~|switch on,turn on|Kannst du den Computer ___?|Can you switch on the computer?|a device
+laden|lädt|hat geladen|lud|load,charge|Ich muss mein Handy ___.|I have to charge my phone.
+übertragen|überträgt|hat übertragen|übertrug|broadcast,transfer,transmit|Der Sender wird das Spiel live ___.|The channel will broadcast the match live.
+verbinden|verbindet|hat verbunden|verband|connect,link|Du musst das Gerät mit dem Internet ___.|You have to connect the device to the internet.
+sich an+melden|~|register,log in,sign up|Auf der Webseite muss man sich ___.|You have to register on the website.|with sich
+an+bieten|bietet an|hat angeboten|bot an|offer|Wir können Ihnen eine Lösung ___.|We can offer you a solution.
+bieten|bietet|hat geboten|bot|offer,provide,bid|Das Internet kann viele Möglichkeiten ___.|The internet can offer many possibilities.|without prefix
+nutzen|~|use,make use of|Man sollte diese Chance ___.|You should make use of this chance.|make good use
+verwenden|~|use|Für den Text kannst du ein Wörterbuch ___.|For the text you can use a dictionary.|formal word
+bedienen|~|operate,serve|Meine Oma kann den Computer gut ___.|My grandma can operate the computer well.
+drehen|~|turn,shoot a film|Sie müssen den Schalter nach rechts ___.|You have to turn the switch to the right.
+vorlesen|liest vor|hat vorgelesen|las vor|read aloud,read out|Kannst du mir die Nachricht ___?|Can you read the message out to me?
+zuhören|hört zu|hat zugehört|hörte zu|listen|Du musst mir genau ___.|You have to listen to me carefully.|to a person; takes the dative
+zuschauen|schaut zu|hat zugeschaut|schaute zu|watch|Beim Spiel können alle ___.|Everyone can watch the match.|as a spectator
+erfahren|erfährt|hat erfahren|erfuhr|find out,learn,hear|Das habe ich aus der Zeitung ___.|I found that out from the newspaper.
+aus+drucken|~|print out|Ich muss die Datei noch ___.|I still have to print out the file.
+[adjectives]
+digital|digital|Die Zeitung gibt es auch ___.|The newspaper is also available digitally.
+elektronisch|electronic|Die Rechnung kommt ___.|The bill comes electronically.
+technisch|technical|Es gibt ein Problem, das ___ ist.|There is a problem that is technical.
+drahtlos|wireless|Die Kopfhörer sind ___.|The headphones are wireless.
+veraltet|outdated,out of date|Diese Software ist ___.|This software is outdated.
+aktuell|current,up to date|Die Zahlen sind nicht mehr ___.|The figures are no longer current.
+kompliziert|complicated|Die Bedienung ist sehr ___.|The operation is very complicated.
+überzeugend|convincing|Die Werbung ist nicht ___.|The advertising is not convincing.
+objektiv|objective|Der Bericht ist nicht ___.|The report is not objective.
+kritisch|critical|Man muss Nachrichten ___ lesen.|You have to read news critically.
+ausführlich|detailed,in detail|Der Artikel ist sehr ___.|The article is very detailed.
+anonym|anonymous|Der Kommentar war ___.|The comment was anonymous.
+automatisch|automatic,automatically|Das Licht geht ___ an.|The light comes on automatically.
+abwechslungsreich|varied,full of variety|Das Programm ist sehr ___.|The programme is very varied.
+seriös|reputable,respectable,serious|Diese Webseite ist nicht ___.|This website is not reputable.
+[others]
+darüber:adverb|about it,about that,above it|Die Medien schreiben viel ___.|The media write a lot about it.||adverb_fixed|Hast du von dem Unfall gehört? – Ja, alle reden ___. (darüber / dafür)~Did you hear about the accident? – Yes, everyone is talking about it.~darüber|Er ärgert sich ___, dass das Netz langsam ist. (darüber / damit)~He is annoyed that the network is slow.~darüber
+nämlich:adverb|you see,namely|Ich kann nicht anrufen, mein Akku ist ___ leer.|I cannot call; you see, my battery is empty.||adverb_fixed|Er kommt nicht, er ist ___ krank. (nämlich / trotzdem)~He is not coming; he is ill, you see.~nämlich|Es gibt zwei Sender, ___ ARD und ZDF. (nämlich / trotzdem)~There are two channels, namely ARD and ZDF.~nämlich
+bisher:adverb|so far,until now,up to now|Ich habe ___ keine Antwort bekommen.|I have not received an answer so far.||adverb_first|Bisher ___ alles gut. (funktionieren)~So far everything is working well.~funktioniert|Bisher ___ keine Probleme. (wir hatten)~So far we have had no problems.~hatten wir
+mittlerweile:adverb|by now,meanwhile|Das Internet ist ___ überall.|The internet is everywhere by now.||adverb_first|Mittlerweile ___ jeder ein Handy. (haben)~By now everyone has a mobile phone.~hat|Mittlerweile ___ alles online. (ich kaufe)~By now I buy everything online.~kaufe ich
+beinahe:adverb|almost,nearly|Ich hätte ___ mein Handy verloren.|I almost lost my phone.|more formal than fast|adverb_fixed|Er wäre ___ gefallen, aber ich habe ihn gehalten. (beinahe / bisher)~He almost fell, but I held him.~beinahe|Es ist ___ zwölf, nur noch zwei Minuten. (beinahe / genau)~It is almost twelve, only two more minutes.~beinahe
+dank:preposition|thanks to|Wir finden den Weg ___ des Navis.|We find the way thanks to the satnav.||prep_genitive|dank ___ Internets (das Internet)~thanks to the internet~des|dank ___ Technik (die Technik)~thanks to the technology~der
+überhaupt:adverb|at all,anyway|Ich habe hier ___ kein Netz.|I have no network at all here.||adverb_fixed|Ich verstehe ___ nichts, kein Wort! (überhaupt / beinahe)~I understand nothing at all, not a word!~überhaupt|Hast du ___ ein Handy? (überhaupt / bisher)~Do you have a mobile phone at all?~überhaupt
+jederzeit:adverb|at any time,any time|Sie können das Abo ___ kündigen.|You can cancel the subscription at any time.||adverb_fixed|Die Webseite ist immer offen, Sie können ___ bestellen. (jederzeit / niemals)~The website is always open, you can order at any time.~jederzeit|Du kannst mich ___ anrufen, auch nachts. (jederzeit / niemals)~You can call me any time, even at night.~jederzeit
+niemals:adverb|never|Gib dein Passwort ___ weiter!|Never share your password!|stronger than nie|adverb_fixed|Ich verrate mein Passwort ___, das ist zu gefährlich. (niemals / jederzeit)~I never give away my password, that is too dangerous.~niemals|Das würde ich ___ tun, wirklich nicht! (niemals / jederzeit)~I would never do that, really not!~niemals

@@ -1,0 +1,70 @@
+@ polite-wishes | Polite: Ich hätte gern, könnten Sie
+= Hätte, könnte and würde make a request polite: Ich hätte gern einen Kaffee.
++ Restaurants, shops, phone calls and offices.
+- With friends the normal form is fine: Kannst du mir helfen?
+* Ich hätte gern ein Kilo Äpfel.
+* Könnten Sie mir die Karte bringen?
+* Würden Sie bitte das Fenster schließen?
+> Wir hätten gern die Rechnung. | We would like the bill.
+> Könnten Sie das bitte einpacken? | Could you wrap that, please?
+> Würdest du mir helfen? | Would you help me?
+? Ich ___ gern einen Tee. (haben) | I would like a tea. | hätte || Wir ___ gern die Speisekarte. (haben) | We would like the menu. | hätten
+? ___ Sie mir bitte helfen? (können) | Could you help me, please? | Könnten || ___ du mir das Salz geben? (können) | Could you give me the salt? | Könntest
+? ___ Sie bitte kurz warten? (werden) | Would you wait a moment, please? | Würden || ___ du bitte den Tisch decken? (werden) | Would you set the table, please? | Würdest
+? Ich hätte ___ ein Stück Kuchen. (gern / lieb) | I would like a piece of cake. | gern || Könnten Sie das bitte ___? (umtauschen / tauschen um) | Could you exchange that, please? | umtauschen
+@ welcher-dieser | Welcher? – Dieser!
+= Welcher asks which one, dieser points to it. Both end like der, die, das.
++ Choosing in a shop or from a list.
+- To ask what kind, use was für ein: Was für ein Kleid suchen Sie?
+* der → welcher, dieser
+* die → welche, diese
+* das → welches, dieses; den → welchen, diesen
+> Welche Hose gefällt dir? – Diese hier. | Which trousers do you like? – These here.
+> Welchen Käse möchten Sie? | Which cheese would you like?
+> Dieses Restaurant ist gut. | This restaurant is good.
+? ___ Kuchen schmeckt dir? (welch-, der Kuchen) | Which cake tastes good to you? | Welcher || ___ Käse ist sehr gut. (dies-, der Käse) | This cheese is very good. | Dieser
+? ___ Suppe nimmst du? (welch-, die Suppe) | Which soup are you having? | Welche || ___ Birne ist süß. (dies-, die Birne) | This pear is sweet. | Diese
+? ___ Brot möchten Sie? (welch-, das Brot) | Which bread would you like? | Welches || Ich nehme ___ Glas. (dies-, das Glas) | I will take this glass. | dieses
+? ___ Wein trinken wir? (welch-, der Wein) | Which wine are we drinking? | Welchen || Ich möchte ___ Schinken. (dies-, der Schinken) | I would like this ham. | diesen
+@ adjectives-ein | ein frischer Salat: adjectives after ein
+= After ein the adjective shows the article: ein frischer Salat (der), eine rote Tomate (die), ein kaltes Bier (das).
++ After ein, kein and mein as the subject or after sein.
+- When der becomes den: einen frischen Salat.
+* der → -er: ein guter Wein
+* die → -e: eine gute Suppe
+* das → -es: ein gutes Restaurant
+> Das ist ein scharfes Messer. | That is a sharp knife.
+> Das ist eine süße Birne. | That is a sweet pear.
+> Ich möchte einen kleinen Salat. | I would like a small salad.
+? Das ist ein ___ Koch. (gut, der Koch) | That is a good cook. | guter || Das ist ein ___ Pilz. (giftig, der Pilz) | That is a poisonous mushroom. | giftiger
+? Das ist eine ___ Gurke. (frisch, die Gurke) | That is a fresh cucumber. | frische || Das ist eine ___ Suppe. (heiß, die Suppe) | That is a hot soup. | heiße
+? Das ist ein ___ Getränk. (kalt, das Getränk) | That is a cold drink. | kaltes || Das ist ein ___ Ei. (weich, das Ei) | That is a soft egg. | weiches
+? Ich möchte einen ___ Kaffee. (stark, der Kaffee) | I would like a strong coffee. | starken || Wir haben einen ___ Tisch. (klein, der Tisch) | We have a small table. | kleinen
+@ wenn-clauses | wenn: if and when
+= Wenn starts a clause with the verb at the end. If it comes first, the main verb follows the comma directly.
++ Conditions and things that happen again and again.
+- One event in the past uses als, not wenn.
+* Ich koche, wenn ich Zeit habe.
+* Wenn ich Zeit habe, koche ich.
+* You may add dann: Wenn ich Zeit habe, dann koche ich.
+> Wenn ich Hunger habe, esse ich einen Apfel. | When I am hungry, I eat an apple.
+> Ruf an, wenn du da bist! | Call when you are there!
+> Wenn es regnet, essen wir drinnen. | If it rains, we eat inside.
+? Ich esse, wenn ich Hunger ___. (haben) | I eat when I am hungry. | habe || Wir grillen, wenn das Wetter schön ___. (sein) | We will have a barbecue if the weather is nice. | ist
+? Wenn du einkaufst, ___ bitte Milch mit. (bringen, du) | If you go shopping, please bring milk. | bring || Wenn die Suppe fertig ist, ___ wir. (essen) | When the soup is ready, we eat. | essen
+? Wenn ich koche, ___ Musik. (ich höre) | When I cook, I listen to music. | höre ich || Wenn wir Zeit haben, ___ einen Kuchen. (wir backen) | When we have time, we bake a cake. | backen wir
+? ___ du Durst hast, nimm ein Glas Wasser! | If you are thirsty, take a glass of water! | Wenn || Ich trinke Tee, ___ ich krank bin. | I drink tea when I am ill. | wenn
+@ man-instructions | man and recipes: Man nimmt drei Eier
+= Man means people in general. The verb has the er form: Man schneidet die Zwiebel.
++ Recipes, rules and general statements.
+- Man is only the subject. For the object use einen.
+* Man mischt Mehl und Zucker.
+* Written recipes use the infinitive: Eier kochen.
+* Order words: zuerst, dann, danach, zuletzt.
+> Hier isst man sehr gut. | You can eat very well here.
+> Zuerst schält man die Kartoffeln. | First you peel the potatoes.
+> Das sagt man nicht. | One does not say that.
+? Zuerst ___ man die Zwiebel. (schneiden) | First you cut the onion. | schneidet || Dann ___ man alles gut. (mischen) | Then you mix everything well. | mischt
+? Man ___ drei Eier. (nehmen) | You take three eggs. | nimmt || Das ___ man mit Reis. (essen) | You eat that with rice. | isst
+? Danach ___ den Teig. (man rührt) | After that you stir the dough. | rührt man || Zuletzt ___ Salz dazu. (man gibt) | Finally you add salt. | gibt man
+? Hier darf ___ nicht rauchen. | You are not allowed to smoke here. | man || In Italien trinkt ___ gern Espresso. | In Italy people like drinking espresso. | man

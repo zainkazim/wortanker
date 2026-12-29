@@ -1,0 +1,70 @@
+@ imperative-sie | Polite instructions: Gehen Sie links!
+= For Sie, put the verb first and Sie after it: Gehen Sie! Warten Sie bitte!
++ Directions, instructions and requests to adults you do not know.
+- Sein is irregular: Seien Sie bitte leise!
+* Kommen Sie bitte herein!
+* Separable verbs split: Steigen Sie hier aus!
+* Bitte makes it friendly.
+> Fahren Sie geradeaus! | Drive straight on!
+> Nehmen Sie den Bus! | Take the bus!
+> Steigen Sie am Markt um! | Change at the market!
+? ___ Sie bitte hier! (warten) | Please wait here! | Warten || ___ Sie die U-Bahn! (nehmen) | Take the underground! | Nehmen
+? Gehen ___ an der Ampel links! | Go left at the traffic light! | Sie || Kommen ___ bitte mit! | Please come along! | Sie
+? Steigen Sie bitte ___! (einsteigen) | Please get on! | ein || Steigen Sie am Bahnhof ___! (umsteigen) | Change at the station! | um
+? ___ Sie bitte leise! (sein) | Please be quiet! | Seien || ___ Sie bitte langsam! (sprechen) | Please speak slowly! | Sprechen
+@ imperative-du | Telling a friend: Komm! Nimm den Bus!
+= For du, take the du form without -st and without du: du kommst → Komm!
++ Friends, family and children.
+- The umlaut goes away: du fährst → Fahr! Sein: Sei!
+* du nimmst → Nimm!
+* Two or more people: use the ihr form: Kommt!
+* du wartest → Warte!
+> Geh nach Hause! | Go home!
+> Nimm die Straßenbahn! | Take the tram!
+> Kommt schnell, Kinder! | Come quickly, children!
+? ___ bitte! (kommen, du) | Come, please! | Komm || ___ geradeaus! (gehen, du) | Go straight on! | Geh
+? ___ den Zug! (nehmen, du) | Take the train! | Nimm || ___ mir das Ticket! (geben, du) | Give me the ticket! | Gib
+? ___ langsam! (fahren, du) | Drive slowly! | Fahr || ___ schnell! (laufen, du) | Run fast! | Lauf
+? ___ leise! (sein, du) | Be quiet! | Sei || ___ bitte, Kinder! (kommen, ihr) | Come, please, children! | Kommt
+@ nach-zu-in | Where to? nach, zu or in
+= Nach for cities and most countries, zu for people and places you go up to, in for places you go inside.
++ Answers to wohin?
+- Countries with an article use in: in die Schweiz, in die Türkei. Note: nach Hause.
+* nach Berlin, nach Italien
+* zum Arzt, zur Post (zu + dem, zu + der)
+* ins Kino, in den Park, in die Schule
+> Wir fahren nach Hamburg. | We are going to Hamburg.
+> Ich gehe zum Bahnhof. | I am going to the station.
+> Gehst du ins Kino? | Are you going to the cinema?
+? Ich fliege ___ Spanien. | I am flying to Spain. | nach || Der Zug fährt ___ Köln. | The train goes to Cologne. | nach
+? Ich gehe ___ Arzt. (zu + dem) | I am going to the doctor. | zum || Ich muss ___ Post. (zu + der) | I have to go to the post office. | zur
+? Wir gehen heute ___ Kino. (in + das) | We are going to the cinema today. | ins || Kommst du mit ___ Museum? (in + das) | Are you coming to the museum? | ins
+? Ich gehe jetzt ___ Hause. | I am going home now. | nach || Sie fährt in ___ Schweiz. | She is going to Switzerland. | die
+@ aus-from | Where from? aus and von
+= Aus for countries, cities and rooms you come out of; von for people and points: aus Italien, von der Arbeit.
++ Answers to woher?
+- At home is zu Hause, from home is von zu Hause.
+* Ich komme aus Polen.
+* Ich komme vom Arzt. (von + dem)
+* aus dem Haus, aus der Schule
+> Er kommt aus Spanien. | He comes from Spain.
+> Ich komme gerade vom Markt. | I have just come from the market.
+> Sie geht aus dem Haus. | She is leaving the house.
+? Ich komme ___ Österreich. | I come from Austria. | aus || Woher kommen Sie? – ___ Berlin. | Where do you come from? – From Berlin. | Aus
+? Ich komme gerade ___ Zahnarzt. (von + dem) | I have just come from the dentist. | vom || Er kommt spät ___ Bahnhof. (von + dem) | He is coming late from the station. | vom
+? Sie kommt aus ___ Supermarkt. (der Supermarkt) | She comes out of the supermarket. | dem || Er geht aus ___ Bank. (die Bank) | He goes out of the bank. | der
+? Der Bus kommt von ___ Post. (die Post) | The bus is coming from the post office. | der || Ich komme von ___ Arbeit. (die Arbeit) | I am coming from work. | der
+@ mit-transport | mit dem Bus: how you travel
+= Say how you travel with mit and the dative: mit dem Bus, mit der Straßenbahn.
++ All vehicles.
+- On foot is zu Fuß, without mit.
+* der, das → dem: mit dem Zug, mit dem Auto
+* die → der: mit der U-Bahn
+* Order: time, how, where: Ich fahre heute mit dem Bus nach Bonn.
+> Ich fahre mit dem Fahrrad zur Arbeit. | I go to work by bike.
+> Fährst du mit der U-Bahn? | Are you going by underground?
+> Wir gehen zu Fuß. | We are walking.
+? Ich fahre mit ___ Bus. (der Bus) | I am going by bus. | dem || Wir fahren mit ___ Zug. (der Zug) | We are going by train. | dem
+? Sie fährt mit ___ Straßenbahn. (die Straßenbahn) | She is going by tram. | der || Er kommt mit ___ U-Bahn. (die U-Bahn) | He is coming by underground. | der
+? Wir fahren mit ___ Auto. (das Auto) | We are going by car. | dem || Ich komme mit ___ Fahrrad. (das Fahrrad) | I am coming by bike. | dem
+? Es ist nicht weit, wir gehen ___ Fuß. | It is not far, we are walking. | zu || Ich fahre heute ___ dem Taxi. | I am going by taxi today. | mit

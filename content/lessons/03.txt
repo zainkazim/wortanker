@@ -1,0 +1,70 @@
+@ haben-sein | The two most important verbs: haben and sein
+= Sein says what someone is; haben says what someone has. Both are irregular.
++ Every day, and later for the past tense.
+- Hunger, Durst, Zeit and Angst use haben: Ich habe Hunger.
+* sein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind
+* haben: ich habe, du hast, er hat, wir haben, ihr habt, sie haben
+* Age uses sein: Ich bin dreißig.
+> Das Zimmer ist klein. | The room is small.
+> Wir haben einen Garten. | We have a garden.
+> Seid ihr zu Hause? | Are you at home?
+? Ich ___ in der Küche. (sein) | I am in the kitchen. | bin || Wir ___ im Garten. (sein) | We are in the garden. | sind
+? Er ___ ein neues Sofa. (haben) | He has a new sofa. | hat || Du ___ einen schönen Balkon. (haben) | You have a nice balcony. | hast
+? ___ ihr müde? (sein) | Are you (plural) tired? | Seid || ___ ihr einen Keller? (haben) | Do you (plural) have a cellar? | Habt
+? Ich ___ Durst. (sein / haben) | I am thirsty. | habe || Er ___ zwanzig Jahre alt. (sein / haben) | He is twenty years old. | ist
+@ possessives | mein, dein, sein, ihr
+= Mein, dein, sein and ihr take the same endings as ein: mein Tisch, meine Lampe.
++ Saying who something belongs to.
+- The ending follows the thing, not the owner: Tom und seine Lampe.
+* ich → mein, du → dein, er → sein, sie → ihr
+* wir → unser, ihr → euer, Sie → Ihr
+* die words and plurals add -e: meine Jacke, meine Schuhe
+> Das ist mein Zimmer. | That is my room.
+> Wo ist deine Tasche? | Where is your bag?
+> Anna sucht ihre Brille. | Anna is looking for her glasses.
+? Das ist ___ Bett. (ich) | That is my bed. | mein || Ist das ___ Handy? (du) | Is that your phone? | dein
+? Das ist ___ Lampe. (ich, die Lampe) | That is my lamp. | meine || Wo ist ___ Jacke? (du, die Jacke) | Where is your jacket? | deine
+? Das ist Tom und das ist ___ Fahrrad. | That is Tom and that is his bicycle. | sein || Das ist Anna und das ist ___ Computer. | That is Anna and that is her computer. | ihr
+? Das ist ___ Haus. (wir) | That is our house. | unser || Ist das ___ Koffer, Frau Klein? (Sie) | Is that your suitcase, Mrs Klein? | Ihr
+@ separable-verbs | Verbs that split: Ich räume auf
+= Some verbs have a first part that goes to the end of the sentence: aufräumen → Ich räume auf.
++ Verbs with auf-, an-, aus-, zu-, ein-, mit-, ab-.
+- After a modal verb the verb stays together: Ich muss aufräumen.
+* aufmachen: Ich mache das Fenster auf.
+* anziehen: Er zieht die Jacke an.
+* Question: Machst du die Tür zu?
+> Ich räume die Küche auf. | I am tidying up the kitchen.
+> Mach bitte das Licht aus! | Please turn off the light!
+> Kannst du die Tür zumachen? | Can you close the door?
+? Ich mache das Fenster ___. (aufmachen) | I am opening the window. | auf || Er macht die Lampe ___. (anmachen) | He is turning on the lamp. | an
+? Ich ___ mein Zimmer auf. (aufräumen) | I am tidying up my room. | räume || Sie ___ den Mantel aus. (ausziehen; eine Frau) | She is taking off her coat. | zieht
+? Kannst du bitte die Tür ___? (zumachen) | Can you close the door, please? | zumachen || Ich muss die Küche ___. (aufräumen) | I have to tidy up the kitchen. | aufräumen
+? Machst du bitte das Radio ___? (ausmachen) | Will you turn off the radio, please? | aus || Ziehst du die Schuhe ___? (anziehen) | Are you putting on your shoes? | an
+@ er-sie-es-things | er, sie, es for things
+= Things follow their article: der → er, die → sie, das → es. In the plural always sie.
++ Talking again about something you have already named.
+- Das Mädchen is es in grammar, but people often say sie.
+* der Tisch → Er ist neu.
+* die Lampe → Sie ist kaputt.
+* das Bett → Es ist groß.
+> Wo ist der Schlüssel? – Er liegt hier. | Where is the key? – It is here.
+> Die Jacke ist schön, aber sie ist teuer. | The jacket is nice, but it is expensive.
+> Die Schuhe? Sie sind im Schrank. | The shoes? They are in the cupboard.
+? Der Stuhl ist alt. ___ ist kaputt. | The chair is old. It is broken. | Er || Der Teppich ist schön. ___ ist blau. | The carpet is nice. It is blue. | Er
+? Die Tasche ist neu. ___ war teuer. | The bag is new. It was expensive. | Sie || Die Küche ist klein. ___ ist hell. | The kitchen is small. It is bright. | Sie
+? Das Bild ist schön. ___ ist alt. | The picture is beautiful. It is old. | Es || Das Hemd ist weiß. ___ ist sauber. | The shirt is white. It is clean. | Es
+? Die Socken sind nass. ___ liegen im Bad. | The socks are wet. They are in the bathroom. | Sie || Die Bücher sind schwer. ___ stehen im Regal. | The books are heavy. They are on the shelf. | Sie
+@ where-dative | im, am, auf dem: where something is
+= To say where something is, use in, an, auf with dem (der, das) or der (die): im Schrank, in der Küche.
++ Answers to wo?
+- In the plural use den: in den Schränken.
+* in + dem = im: im Keller, im Bad
+* an + dem = am: am Fenster
+* die words: in der Küche, an der Wand
+> Der Fernseher steht im Wohnzimmer. | The TV is in the living room.
+> Das Bild hängt an der Wand. | The picture is hanging on the wall.
+> Das Buch liegt auf dem Tisch. | The book is on the table.
+? Ich bin ___ Garten. (in + dem) | I am in the garden. | im || Er sitzt ___ Fenster. (an + dem) | He is sitting at the window. | am
+? Die Milch ist in ___ Küche. (die Küche) | The milk is in the kitchen. | der || Das Bild hängt an ___ Wand. (die Wand) | The picture is on the wall. | der
+? Das Handy liegt auf ___ Sofa. (das Sofa) | The phone is on the sofa. | dem || Die Tasse steht auf ___ Tisch. (der Tisch) | The cup is on the table. | dem
+? Die Schuhe sind unter ___ Bett. (das Bett) | The shoes are under the bed. | dem || Die Lampe steht neben ___ Tür. (die Tür) | The lamp is next to the door. | der

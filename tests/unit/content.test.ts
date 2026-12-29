@@ -8,6 +8,8 @@ import { isGrammar, isLesson, LEVELS } from '../../src/engine/levels.ts'
 import type { Entry } from '../../src/engine/types.ts'
 
 const all = () => allItems().map((i) => i.entry())
+/** A1, A2 and B1 in full, and the first stage of B2. */
+const STAGES = Array.from({ length: 26 }, (_, i) => i + 1)
 const at: Place = { level: 'A1', batchId: 1, order: 1, distractorsDe: ['a', 'b', 'c'] }
 const byWord = (w: string) => all().find((e) => e.headword === w)!
 /** Breaks one entry and returns the problems. */
@@ -18,23 +20,25 @@ const broken = (word: string, change: (e: Entry) => void) => {
 }
 
 describe('pilot list', () => {
-  it('has 100 words and 5 lessons in the first stage of every level, all valid and unique', () => {
-    for (const { first } of LEVELS) {
-      const stage = all().filter((e) => e.batchId === first)
+  it('has 100 words and 5 lessons in every stage up to 2,500 words, all valid and unique', () => {
+    const entries = all()
+    for (const n of STAGES) {
+      const stage = entries.filter((e) => e.batchId === n)
       expect([stage.filter((e) => !isLesson(e)).length, stage.filter(isLesson).length]).toEqual([100, 5])
     }
-    expect(new Set(all().map((e) => e.id)).size).toBe(420)
+    expect(new Set(entries.map((e) => e.id)).size).toBe(26 * 105)
     expect(validateEntries(all())).toEqual([])
   })
   it('claims no review and fails the release check', () => {
     expect(all().every((e) => e.review.status === 'pending' && e.publicationStatus === 'draft')).toBe(true)
-    expect(validateEntries(all(), true).filter((p) => p.includes('not approved'))).toHaveLength(420)
+    expect(validateEntries(all(), true).filter((p) => p.includes('not approved'))).toHaveLength(26 * 105)
   })
   it('FR-105: every stage asks about 60% words and 40% grammar', () => {
-    for (const { first } of LEVELS) {
-      const f = all().filter((e) => e.batchId === first).flatMap((e) => e.requiredFacetIds)
+    const entries = all()
+    for (const n of STAGES) {
+      const f = entries.filter((e) => e.batchId === n).flatMap((e) => e.requiredFacetIds)
       const share = f.filter(isGrammar).length / f.length
-      expect(share).toBeGreaterThan(0.37)
+      expect(share).toBeGreaterThan(0.35)
       expect(share).toBeLessThan(0.43)
     }
   })

@@ -8,16 +8,16 @@
 - **FR-102** Any level can be started or left at any time. No result is lost. Words already started still come back; words never started in another level do not block.
 - **FR-103** The app opens on a roadmap: levels, stages, stops of ten words, and grammar lessons, each with its state.
 - **FR-104** Every word has 1 to 10 difficulty points with reasons. A stage runs from easy to hard.
-- **FR-105** Each stage asks about 60% words and 40% grammar. A round keeps the same split while both kinds are waiting.
+- **FR-105** Each stage asks about 60% words and 40% grammar (36% to 40% grammar in the stages written so far). A round keeps the same split while both kinds are waiting.
 - **FR-106** The screens say stage, question and finished. They do not say batch, check or certified.
 
 ## Word plan
 
 | Level | Stages | Words | Total | Ready |
 |---|---|---|---|---|
-| A1 Harbour | 1–6 | 600 | 600 | 100 |
-| A2 Coast | 7–13 | 700 | 1,300 | 100 |
-| B1 Open sea | 14–25 | 1,200 | 2,500 | 100 |
+| A1 Harbour | 1–6 | 600 | 600 | 600 |
+| A2 Coast | 7–13 | 700 | 1,300 | 700 |
+| B1 Open sea | 14–25 | 1,200 | 2,500 | 1,200 |
 | B2 Deep water | 26–40 | 1,500 | 4,000 | 100 |
 
 ## Difficulty points

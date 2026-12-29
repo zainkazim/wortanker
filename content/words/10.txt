@@ -1,0 +1,105 @@
+# Flat, household and neighbours
+[nouns]
+das Erdgeschoss|+e|ground floor,first floor|Wir wohnen im ___.|We live on the ground floor.
+der Stock|-|floor,storey|Die Wohnung ist im dritten ___.|The flat is on the third floor.|of a building
+der Flur|+e|hall,corridor,hallway|Die Schuhe stehen im ___.|The shoes are in the hall.
+das Badezimmer|=|bathroom|Das ___ hat kein Fenster.|The bathroom has no window.|longer word
+das Kinderzimmer|=|children's room,nursery|Im ___ liegen viele Spielsachen.|There are many toys in the children's room.
+das Arbeitszimmer|=|study,home office|Der Computer steht im ___.|The computer is in the study.
+die Terrasse|+n|terrace,patio|Wir frühstücken auf der ___.|We are having breakfast on the terrace.
+die Garage|+n|garage|Das Auto steht in der ___.|The car is in the garage.
+der Hof|Höfe|yard,courtyard,farm|Die Kinder spielen im ___.|The children are playing in the yard.
+der Vermieter|=|landlord|Der ___ wohnt auch im Haus.|The landlord lives in the building too.
+der Mieter|=|tenant|Der neue ___ kommt aus Spanien.|The new tenant comes from Spain.
+die Nebenkosten|ONLY|additional costs,utilities,service charges|Die ___ sind sehr hoch.|The additional costs are very high.
+die Kaution|+en|deposit|Die ___ ist zwei Monatsmieten.|The deposit is two months' rent.|for a flat
+die Heizung|+en|heating,radiator|Die ___ ist kaputt.|The heating is broken.
+der Strom|-|electricity,power|Heute gibt es keinen ___.|There is no electricity today.
+das Licht|+er|light|Mach bitte das ___ aus!|Please turn off the light!
+die Steckdose|+n|socket,power socket,outlet|Wo ist hier eine ___?|Where is there a socket here?
+das Kabel|=|cable|Das ___ ist zu kurz.|The cable is too short.
+die Batterie|+n|battery|Die ___ ist leer.|The battery is empty.
+das Möbel|=|furniture,piece of furniture|Dieses ___ ist aus Holz.|This piece of furniture is made of wood.
+der Sessel|=|armchair|Mein Opa sitzt im ___.|My grandpa is sitting in the armchair.
+die Decke|+n|blanket,ceiling|Mir ist kalt, ich brauche eine ___.|I am cold, I need a blanket.
+das Kissen|=|pillow,cushion|Das ___ ist sehr weich.|The pillow is very soft.
+der Vorhang|Vorhänge|curtain|Mach bitte den ___ zu!|Please close the curtain!
+das Waschbecken|=|washbasin,sink|Das ___ ist schmutzig.|The washbasin is dirty.
+die Badewanne|+n|bathtub,bath|Das Kind sitzt in der ___.|The child is sitting in the bathtub.
+der Staubsauger|=|vacuum cleaner,hoover|Der ___ ist sehr laut.|The vacuum cleaner is very loud.
+der Eimer|=|bucket|Ich brauche einen ___ Wasser.|I need a bucket of water.
+der Mülleimer|=|rubbish bin,dustbin,trash can|Der ___ ist voll.|The rubbish bin is full.
+die Wäsche|-|laundry,washing|Die ___ ist noch nass.|The laundry is still wet.
+das Bügeleisen|=|iron|Vorsicht, das ___ ist heiß!|Careful, the iron is hot!
+das Werkzeug|+e|tool,tools|Hast du das richtige ___?|Do you have the right tool?
+der Hammer|Hämmer|hammer|Ich brauche einen ___.|I need a hammer.
+der Nagel|Nägel|nail|Der ___ ist zu lang.|The nail is too long.
+die Schere|+n|scissors,pair of scissors|Die ___ ist nicht scharf.|The scissors are not sharp.
+das Holz|Hölzer|wood|Der Tisch ist aus ___.|The table is made of wood.
+das Metall|+e|metal|Die Lampe ist aus ___.|The lamp is made of metal.
+das Glück|-|luck,happiness|Viel ___ in der neuen Wohnung!|Good luck in the new flat!
+die Nachbarin|+nen|neighbour,neighbor|Meine ___ heißt Frau Klein.|My neighbour is called Mrs Klein.|female
+der Hausmeister|=|caretaker,janitor|Der ___ repariert die Tür.|The caretaker is repairing the door.
+die Hausordnung|+en|house rules|Die ___ hängt im Flur.|The house rules are up in the hall.
+der Lärm|-|noise|Der ___ stört mich.|The noise disturbs me.
+der Briefkasten|Briefkästen|letterbox,mailbox|Im ___ ist ein Brief.|There is a letter in the letterbox.
+das Paket|+e|parcel,package|Ein ___ ist für dich gekommen.|A parcel has come for you.
+die Klingel|+n|doorbell,bell|Die ___ ist sehr laut.|The doorbell is very loud.
+das Schloss|Schlösser|lock,castle|Das ___ an der Tür ist neu.|The lock on the door is new.
+der Quadratmeter|=|square metre,square meter|Ein ___ kostet zehn Euro.|One square metre costs ten euros.
+die Lage|+n|location,situation|Die ___ der Wohnung ist super.|The location of the flat is great.
+die Anzeige|+n|advert,ad,advertisement|Ich habe Ihre ___ gelesen.|I have read your advert.
+die Pflanze|+n|plant|Die ___ braucht Wasser.|The plant needs water.
+der Grill|+s|barbecue,grill|Der ___ steht auf der Terrasse.|The barbecue is on the terrace.
+die Schublade|+n|drawer|Die Schere ist in der ___.|The scissors are in the drawer.
+[verbs]
+vermieten|~|rent out,let|Wir wollen das Zimmer ___.|We want to rent out the room.
+einziehen|zieht ein|ist eingezogen|zog ein|move in|Wann kann ich ___?|When can I move in?
+renovieren|~|renovate|Wir müssen die Küche ___.|We have to renovate the kitchen.
+reparieren|~|repair,fix|Können Sie die Heizung ___?|Can you repair the heating?
+ein+richten|~|furnish,set up|Ich will mein Zimmer neu ___.|I want to furnish my room in a new way.
+heizen|~|heat|Im Winter müssen wir viel ___.|In winter we have to heat a lot.
+bügeln|~|iron|Ich muss noch ein Hemd ___.|I still have to iron a shirt.
+staubsaugen|~|vacuum,hoover|Am Samstag muss ich ___.|On Saturday I have to vacuum.
+trocknen|~|dry|Die Wäsche muss noch ___.|The laundry still has to dry.|laundry or hair
+wegwerfen|wirft weg|hat weggeworfen|warf weg|throw away|Das kannst du ___.|You can throw that away.
+gießen|gießt|hat gegossen|goss|water,pour|Kannst du die Blumen ___?|Can you water the flowers?|plants
+klingeln|~|ring,ring the bell|Du musst zweimal ___.|You have to ring twice.
+klopfen|~|knock|Bitte an die Tür ___!|Please knock on the door!
+auf+hängen|~|hang up,put up|Ich will das Bild hier ___.|I want to hang up the picture here.
+stören|~|disturb,bother|Darf ich kurz ___?|May I disturb you for a moment?
+füttern|~|feed|Kannst du die Katze ___?|Can you feed the cat?
+an+melden|~|register,sign up,enrol|Ich muss mein Kind im Kurs ___.|I have to sign my child up for the course.
+wachsen|wächst|ist gewachsen|wuchs|grow|Hier können keine Blumen ___.|No flowers can grow here.
+pflanzen|~|plant|Wir wollen einen Baum ___.|We want to plant a tree.
+kleben|~|stick,glue|Kannst du das bitte ___?|Can you glue that, please?
+leihen|leiht|hat geliehen|lieh|lend,borrow|Kannst du mir dein Rad ___?|Can you lend me your bike?
+zurückgeben|gibt zurück|hat zurückgegeben|gab zurück|give back,return|Wann kannst du mir das Buch ___?|When can you give me back the book?
+ändern|~|change,alter|Ich muss meine Adresse ___.|I have to change my address.|an address or a plan
+tauschen|~|swap,exchange|Wollen wir die Plätze ___?|Shall we swap seats?
+[adjectives]
+möbliert|furnished|Das Zimmer ist ___.|The room is furnished.
+ruhig|quiet,calm|Die Wohnung ist sehr ___.|The flat is very quiet.|calm and without stress
+zentral|central|Die Wohnung liegt sehr ___.|The flat is very central.
+praktisch|practical,handy|Der Schrank ist sehr ___.|The cupboard is very practical.
+ordentlich|tidy,neat|Mein Bruder ist sehr ___.|My brother is very tidy.
+unordentlich|untidy,messy|Dein Zimmer ist so ___!|Your room is so untidy!
+rund|round|Der Tisch ist ___.|The table is round.
+eckig|angular,square|Der Teller ist nicht rund, er ist ___.|The plate is not round, it is square.
+niedrig|low|Die Decke ist sehr ___.|The ceiling is very low.
+gebraucht|used,second-hand|Das Sofa ist ___, aber gut.|The sofa is second-hand but good.
+fremd|foreign,strange,unfamiliar|Ich bin hier ___.|I am a stranger here.
+privat|private|Der Garten ist ___.|The garden is private.
+inklusive|included,inclusive|Die Heizung ist ___.|Heating is included.
+tief|deep|Das Regal ist nur zehn Zentimeter ___.|The shelf is only ten centimetres deep.
+ungemütlich|uncomfortable,not cosy|Das Zimmer ist kalt und ___.|The room is cold and not cosy.
+[others]
+über:preposition|above,over,across,about|Die Lampe hängt ___ dem Tisch.|The lamp is hanging above the table.||prep_two_way|Das Bild hängt über ___ Sofa. (das Sofa, wo?)~The picture is hanging above the sofa.~dem|Ich hänge die Lampe über ___ Tisch. (der Tisch, wohin?)~I hang the lamp above the table.~den
+draußen:adverb|outside,outdoors|Die Kinder spielen ___.|The children are playing outside.||adverb_fixed|Die Sonne scheint, wir essen ___ im Garten. (draußen / drinnen)~The sun is shining, we are eating outside in the garden.~draußen|Es regnet, der Hund will nicht ___ bleiben. (draußen / drinnen)~It is raining, the dog does not want to stay outside.~draußen
+drinnen:adverb|inside,indoors|Es regnet, wir bleiben ___.|It is raining, we are staying inside.||adverb_fixed|Draußen ist es kalt, aber ___ ist es warm. (drinnen / unten)~Outside it is cold, but inside it is warm.~drinnen|Es schneit. Komm, wir spielen ___! (draußen / drinnen)~It is snowing. Come on, let's play inside!~drinnen
+überall:adverb|everywhere|In der Wohnung liegen ___ Bücher.|There are books everywhere in the flat.||adverb_fixed|Ich habe ___ gesucht, aber der Schlüssel ist weg. (überall / nirgends)~I have looked everywhere, but the key is gone.~überall|Es hat geschneit, ___ ist es weiß. (überall / nie)~It has snowed, it is white everywhere.~überall
+irgendwo:adverb|somewhere|Der Schlüssel muss hier ___ sein.|The key must be here somewhere.||adverb_fixed|Ich weiß nicht wo, aber ___ ist meine Brille. (irgendwo / nirgends)~I do not know where, but my glasses are somewhere.~irgendwo|Gibt es hier ___ einen Aufzug? (irgendwo / überall)~Is there a lift here somewhere?~irgendwo
+nirgends:adverb|nowhere,not anywhere|Ich finde meinen Schlüssel ___.|I cannot find my key anywhere.||adverb_fixed|Ich habe überall gesucht, aber er ist ___. (nirgends / hier)~I looked everywhere, but it is nowhere.~nirgends|Die Straße ist voll, ich finde ___ einen Parkplatz. (nirgends / überall)~The street is full, I cannot find a parking space anywhere.~nirgends
+jemand:pronoun|someone,somebody,anyone|Da ist ___ an der Tür.|There is someone at the door.||pronoun_case|Es klingelt. ___ steht vor der Tür. (Jemand / Niemand)~The bell is ringing. Someone is at the door.~Jemand|Hat hier ___ mein Handy gesehen? – Ja, ich! (jemand / niemand)~Has anyone here seen my phone? – Yes, I have!~jemand
+niemand:pronoun|nobody,no one|Heute ist ___ zu Hause.|Nobody is at home today.||pronoun_case|Das Büro ist leer, ___ ist da. (jemand / niemand)~The office is empty, nobody is there.~niemand|Ich habe geklingelt, aber ___ hat aufgemacht. (jemand / niemand)~I rang the bell, but nobody opened.~niemand
+selbst:adverb|oneself,myself,by oneself|Ich habe das Regal ___ gebaut.|I built the shelf myself.||adverb_fixed|Kein Handwerker war da, ich habe alles ___ gemacht. (selbst / kaum)~No workman was there, I did everything myself.~selbst|Du musst mir nicht helfen, ich kann das ___. (selbst / nie)~You do not have to help me, I can do it myself.~selbst

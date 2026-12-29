@@ -1,0 +1,70 @@
+@ irreal-present | Wenn ich Zeit hätte: unreal conditions
+= For something that is not true now, use hätte, wäre, könnte or würde in both parts.
++ Dreams, advice and what-if questions.
+- If it really can happen, use the normal present: Wenn ich Zeit habe, komme ich.
+* Wenn ich Zeit hätte, würde ich mehr Sport machen.
+* You can drop wenn: Hätte ich Zeit, würde ich kommen.
+* The verb in the wenn part goes to the end.
+> Wenn ich du wäre, würde ich zum Arzt gehen. | If I were you, I would go to the doctor.
+> Wenn er gesund wäre, könnte er arbeiten. | If he were healthy, he could work.
+> Was würdest du tun, wenn du reich wärst? | What would you do if you were rich?
+? Wenn ich mehr Zeit ___, würde ich joggen. (haben) | If I had more time, I would go jogging. | hätte || Wenn ich gesund ___, würde ich arbeiten. (sein) | If I were healthy, I would work. | wäre
+? Wenn ich reich wäre, ___ ich weniger arbeiten. | If I were rich, I would work less. | würde || Wenn wir Zeit hätten, ___ wir mehr schlafen. | If we had time, we would sleep more. | würden
+? Wenn du nicht rauchen ___, wärst du fitter. | If you did not smoke, you would be fitter. | würdest || Wenn er kommen ___, würde er anrufen. (können) | If he could come, he would call. | könnte
+? Wenn ich du ___, würde ich im Bett bleiben. | If I were you, I would stay in bed. | wäre || ___ ich mehr Geld, würde ich reisen. (haben; ohne wenn) | If I had more money, I would travel. | Hätte
+@ irreal-past | Hätte ich das gewusst!
+= For something that did not happen in the past, use hätte or wäre + participle: Ich hätte dir geholfen.
++ Regret, missed chances, blame.
+- Wäre goes with the same verbs that take sein in the Perfekt: Ich wäre gekommen.
+* ich hätte gemacht, ich wäre gegangen
+* Wenn ich das gewusst hätte, wäre ich gekommen.
+* Never use würde for the past.
+> Ich hätte früher zum Arzt gehen sollen. | I should have gone to the doctor earlier.
+> Wenn du geschlafen hättest, wärst du nicht müde. | If you had slept, you would not be tired.
+> Fast wäre ich gefallen. | I almost fell.
+? Ich ___ dir geholfen, aber ich war krank. | I would have helped you, but I was ill. | hätte || Wir ___ dich angerufen, aber das Handy war leer. | We would have called you, but the phone was dead. | hätten
+? Ich ___ gekommen, aber ich hatte Fieber. | I would have come, but I had a fever. | wäre || Er ___ mitgefahren, aber er hatte keine Zeit. | He would have come along, but he had no time. | wäre
+? Wenn ich das gewusst ___, wäre ich gekommen. | If I had known that, I would have come. | hätte || Wenn er früher aufgestanden ___, hätte er den Bus bekommen. | If he had got up earlier, he would have caught the bus. | wäre
+? Ich hätte mehr Wasser ___. (trinken) | I would have drunk more water. | getrunken || Sie wäre gern ___. (bleiben) | She would have liked to stay. | geblieben
+@ seitdem-bis | seitdem, solange, bis: how long
+= Seitdem = since then or ever since, solange = as long as, bis = until. In clauses the verb goes to the end.
++ Describing changes and habits.
+- Seitdem can also stand alone, with the verb second: Seitdem geht es mir besser.
+* Seitdem ich Sport mache, schlafe ich gut.
+* Solange du Fieber hast, bleibst du im Bett.
+* Seit can replace seitdem in clauses: Seit ich hier wohne …
+> Seitdem er nicht mehr raucht, ist er fit. | He has been fit since he stopped smoking.
+> Solange es wehtut, gehe ich nicht laufen. | As long as it hurts, I will not go running.
+> Bleib liegen, bis der Arzt kommt! | Stay lying down until the doctor comes!
+? ___ ich Yoga mache, geht es mir besser. | Since I have been doing yoga, I have felt better. | Seitdem / Seit || ___ sie hier wohnt, ist sie glücklich. | She has been happy ever since she has lived here. | Seitdem / Seit
+? ___ du krank bist, darfst du nicht arbeiten. | As long as you are ill, you must not work. | Solange || Nimm die Tabletten, ___ sie leer sind! | Take the tablets until they are finished! | bis
+? Letztes Jahr hörte ich auf zu rauchen. Seitdem ___ besser. (ich schlafe) | Last year I stopped smoking. Since then I have slept better. | schlafe ich || Er zog um. Seitdem ___ ihn nicht mehr. (ich sehe) | He moved. Since then I have not seen him. | sehe ich
+? Seitdem ich weniger Kaffee ___, bin ich ruhiger. (trinken) | Since I have been drinking less coffee, I have been calmer. | trinke || Warte, bis das Wasser ___! (kochen) | Wait until the water boils! | kocht
+@ ohne-statt-zu | ohne zu, statt zu
+= Ohne … zu = without doing, statt … zu = instead of doing. Both use zu + infinitive at the end.
++ The person is the same in both parts.
+- With a different person use ohne dass: Er ging, ohne dass ich es merkte.
+* Er ging, ohne etwas zu sagen.
+* Statt zu schlafen, sieht er fern.
+* Separable: ohne anzurufen
+> Sie lief zehn Kilometer, ohne eine Pause zu machen. | She ran ten kilometres without taking a break.
+> Statt zu kochen, bestellen wir Pizza. | Instead of cooking, we are ordering pizza.
+> Er kam, ohne anzuklopfen. | He came in without knocking.
+? Er ging, ___ etwas zu sagen. | He left without saying anything. | ohne || Sie arbeitet den ganzen Tag, ___ eine Pause zu machen. | She works all day without taking a break. | ohne
+? ___ zu lernen, spielt er am Handy. | Instead of studying, he plays on his phone. | Statt / Anstatt || ___ zu Fuß zu gehen, nimmt er das Auto. | Instead of walking, he takes the car. | Statt / Anstatt
+? Er nahm die Tabletten, ohne den Arzt ___. (fragen) | He took the tablets without asking the doctor. | zu fragen || Sie bleibt liegen, statt Sport ___. (machen) | She stays lying down instead of doing sport. | zu machen
+? Er ging schlafen, ohne das Licht ___. (ausmachen) | He went to bed without turning off the light. | auszumachen || Sie kam, ohne vorher ___. (anrufen) | She came without calling beforehand. | anzurufen
+@ zu-infinitive-phrases | Es ist wichtig, genug zu schlafen
+= After es ist + adjective, and after nouns such as Lust, Zeit and Angst, use zu + infinitive.
++ Es ist gesund, Ich habe Lust, Ich habe keine Zeit.
+- After modal verbs there is no zu: Ich will schlafen.
+* Es ist wichtig, viel zu trinken.
+* Ich habe keine Lust, zu kochen.
+* Separable: Es ist schwer, früh aufzustehen.
+> Es ist gesund, jeden Tag zu laufen. | It is healthy to run every day.
+> Hast du Zeit, mir zu helfen? | Do you have time to help me?
+> Ich habe vergessen, die Tabletten zu nehmen. | I forgot to take the tablets.
+? Es ist wichtig, genug ___. (schlafen) | It is important to sleep enough. | zu schlafen || Es ist gesund, viel Obst ___. (essen) | It is healthy to eat a lot of fruit. | zu essen
+? Ich habe keine Lust, früh ___. (aufstehen) | I do not feel like getting up early. | aufzustehen || Vergiss nicht, den Arzt ___! (anrufen) | Do not forget to call the doctor! | anzurufen
+? Ich muss heute früh ___. (schlafen gehen / schlafen zu gehen) | I have to go to bed early today. | schlafen gehen || Er kann nicht gut ___. (schlafen / zu schlafen) | He cannot sleep well. | schlafen
+? Hast du Zeit, mir ___? (helfen) | Do you have time to help me? | zu helfen || Es ist verboten, hier ___. (rauchen) | It is forbidden to smoke here. | zu rauchen

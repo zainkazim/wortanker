@@ -1,11 +1,12 @@
 import { test } from '@playwright/test'
 import { answer, begin, DAY1, passCards } from './helpers.ts'
 
-/** Not a check: saves pictures for a person to look at. Run with SHOTS=folder. */
+/** Not a check: saves pictures for a person to look at. Run with SHOTS=folder, and DARK=1 for dark mode. */
 const dir = process.env.SHOTS
 test('screenshots', async ({ page }) => {
   test.skip(!dir, 'set SHOTS to a folder')
   await page.setViewportSize({ width: 390, height: 844 })
+  if (process.env.DARK) await page.emulateMedia({ colorScheme: 'dark' })
   await page.clock.setFixedTime(DAY1)
   const shot = (n: string) => page.screenshot({ path: `${dir}/${n}.png` })
   await page.goto('/'); await page.locator('h1').waitFor(); await shot('0-welcome-1')

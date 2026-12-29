@@ -1,0 +1,105 @@
+# Politics, law and society
+[nouns]
+die Politik|-|politics,policy|Sie interessiert sich für ___.|She is interested in politics.
+der Politiker|=|politician|Der ___ spricht im Fernsehen.|The politician is speaking on TV.
+die Partei|+en|party|Welche ___ wählst du?|Which party do you vote for?|political
+die Regierung|+en|government|Die ___ plant ein neues Gesetz.|The government is planning a new law.
+das Parlament|+e|parliament|Das ___ hat 600 Mitglieder.|The parliament has 600 members.
+der Minister|=|minister|Der ___ ist zurückgetreten.|The minister has resigned.
+der Bundeskanzler|=|Federal Chancellor,chancellor|Der ___ hält eine Rede.|The Federal Chancellor is giving a speech.
+der Präsident|+en|president|Der ___ besucht Frankreich.|The president is visiting France.
+der Bürgermeister|=|mayor|Der ___ eröffnet die neue Schule.|The mayor is opening the new school.
+der Bürger|=|citizen|Jeder ___ darf wählen.|Every citizen is allowed to vote.
+die Wahl|+en|election,choice|Die ___ ist im September.|The election is in September.
+die Stimme|+n|voice,vote|Meine ___ bekommt sie nicht.|She will not get my vote.
+die Demokratie|+n|democracy|In einer ___ entscheidet das Volk.|In a democracy the people decide.
+der Staat|+en|state,country|Der ___ bezahlt die Schulen.|The state pays for the schools.
+das Bundesland|Bundesländer|federal state|Bayern ist ein ___.|Bavaria is a federal state.
+die Hauptstadt|Hauptstädte|capital,capital city|Berlin ist die ___ von Deutschland.|Berlin is the capital of Germany.
+das Volk|Völker|people,nation|Das ___ will Frieden.|The people want peace.
+der Einwohner|=|inhabitant,resident|Fast jeder ___ hat ein Auto.|Almost every inhabitant has a car.
+der Ausländer|=|foreigner|In Deutschland bin ich ___.|In Germany I am a foreigner.|male
+der Flüchtling|+e|refugee|Der ___ sucht eine Wohnung.|The refugee is looking for a flat.
+die Heimat|-|home,homeland,home country|Sie musste ihre ___ verlassen.|She had to leave her homeland.
+die Staatsangehörigkeit|+en|nationality,citizenship|Welche ___ haben Sie?|What nationality do you have?
+die Migration|-|migration|Die Stadt ist durch ___ gewachsen.|The city has grown through migration.
+die Integration|-|integration|Sprachkurse helfen bei der ___.|Language courses help with integration.
+die Religion|+en|religion|Welche ___ hat er?|What is his religion?
+der Glaube|+n|faith,belief|Ihr ___ gibt ihr Kraft.|Her faith gives her strength.
+die Tradition|+en|tradition|Das Fest ist eine alte ___.|The festival is an old tradition.
+der Brauch|Bräuche|custom|Dieser ___ ist sehr alt.|This custom is very old.
+die Kultur|+en|culture|Ich mag die italienische ___.|I like Italian culture.
+der Krieg|+e|war|Der ___ ist endlich vorbei.|The war is finally over.
+der Frieden|-|peace|Alle wünschen sich ___.|Everyone wants peace.
+der Soldat|+en|soldier|Der ___ kam verletzt zurück.|The soldier came back injured.
+die Waffe|+n|weapon|Die Polizei fand eine ___.|The police found a weapon.
+das Recht|+e|right,law|Sie haben das ___ zu schweigen.|You have the right to remain silent.
+die Pflicht|+en|duty,obligation|Wählen ist ein Recht, keine ___.|Voting is a right, not a duty.
+das Gesetz|+e|law|Das neue ___ gilt ab Januar.|The new law applies from January.
+die Vorschrift|+en|regulation,rule|Das ist leider ___.|Unfortunately that is the regulation.
+das Verbot|+e|ban,prohibition|Das ___ gilt für alle.|The ban applies to everyone.
+die Erlaubnis|+se|permission|Dafür brauchst du meine ___.|You need my permission for that.
+die Freiheit|+en|freedom,liberty|Die ___ der Presse ist wichtig.|Freedom of the press is important.
+der Richter|=|judge|Der ___ glaubt dem Zeugen nicht.|The judge does not believe the witness.
+der Zeuge|+n|witness|Der ___ hat alles gesehen.|The witness saw everything.
+der Verbrecher|=|criminal|Der ___ ist auf der Flucht.|The criminal is on the run.
+das Verbrechen|=|crime|Das ___ geschah in der Nacht.|The crime happened in the night.
+der Mord|+e|murder|Der ___ wurde nie aufgeklärt.|The murder was never solved.
+der Einbruch|Einbrüche|burglary,break-in|In unserer Straße gab es einen ___.|There was a burglary in our street.
+das Gefängnis|+se|prison,jail|Er sitzt im ___.|He is in prison.
+die Demonstration|+en|demonstration|Die ___ war friedlich.|The demonstration was peaceful.
+der Protest|+e|protest|Der ___ gegen das Gesetz wächst.|The protest against the law is growing.
+das Amt|Ämter|office,public office,authority|Ich muss morgen aufs ___.|I have to go to the public office tomorrow.
+das Rathaus|Rathäuser|town hall,city hall|Das ___ steht am Marktplatz.|The town hall is on the market square.
+[verbs]
+wählen|~|vote,choose,elect|Mit 18 darf man ___.|You are allowed to vote at 18.
+regieren|~|govern,rule|Die Partei will allein ___.|The party wants to govern alone.
+beschließen|beschließt|hat beschlossen|beschloss|decide,resolve,pass|Das Parlament will ein Gesetz ___.|The parliament wants to pass a law.
+demonstrieren|~|demonstrate|Morgen wollen viele Menschen ___.|Many people want to demonstrate tomorrow.
+protestieren|~|protest|Die Bürger wollen gegen den Plan ___.|The citizens want to protest against the plan.
+kämpfen|~|fight|Man muss für seine Rechte ___.|You have to fight for your rights.
+fliehen|flieht|ist geflohen|floh|flee,escape|Viele Menschen mussten ___.|Many people had to flee.
+ein+wandern|~ist|immigrate|Er möchte in die Schweiz ___.|He would like to immigrate to Switzerland.
+verhaften|~|arrest|Die Polizei konnte den Dieb ___.|The police were able to arrest the thief.
+bestrafen|~|punish|Der Richter muss ihn ___.|The judge has to punish him.
+töten|~|kill|Man darf niemanden ___.|You must not kill anyone.
+schießen|schießt|hat geschossen|schoss|shoot|Die Polizei musste ___.|The police had to shoot.
+überfallen|überfällt|hat überfallen|überfiel|rob,attack|Zwei Männer wollten die Bank ___.|Two men wanted to rob the bank.
+einbrechen|bricht ein|ist eingebrochen|brach ein|break in,burgle|Der Dieb wollte ins Haus ___.|The thief wanted to break into the house.
+gestehen|gesteht|hat gestanden|gestand|confess,admit|Der Täter wollte nichts ___.|The culprit did not want to confess anything.
+schweigen|schweigt|hat geschwiegen|schwieg|be silent,say nothing|Vor Gericht darf man ___.|In court you are allowed to say nothing.
+gelten|gilt|hat gegolten|galt|be valid,apply|Diese Regel soll für alle ___.|This rule should apply to everyone.
+zwingen|zwingt|hat gezwungen|zwang|force,compel|Niemand kann dich ___.|Nobody can force you.
+befreien|~|free,liberate|Sie konnten die Menschen ___.|They were able to free the people.
+verteidigen|~|defend|Der Anwalt muss ihn ___.|The lawyer has to defend him.
+an+greifen|greift an|hat angegriffen|griff an|attack|Das Land wollte niemanden ___.|The country did not want to attack anyone.
+zurücktreten|tritt zurück|ist zurückgetreten|trat zurück|resign,step back|Der Minister musste ___.|The minister had to resign.
+gründen|~|found,establish,set up|Sie wollen eine Partei ___.|They want to found a party.
+an+erkennen|erkennt an|hat anerkannt|erkannte an|recognise,recognize,acknowledge|Deutschland will das Diplom ___.|Germany wants to recognise the diploma.|officially
+[adjectives]
+politisch|political,politically|Sie ist ___ sehr aktiv.|She is politically very active.
+demokratisch|democratic|Das Land ist ___.|The country is democratic.
+gerecht|fair,just|Das Urteil ist ___.|The verdict is fair.
+ungerecht|unfair,unjust|Das ist doch ___!|That is unfair!
+sozial|social|Er ist ___ sehr engagiert.|He is very socially committed.
+gesetzlich|legal,by law,statutory|Der Feiertag ist ___.|The holiday is statutory.
+legal|legal|Ist das überhaupt ___?|Is that even legal?|not against the law
+illegal|illegal|Das ist in Deutschland ___.|That is illegal in Germany.
+schuldig|guilty|Der Richter hält ihn für ___.|The judge considers him guilty.
+unschuldig|innocent|Der Mann war ___.|The man was innocent.
+friedlich|peaceful|Die Demonstration blieb ___.|The demonstration remained peaceful.
+religiös|religious|Meine Oma ist sehr ___.|My grandma is very religious.
+konservativ|conservative|Die Partei ist eher ___.|The party is rather conservative.
+staatlich|state,state-run,public|Die Schule ist ___.|The school is state-run.
+offiziell|official,officially|Das Ergebnis ist jetzt ___.|The result is now official.
+ausländisch|foreign|Das Geld ist ___.|The money is foreign.|from another country
+gewaltsam|violent,by force|Der Protest endete ___.|The protest ended violently.
+[others]
+weder:conjunction|neither|Sie hat ___ Zeit noch Lust.|She has neither the time nor the desire.|followed by noch|conj_pair|Er ist ___ reich noch berühmt. (weder / entweder)~He is neither rich nor famous.~weder|Ich wähle ___ die eine noch die andere Partei. (weder / sowohl)~I vote for neither the one party nor the other.~weder
+entweder:conjunction|either|Wir fahren ___ heute oder morgen.|We are going either today or tomorrow.|followed by oder|conj_pair|___ er oder ich! (Entweder / Weder)~Either him or me!~Entweder|Du zahlst ___ bar oder mit Karte. (entweder / weder)~You pay either in cash or by card.~entweder
+sowohl:conjunction|both,as well as|Er spricht ___ Deutsch als auch Türkisch.|He speaks both German and Turkish.|followed by als auch|conj_pair|Das gilt ___ für Männer als auch für Frauen. (sowohl / entweder)~That applies both to men and to women.~sowohl|Sie ist ___ klug als auch nett. (sowohl / weder)~She is both clever and nice.~sowohl
+jedoch:adverb|however,but|Das Gesetz ist gut, ___ kommt es zu spät.|The law is good; however, it comes too late.|formal word for aber|adverb_first|Er versprach viel. Jedoch ___ er nichts. (tun, Vergangenheit)~He promised a lot. However, he did nothing.~tat|Der Plan ist teuer. Jedoch ___ den Menschen. (er hilft)~The plan is expensive. However, it helps people.~hilft er
+laut:preposition|according to|Das ist ___ Gesetz verboten.|That is forbidden according to the law.|a law, report or person|prep_dative|laut ___ Bericht (der Bericht)~according to the report~dem|laut ___ Regierung (die Regierung)~according to the government~der
+manche:pronoun|some|Nicht alle, aber ___ Bürger wählen nie.|Not all, but some citizens never vote.|with a plural noun|pronoun_case|___ Politiker lügen. (manch-, Plural)~Some politicians lie.~Manche|mit ___ Leuten (manch-, Plural)~with some people~manchen
+mehrere:pronoun|several|Es gibt ___ Parteien.|There are several parties.||pronoun_case|Ich habe ___ Zeugen gefragt. (mehrer-, Plural)~I asked several witnesses.~mehrere|in ___ Ländern (mehrer-, Plural)~in several countries~mehreren
+andererseits:adverb|on the other hand|Das Gesetz ist teuer, ___ hilft es vielen.|The law is expensive; on the other hand, it helps many.||adverb_first|Einerseits ist er nett, andererseits ___ er oft. (lügen)~On the one hand he is nice, on the other hand he often lies.~lügt|Einerseits will ich gehen, andererseits ___ müde. (ich bin)~On the one hand I want to go, on the other hand I am tired.~bin ich

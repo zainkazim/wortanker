@@ -1,0 +1,105 @@
+# Money, shopping and contracts
+[nouns]
+das Konto|Konten|account,bank account|Ich möchte ein ___ eröffnen.|I would like to open an account.
+der Kontoauszug|Kontoauszüge|bank statement|Der ___ kommt einmal im Monat.|The bank statement comes once a month.
+die Kreditkarte|+n|credit card|Kann ich mit ___ zahlen?|Can I pay by credit card?
+das Bargeld|-|cash|Ich habe kein ___ dabei.|I have no cash on me.
+die Münze|+n|coin|Für den Automaten brauche ich eine ___.|I need a coin for the machine.
+der Schein|+e|note,banknote,certificate|Können Sie mir den ___ wechseln?|Can you change this note for me?|money
+das Kleingeld|-|change,small change,coins|Haben Sie ___ für den Automaten?|Do you have change for the machine?
+der Kredit|+e|loan,credit|Für das Haus brauchen wir einen ___.|We need a loan for the house.
+der Zins|+en|interest|Der ___ für den Kredit ist hoch.|The interest on the loan is high.|bank
+die Überweisung|+en|bank transfer,transfer|Die ___ dauert einen Tag.|The bank transfer takes one day.
+der Betrag|Beträge|amount,sum|Bitte überweisen Sie den ___ bis Montag.|Please transfer the amount by Monday.|money
+die Summe|+n|sum,total|Die ___ steht unten auf der Rechnung.|The total is at the bottom of the bill.
+die Ausgabe|+n|expense,expenditure,edition|Das war eine unnötige ___.|That was an unnecessary expense.
+das Einkommen|=|income|Ihr ___ ist gestiegen.|Her income has risen.
+das Vermögen|=|fortune,wealth,assets|Er hat ein großes ___ geerbt.|He inherited a large fortune.
+der Besitz|-|property,possession|Das Haus ist in ihrem ___.|The house is in her possession.
+der Besitzer|=|owner|Der ___ des Ladens ist nett.|The owner of the shop is nice.
+das Eigentum|-|property|Das Fahrrad ist mein ___.|The bicycle is my property.|legal word
+der Verbraucher|=|consumer|Der ___ hat das Recht auf Information.|The consumer has the right to information.
+die Garantie|+n|guarantee,warranty|Auf das Gerät gibt es zwei Jahre ___.|There is a two-year guarantee on the device.
+die Reklamation|+en|complaint,claim|Wegen des kaputten Radios haben wir eine ___ geschrieben.|We wrote a complaint because of the broken radio.|about goods you bought
+der Rabatt|+e|discount|Studenten bekommen zehn Prozent ___.|Students get a ten percent discount.
+der Ausverkauf|Ausverkäufe|clearance sale,sale|Im ___ ist alles billiger.|Everything is cheaper in the clearance sale.
+der Gutschein|+e|voucher,gift voucher|Ich habe einen ___ über 20 Euro.|I have a voucher for 20 euros.
+das Sonderangebot|+e|special offer|Der Kaffee ist heute im ___.|The coffee is on special offer today.
+die Marke|+n|brand,stamp|Diese ___ ist sehr teuer.|This brand is very expensive.
+das Produkt|+e|product|Das ___ ist nicht mehr lieferbar.|The product is no longer available.
+die Lieferung|+en|delivery|Die ___ ist kostenlos.|Delivery is free.
+der Versand|-|shipping,dispatch|Der ___ kostet fünf Euro.|Shipping costs five euros.
+die Verpackung|+en|packaging,packing|Die ___ ist aus Papier.|The packaging is made of paper.
+der Verkauf|Verkäufe|sale,selling|Der ___ beginnt um neun Uhr.|The sale starts at nine o'clock.
+der Kauf|Käufe|purchase,buying|Der ___ des Autos war ein Fehler.|Buying the car was a mistake.
+die Kundin|+nen|customer|Die ___ möchte ihr Geld zurück.|The customer wants her money back.|female
+der Kundendienst|+e|customer service|Rufen Sie bitte den ___ an!|Please call customer service!
+der Händler|=|dealer,trader,retailer|Der ___ gibt mir einen guten Preis.|The dealer is giving me a good price.
+der Handel|-|trade,commerce|Der ___ mit China wächst.|Trade with China is growing.
+die Wirtschaft|-|economy|Der ___ geht es gut.|The economy is doing well.
+der Durchschnitt|+e|average|Im ___ kostet das 50 Euro.|On average it costs 50 euros.
+die Hälfte|+n|half|Ich zahle nur die ___.|I pay only half.
+das Viertel|=|quarter,district|Ein ___ der Leute hat kein Konto.|A quarter of the people have no account.
+der Umschlag|Umschläge|envelope|Das Geld ist im ___.|The money is in the envelope.
+der Absender|=|sender|Auf dem Paket steht kein ___.|There is no sender on the parcel.
+der Empfänger|=|recipient,receiver|Der ___ muss hier unterschreiben.|The recipient has to sign here.
+das Risiko|Risiken|risk|Das ___ ist mir zu groß.|The risk is too great for me.
+der Betrug|-|fraud,deception|Das ist kein Angebot, das ist ___!|That is not an offer, that is fraud!
+die Spende|+n|donation|Jede ___ hilft.|Every donation helps.
+die Rate|+n|instalment,installment,rate|Die letzte ___ zahle ich im Mai.|I pay the last instalment in May.
+die Mahnung|+en|reminder,payment reminder|Ich habe eine ___ bekommen, weil ich nicht bezahlt habe.|I got a payment reminder because I had not paid.|unpaid bill
+der Wert|+e|value,worth|Der ___ des Hauses ist gestiegen.|The value of the house has risen.
+das Gold|-|gold|Die Kette ist aus ___.|The necklace is made of gold.
+die Währung|+en|currency|Der Euro ist eine starke ___.|The euro is a strong currency.
+der Flohmarkt|Flohmärkte|flea market|Den Stuhl habe ich auf dem ___ gekauft.|I bought the chair at the flea market.
+[verbs]
+überweisen|überweist|hat überwiesen|überwies|transfer|Ich werde das Geld heute ___.|I will transfer the money today.
+abheben|hebt ab|hat abgehoben|hob ab|withdraw,take off|Ich muss noch Geld ___.|I still have to withdraw money.
+ein+zahlen|~|pay in,deposit|Ich möchte 200 Euro ___.|I would like to pay in 200 euros.
+eröffnen|~|open,open up|Sie wollen ein neues Geschäft ___.|They want to open a new shop.|a shop or account
+besitzen|besitzt|hat besessen|besaß|own,possess|Man muss nicht alles selbst ___.|You do not have to own everything yourself.
+gehören|~|belong to,belong|Wem kann dieser Schlüssel ___?|Who can this key belong to?
+sich leisten|~|afford,treat oneself to|Ein neues Auto können wir uns nicht ___.|We cannot afford a new car.|with sich
+ausrechnen|rechnet aus|hat ausgerechnet|rechnete aus|work out,calculate|Kannst du den Preis ___?|Can you work out the price?
+abschließen|schließt ab|hat abgeschlossen|schloss ab|lock,complete,sign|Ich möchte eine Versicherung ___.|I would like to take out insurance.
+betragen|beträgt|hat betragen|betrug|amount to,be|Die Gebühr soll 20 Euro ___.|The fee is supposed to be 20 euros.|a number or price
+senken|~|lower,reduce|Der Laden will die Preise ___.|The shop wants to lower its prices.
+erhöhen|~|increase,raise|Der Vermieter will die Miete ___.|The landlord wants to increase the rent.
+reduzieren|~|reduce,cut|Wir müssen die Kosten ___.|We have to reduce the costs.
+verschwenden|~|waste|Man sollte kein Geld ___.|You should not waste money.
+spenden|~|donate|Viele Leute wollen für die Kinder ___.|Many people want to donate for the children.
+erben|erbt|hat geerbt|erbte|inherit|Eines Tages wird sie das Haus ___.|One day she will inherit the house.
+betrügen|betrügt|hat betrogen|betrog|cheat,deceive|Der Verkäufer wollte uns ___.|The seller wanted to cheat us.
+garantieren|~|guarantee|Das kann ich Ihnen nicht ___.|I cannot guarantee you that.
+erhalten|erhält|hat erhalten|erhielt|receive,obtain|Sie werden bald eine Rechnung ___.|You will receive a bill soon.|formal word
+senden|sendet|hat gesendet|sendete|send,broadcast|Wir werden Ihnen die Ware ___.|We will send you the goods.|formal word
+zurück+schicken|~|send back,return|Die Schuhe muss ich ___.|I have to send back the shoes.
+aus+tauschen|~|replace,exchange|Der Händler muss das Gerät ___.|The dealer has to replace the device.
+beraten|berät|hat beraten|beriet|advise|Können Sie mich bitte ___?|Can you advise me, please?|professionally
+feststellen|stellt fest|hat festgestellt|stellte fest|find out,establish,realise|Wir mussten ___, dass die Kasse leer war.|We had to realise that the till was empty.
+sich lohnen|~|be worth it,be worthwhile|Der Umtausch wird sich nicht ___.|The exchange will not be worth it.|with sich
+[adjectives]
+preiswert|good value,inexpensive|Das Hotel ist sauber und ___.|The hotel is clean and good value.|positive word for cheap
+wertvoll|valuable,precious|Der Ring ist sehr ___.|The ring is very valuable.
+wertlos|worthless|Die alten Münzen sind ___.|The old coins are worthless.
+reich|rich,wealthy|Mein Onkel ist sehr ___.|My uncle is very rich.
+arm|poor|Die Familie war sehr ___.|The family was very poor.
+sparsam|economical,thrifty|Meine Oma ist sehr ___.|My grandma is very thrifty.
+großzügig|generous|Vielen Dank, das ist sehr ___!|Thank you very much, that is very generous!
+geizig|stingy,mean|Er ist reich, aber ___.|He is rich but stingy.
+finanziell|financial,financially|Es geht uns ___ gut.|We are doing well financially.
+bar|in cash,cash|Möchten Sie ___ oder mit Karte zahlen?|Would you like to pay in cash or by card?
+lieferbar|available,in stock|Das Modell ist wieder ___.|The model is available again.|goods
+gratis|free,free of charge|Die Tasche gibt es ___ dazu.|You get the bag free with it.|informal
+beschädigt|damaged|Das Paket kam ___ an.|The parcel arrived damaged.
+kostenpflichtig|subject to a charge,not free|Der Parkplatz ist ___.|There is a charge for the car park.
+[others]
+insgesamt:adverb|altogether,in total|Das macht ___ 80 Euro.|That is 80 euros altogether.||adverb_fixed|Hose 50, Hemd 30: ___ 80 Euro. (insgesamt / mindestens)~Trousers 50, shirt 30: 80 euros altogether.~insgesamt|Drei Wochen in Rom, eine in Bari: ___ vier Wochen. (insgesamt / höchstens)~Three weeks in Rome, one in Bari: four weeks in total.~insgesamt
+extra:adverb|extra,separately|Die Lieferung kostet ___.|Delivery costs extra.||adverb_fixed|Das Frühstück ist nicht im Preis, es kostet ___. (extra / inklusive)~Breakfast is not in the price, it costs extra.~extra|Können Sie die Flasche ___ einpacken, nicht mit dem Buch? (extra / zusammen)~Can you wrap the bottle separately, not with the book?~extra
+sogar:adverb|even|Der Laden hat ___ am Sonntag geöffnet.|The shop is even open on Sunday.||adverb_fixed|Alle waren da, ___ mein Chef. (sogar / nur)~Everyone was there, even my boss.~sogar|Er spart viel, er trinkt ___ den alten Kaffee. (sogar / kaum)~He saves a lot, he even drinks the old coffee.~sogar
+wenigstens:adverb|at least|Es war teuer, aber ___ ist die Qualität gut.|It was expensive, but at least the quality is good.|something good in a bad situation|adverb_fixed|Das Hotel war laut, aber ___ billig. (wenigstens / leider)~The hotel was loud, but at least cheap.~wenigstens|Wenn du nicht kommst, ruf ___ an! (wenigstens / kaum)~If you are not coming, at least call!~wenigstens
+etwa:adverb|about,approximately|Das kostet ___ hundert Euro.|That costs about a hundred euros.|another word for ungefähr|adverb_fixed|Ich weiß es nicht genau, aber es sind ___ 500 Euro. (etwa / genau)~I do not know exactly, but it is about 500 euros.~etwa|Die Lieferung dauert ___ eine Woche, vielleicht acht Tage. (etwa / genau)~Delivery takes about a week, maybe eight days.~etwa
+außer:preposition|except,apart from|Alles ist bezahlt ___ der Miete.|Everything is paid except the rent.||prep_dative|alle außer ___ Chef (der Chef)~everyone except the boss~dem|außer ___ Kundin (die Kundin)~except the customer~der
+ab:preposition|from,as of,starting from|Der Rabatt gilt ___ morgen.|The discount applies from tomorrow.|starting at a time or place|prep_dative|ab ___ Januar (der erste; ein Datum: d-)~from the first of January~dem|ab ___ Kasse (die Kasse)~from the checkout~der
+daher:adverb|therefore,that is why|Der Laden schließt, ___ ist alles billiger.|The shop is closing, therefore everything is cheaper.|formal word for deshalb|adverb_first|Ich habe kein Geld. Daher ___ nichts. (ich kaufe)~I have no money. Therefore I am not buying anything.~kaufe ich|Die Ware war kaputt. Daher ___ sie zurück. (wir schicken)~The goods were broken. Therefore we are sending them back.~schicken wir
+vorher:adverb|before,beforehand|Vergleichen Sie ___ die Preise!|Compare the prices beforehand!||adverb_fixed|Erst denken, dann kaufen: Überlege ___ gut! (vorher / nachher)~Think first, then buy: think well beforehand!~vorher|Jetzt kostet es 20 Euro, ___ waren es 30. (vorher / nachher)~Now it costs 20 euros, before it was 30.~vorher

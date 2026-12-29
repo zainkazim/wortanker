@@ -1,0 +1,105 @@
+# Media, feelings and people
+[nouns]
+die Zeitung|+en|newspaper|Mein Vater liest die ___.|My father is reading the newspaper.
+die Zeitschrift|+en|magazine|Im Wartezimmer liegt eine ___.|There is a magazine in the waiting room.
+der Artikel|=|article|Der ___ ist sehr interessant.|The article is very interesting.
+das Programm|+e|programme,program|Was gibt es heute im ___?|What is on the programme today?
+die Kamera|+s|camera|Die ___ macht gute Fotos.|The camera takes good photos.
+der Bildschirm|+e|screen,monitor|Der ___ ist schwarz.|The screen is black.
+die Tastatur|+en|keyboard|Die ___ ist neu.|The keyboard is new.
+die Datei|+en|file|Ich kann die ___ nicht öffnen.|I cannot open the file.|on a computer
+das Passwort|Passwörter|password|Ich habe mein ___ vergessen.|I have forgotten my password.
+der Anruf|+e|phone call,call|Ich warte auf einen ___.|I am waiting for a phone call.
+der Anrufbeantworter|=|answering machine,voicemail|Sprich bitte auf den ___!|Please speak on the answering machine!
+der Roman|+e|novel|Der ___ hat 500 Seiten.|The novel has 500 pages.
+der Krimi|+s|crime novel,detective story,thriller|Ich lese gern einen ___.|I like reading a crime novel.
+das Märchen|=|fairy tale|Die Oma erzählt ein ___.|Grandma is telling a fairy tale.
+die Geschichte|+n|story,history|Die ___ ist wahr.|The story is true.
+das Theater|=|theatre,theater|Wir gehen ins ___.|We are going to the theatre.
+das Konzert|+e|concert|Das ___ beginnt um acht.|The concert begins at eight.
+die Ausstellung|+en|exhibition|Die ___ ist bis Mai geöffnet.|The exhibition is open until May.
+der Eintritt|+e|admission,entrance fee|Der ___ kostet acht Euro.|Admission costs eight euros.
+die Eintrittskarte|+n|ticket,admission ticket|Ich habe noch eine ___ für dich.|I have another ticket for you.|for a concert or museum
+der Künstler|=|artist|Der ___ malt sehr schön.|The artist paints very beautifully.
+der Sänger|=|singer|Der ___ ist sehr bekannt.|The singer is very well-known.
+der Schauspieler|=|actor|Der ___ spielt sehr gut.|The actor acts very well.
+der Verein|+e|club,association|Er ist in einem ___.|He is in a club.
+das Mitglied|+er|member|Ich bin ___ im Verein.|I am a member of the club.
+das Schwimmbad|Schwimmbäder|swimming pool|Im Sommer gehe ich ins ___.|In summer I go to the swimming pool.
+das Stadion|Stadien|stadium|Das ___ ist voll.|The stadium is full.
+der Sieger|=|winner|Der ___ bekommt einen Preis.|The winner gets a prize.
+das Gefühl|+e|feeling|Das ist ein gutes ___.|That is a good feeling.
+die Angst|Ängste|fear|Er hat ___ vor Hunden.|He is afraid of dogs.
+die Freude|+n|joy,pleasure|Das Kind weint vor ___.|The child is crying for joy.
+der Spaß|Späße|fun|Der Kurs macht ___.|The course is fun.
+die Lust|-|desire,mood|Ich habe keine ___ auf Kino.|I am not in the mood for the cinema.
+die Liebe|-|love|Die ___ ist wichtig.|Love is important.
+die Überraschung|+en|surprise|Ich habe eine ___ für dich.|I have a surprise for you.
+der Traum|Träume|dream|Ich hatte einen schönen ___.|I had a beautiful dream.
+der Wunsch|Wünsche|wish|Du hast einen ___ frei.|You have one wish.
+die Idee|+n|idea|Das ist eine gute ___.|That is a good idea.
+das Geheimnis|+se|secret|Kannst du ein ___ behalten?|Can you keep a secret?
+die Lüge|+n|lie|Das ist eine ___!|That is a lie!
+die Wahrheit|+en|truth|Sag mir bitte die ___!|Please tell me the truth!
+der Streit|-|argument,quarrel|Sie haben oft ___.|They often have arguments.
+der Witz|+e|joke|Der ___ war nicht lustig.|The joke was not funny.
+das Leben|=|life|Das ___ ist schön.|Life is beautiful.
+die Jugend|-|youth|In meiner ___ war ich in England.|In my youth I was in England.
+das Alter|=|age,old age|Im ___ wird man langsamer.|In old age you become slower.
+die Großeltern|ONLY|grandparents|Meine ___ leben auf dem Land.|My grandparents live in the country.
+die Geschwister|ONLY|siblings,brothers and sisters|Hast du ___?|Do you have any siblings?
+der Enkel|=|grandson,grandchild|Mein ___ ist zwei Jahre alt.|My grandson is two years old.
+der Cousin|+s|cousin|Mein ___ lebt in Kanada.|My cousin lives in Canada.|male
+die Cousine|+n|cousin|Meine ___ ist so alt wie ich.|My cousin is as old as I am.|female
+die Schwiegermutter|Schwiegermütter|mother-in-law|Meine ___ kommt am Sonntag.|My mother-in-law is coming on Sunday.
+der Partner|=|partner|Mein ___ kocht heute.|My partner is cooking today.|male
+der Herr|+en|gentleman,Mr,man|Der ___ dort ist mein Chef.|The gentleman over there is my boss.
+die Dame|+n|lady|Die ___ möchte zahlen.|The lady would like to pay.
+[verbs]
+erinnern|~|remind|Kannst du mich morgen ___?|Can you remind me tomorrow?
+sich erinnern|~|remember|Ich kann mich nicht ___.|I cannot remember.|with sich
+hoffen|~|hope|Wir können nur ___.|We can only hope.
+träumen|~|dream|Du musst von etwas Schönem ___.|You must dream of something nice.
+lächeln|~|smile|Auf dem Foto musst du ___.|You have to smile in the photo.
+küssen|~|kiss|Darf ich dich ___?|May I kiss you?
+umarmen|umarmt|hat umarmt|umarmte|hug,embrace|Ich möchte dich ___.|I would like to hug you.
+streiten|streitet|hat gestritten|stritt|argue,quarrel|Die Kinder müssen immer ___.|The children always have to argue.
+lügen|lügt|hat gelogen|log|lie,tell a lie|Man soll nicht ___.|You should not lie.|say something untrue
+ärgern|~|annoy,tease|Du sollst deine Schwester nicht ___!|You should not annoy your sister!
+sich ärgern|~|be annoyed,get annoyed|Du musst dich nicht ___.|You do not have to get annoyed.|with sich
+sich entschuldigen|~|apologise,apologize,say sorry|Ich möchte mich ___.|I would like to apologise.|with sich
+sich interessieren|~|be interested|Er soll sich mehr für Musik ___.|He should be more interested in music.|with sich
+sich langweilen|~|be bored|Hier kann man sich nicht ___.|You cannot be bored here.|with sich
+sich verlieben|~|fall in love|In sie kann man sich leicht ___.|It is easy to fall in love with her.|with sich
+sich unterhalten|unterhält sich|hat unterhalten|unterhielt sich|chat,talk,have a conversation|Wir wollen uns ein bisschen ___.|We want to chat a little.|with sich
+gratulieren|~|congratulate|Ich möchte dir ___!|I would like to congratulate you!
+schenken|~|give as a present,give|Was soll ich ihr ___?|What should I give her as a present?|as a gift
+speichern|~|save|Du musst die Datei ___.|You have to save the file.|on a computer
+löschen|~|delete,put out|Ich will das Foto ___.|I want to delete the photo.
+herunterladen|lädt herunter|hat heruntergeladen|lud herunter|download|Ich möchte die App ___.|I would like to download the app.
+aufnehmen|nimmt auf|hat aufgenommen|nahm auf|record,take in|Ich will das Lied ___.|I want to record the song.
+sammeln|~|collect|Mein Opa will Uhren ___.|My grandpa wants to collect clocks.
+basteln|~|make things,do handicrafts|Die Kinder wollen heute ___.|The children want to do handicrafts today.
+vermissen|~|miss|Ich werde dich ___.|I will miss you.|a person
+[adjectives]
+nervös|nervous|Vor der Prüfung bin ich ___.|I am nervous before the exam.
+froh|glad,happy|Ich bin ___, dass du da bist.|I am glad that you are here.
+verliebt|in love|Er ist in Anna ___.|He is in love with Anna.
+geschieden|divorced|Meine Eltern sind ___.|My parents are divorced.
+höflich|polite|Der Junge ist sehr ___.|The boy is very polite.
+unhöflich|impolite,rude|Das war sehr ___.|That was very rude.
+sympathisch|likeable,nice|Ich finde ihn sehr ___.|I find him very likeable.
+schüchtern|shy|Meine Tochter ist noch ___.|My daughter is still shy.
+verrückt|crazy,mad|Bist du ___?|Are you crazy?
+komisch|strange,odd,funny|Das ist ja ___.|That is strange.
+wahr|true|Ist das wirklich ___?|Is that really true?
+toll|great,fantastic|Die Party war ___!|The party was great!
+ehrlich|honest,honestly|Sei bitte ___ zu mir!|Please be honest with me!
+einsam|lonely|Ohne Freunde ist man ___.|Without friends you are lonely.
+berühmt|famous|Die Sängerin ist sehr ___.|The singer is very famous.
+[others]
+bevor:conjunction|before|Ruf mich an, ___ du kommst.|Call me before you come.|joins two clauses|verb_last_any|Ich dusche, bevor ich ins Bett ___. (ich gehe)~I shower before I go to bed.~gehe|Bevor wir essen, ___ die Hände. (wir waschen)~Before we eat, we wash our hands.~waschen wir
+plötzlich:adverb|suddenly|Es wurde ___ dunkel.|It suddenly got dark.||adverb_first|Plötzlich ___ das Licht aus. (gehen, Vergangenheit)~Suddenly the light went out.~ging|Plötzlich ___ alle. (lachen, Vergangenheit)~Suddenly everyone laughed.~lachten
+wirklich:adverb|really|Das ist ___ schön!|That is really beautiful!||adverb_fixed|Nein, kein Witz, das ist ___ wahr! (wirklich / vielleicht)~No, no joke, that is really true!~wirklich|Bist du ___ schon 40? Du siehst jünger aus! (wirklich / nie)~Are you really 40 already? You look younger!~wirklich
+hoffentlich:adverb|hopefully|Wir sehen uns ___ bald.|Hopefully we will see each other soon.||adverb_first|Hoffentlich ___ es nicht. (regnen)~Hopefully it will not rain.~regnet|Hoffentlich ___ bald. (er kommt)~Hopefully he will come soon.~kommt er
+sonst:adverb|otherwise,or else,else|Beeil dich, ___ kommen wir zu spät.|Hurry up, otherwise we will be late.||adverb_first|Nimm einen Schal mit, sonst ___ krank. (du wirst)~Take a scarf, otherwise you will get ill.~wirst du|Wir müssen los, sonst ___ den Film. (wir verpassen)~We have to go, otherwise we will miss the film.~verpassen wir

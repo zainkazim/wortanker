@@ -9,9 +9,14 @@ const check = async (page: Page, where: string) => {
   expect(r.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target).join(' ')}`), where).toEqual([])
   const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
   expect(over, `${where} scrolls sideways`).toBeLessThanOrEqual(0)
+  // Apple asks for 44 points: anything smaller is easy to miss with a thumb.
+  const small = await page.evaluate(() => [...document.querySelectorAll('button, select, summary, nav a, input:not([type=checkbox]):not([type=file])')]
+    .map((e) => ({ name: e.textContent || e.tagName, r: e.getBoundingClientRect() })).filter(({ r }) => r.width > 0 && (r.height < 43.5 || r.width < 43.5)).map(({ name }) => name))
+  expect(small, `${where} has small buttons`).toEqual([])
 }
 
-test('AC26: every screen passes axe and fits @phone', async ({ page }) => {
+for (const colorScheme of ['light', 'dark'] as const) test(`AC26: every screen passes axe and fits, ${colorScheme} @phone`, async ({ page }) => {
+  await page.emulateMedia({ colorScheme })
   test.setTimeout(90_000)
   await page.goto('/')
   await check(page, 'welcome 1')

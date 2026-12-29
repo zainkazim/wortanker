@@ -43,6 +43,13 @@ export const RULES = {
   adverb_first: rule('When this word starts the sentence, the verb comes right after it.', 'Adverbs that link sentences: deshalb, trotzdem, außerdem, dennoch.', 'In the middle of the sentence the word order does not change.'),
   adverb_fixed: rule('This word never changes its form. It stands next to the part it describes.', 'A fact about this word.', 'It does not change the position of the verb.'),
   verb_last_any: rule('This word starts a subordinate clause, so the conjugated verb goes to the end.', 'Dass, obwohl, damit, sobald, sofern, indem and similar words.', 'If the clause comes first, the main verb follows straight after the comma.'),
+  chen_neuter: rule('Words ending in -chen or -lein are neuter, and the plural stays the same.', 'Small forms, such as das Brötchen and das Mädchen.', 'None in everyday use.'),
+  conj_zero: rule('This word joins two parts without changing the word order.', 'Und, oder, aber, denn, sondern.', 'Weil means the same as denn but moves the verb to the end.'),
+  question_word: rule('In a question the verb comes right after this word.', 'Wer, was, wo, wann, wie, warum and similar words.', 'Inside a longer sentence the verb goes to the end: Ich weiß nicht, wo er wohnt.'),
+  pronoun_fixed: rule('This word replaces a noun and does not change.', 'Etwas, nichts, man, alles.', 'Man is only used as the subject.'),
+  conj_pair: rule('This word works together with a second word: entweder … oder, weder … noch.', 'Entweder … oder, weder … noch, sowohl … als auch, zwar … aber.', 'Both parts must be of the same kind, such as two nouns or two verbs.'),
+  quantity: rule('Before a noun you cannot count, this word has no ending: viel Zeit, wenig Geld.', 'Viel and wenig.', 'Before a plural noun it takes an ending: viele Leute, wenige Leute.'),
+  pronoun_case: rule('This word changes with the case, like the article der.', 'Jeder, dieser, alle, welcher, jemand, niemand.', 'In conversation jemand and niemand often stay unchanged.'),
   prep_genitive: rule('This preposition takes the genitive: des (with -s on the noun) or der.', 'Während, trotz, wegen, aufgrund, hinsichtlich.', 'In conversation people often use the dative after wegen and trotz.'),
 } satisfies Record<string, Rule>
 export type RuleKey = keyof typeof RULES

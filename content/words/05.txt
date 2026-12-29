@@ -1,0 +1,105 @@
+# City, shopping and transport
+[nouns]
+das Auto|+s|car|Das ___ ist neu.|The car is new.
+der Bus|+se|bus|Der ___ kommt gleich.|The bus is coming soon.
+der Zug|Züge|train|Der ___ fährt nach Berlin.|The train goes to Berlin.
+die Straßenbahn|+en|tram,streetcar|Die ___ hält hier.|The tram stops here.
+die U-Bahn|+en|underground,subway,metro|Ich nehme die ___.|I take the underground.
+das Fahrrad|Fahrräder|bicycle,bike|Mein ___ ist kaputt.|My bicycle is broken.
+das Taxi|+s|taxi,cab|Wir nehmen ein ___.|We are taking a taxi.
+das Flugzeug|+e|aeroplane,plane,airplane|Das ___ landet um drei.|The plane lands at three.
+das Schiff|+e|ship|Das ___ ist sehr groß.|The ship is very big.
+die Fahrkarte|+n|ticket,train ticket|Ich brauche eine ___ nach Bonn.|I need a ticket to Bonn.|for bus or train
+der Platz|Plätze|seat,place,square|Ist dieser ___ noch frei?|Is this seat free?
+der Weg|+e|way,path|Ich kenne den ___ nicht.|I do not know the way.
+die Ecke|+n|corner|Das Café ist an der ___.|The café is on the corner.
+die Ampel|+n|traffic light,traffic lights|Die ___ ist rot.|The traffic light is red.
+die Brücke|+n|bridge|Der Bus fährt über die ___.|The bus drives over the bridge.
+der Park|+s|park|Wir gehen im ___ spazieren.|We go for a walk in the park.
+die Kirche|+n|church|Die ___ ist sehr alt.|The church is very old.
+das Museum|Museen|museum|Das ___ ist montags geschlossen.|The museum is closed on Mondays.
+das Kino|+s|cinema,movie theater|Heute gehen wir ins ___.|Today we are going to the cinema.
+das Hotel|+s|hotel|Das ___ ist am Bahnhof.|The hotel is at the station.
+die Bank|+en|bank|Die ___ schließt um vier.|The bank closes at four.|for money
+die Post|-|post office,post,mail|Ich muss zur ___ gehen.|I have to go to the post office.
+das Krankenhaus|Krankenhäuser|hospital|Sie arbeitet im ___.|She works in the hospital.
+die Apotheke|+n|pharmacy,chemist's|Die ___ ist gleich hier.|The pharmacy is right here.
+die Polizei|-|police|Rufen Sie die ___!|Call the police!
+der Supermarkt|Supermärkte|supermarket|Ich kaufe im ___ ein.|I shop at the supermarket.
+der Markt|Märkte|market|Am Samstag ist hier ___.|There is a market here on Saturday.
+das Geschäft|+e|shop,store,business|Das ___ ist schon zu.|The shop is already closed.
+die Bäckerei|+en|bakery|In der ___ gibt es gutes Brot.|There is good bread in the bakery.
+der Kiosk|+e|kiosk|Am ___ kaufe ich eine Zeitung.|I buy a newspaper at the kiosk.
+der Verkäufer|=|shop assistant,salesman,seller|Der ___ ist sehr nett.|The shop assistant is very nice.|male
+der Kunde|+n|customer,client|Der ___ möchte zahlen.|The customer would like to pay.
+der Preis|+e|price,prize|Der ___ ist zu hoch.|The price is too high.
+der Euro|=|euro|Das kostet nur einen ___.|That costs only one euro.
+der Cent|=|cent|Hast du noch einen ___?|Do you have another cent?
+das Kilo|=|kilo,kilogram|Ein ___ Äpfel, bitte.|A kilo of apples, please.
+das Gramm|=|gram|Ein ___ ist sehr wenig.|One gram is very little.
+der Liter|=|litre,liter|Ich kaufe einen ___ Milch.|I am buying a litre of milk.
+der Kilometer|=|kilometre,kilometer|Es ist nur ein ___ zu Fuß.|It is only one kilometre on foot.
+das Stück|Stücke|piece|Ich möchte ein ___ Kuchen.|I would like a piece of cake.
+die Dose|+n|can,tin|Ich kaufe eine ___ Tomaten.|I am buying a can of tomatoes.
+die Packung|+en|packet,pack|Eine ___ Nudeln, bitte.|A packet of pasta, please.
+der Ausgang|Ausgänge|exit,way out|Wo ist der ___?|Where is the exit?
+der Eingang|Eingänge|entrance|Wir warten am ___.|We are waiting at the entrance.
+der Plan|Pläne|plan,map|Ich habe einen ___ von der Stadt.|I have a map of the city.
+der Ort|+e|place,town|Das ist ein schöner ___.|This is a nice place.
+das Dorf|Dörfer|village|Das ___ ist sehr klein.|The village is very small.
+das Zentrum|Zentren|centre,center|Wir wohnen im ___.|We live in the centre.
+der Norden|-|north|Hamburg liegt im ___.|Hamburg is in the north.
+der Süden|-|south|München liegt im ___.|Munich is in the south.
+der Osten|-|east|Dresden liegt im ___.|Dresden is in the east.
+der Westen|-|west|Köln liegt im ___.|Cologne is in the west.
+die Abfahrt|+en|departure|Die ___ ist um neun Uhr.|The departure is at nine o'clock.|bus or train
+der Fahrer|=|driver|Der ___ ist sehr freundlich.|The driver is very friendly.|male
+das Ticket|+s|ticket|Mein ___ ist auf dem Handy.|My ticket is on my phone.|modern word, neuter
+[verbs]
+fahren|fährt|ist gefahren|fuhr|drive,go by vehicle,ride|Wir wollen nach Köln ___.|We want to drive to Cologne.
+fliegen|fliegt|ist geflogen|flog|fly|Ich möchte nach Rom ___.|I would like to fly to Rome.
+laufen|läuft|ist gelaufen|lief|run,walk|Er kann sehr schnell ___.|He can run very fast.
+einsteigen|steigt ein|ist eingestiegen|stieg ein|get on,get in,board|Bitte schnell ___!|Please get on quickly!
+aussteigen|steigt aus|ist ausgestiegen|stieg aus|get off,get out|Hier müssen wir ___.|We have to get off here.
+umsteigen|steigt um|ist umgestiegen|stieg um|change trains,change,transfer|Sie müssen in Bonn ___.|You have to change trains in Bonn.
+halten|hält|hat gehalten|hielt|hold,stop|Kannst du kurz meine Tasche ___?|Can you hold my bag for a moment?
+parken|~|park|Hier darf man nicht ___.|You are not allowed to park here.
+ab+holen|~|pick up,collect|Kannst du mich vom Bahnhof ___?|Can you pick me up from the station?
+verkaufen|~|sell|Ich will mein Fahrrad ___.|I want to sell my bicycle.
+an+schauen|~|look at,watch|Ich möchte mir das Museum ___.|I would like to look at the museum.
+mitnehmen|nimmt mit|hat mitgenommen|nahm mit|take along,take with you,take away|Du kannst mein Rad ___.|You can take my bike with you.
+mitkommen|kommt mit|ist mitgekommen|kam mit|come along,come with|Möchtest du ___?|Would you like to come along?
+reisen|~ist|travel|Ich möchte viel ___.|I would like to travel a lot.
+wechseln|~|change,exchange|Können Sie Geld ___?|Can you change money?|money
+folgen|~ist|follow|Bitte ___ Sie mir!|Please follow me!
+ab+biegen|biegt ab|ist abgebogen|bog ab|turn,turn off|An der Ampel müssen Sie links ___.|You have to turn left at the traffic light.
+sich setzen|~|sit down|Sie können sich gern ___.|You are welcome to sit down.|with sich
+ziehen|zieht|hat gezogen|zog|pull|Sie müssen an der Tür ___.|You have to pull the door.
+drücken|~|press,push|Sie müssen hier ___.|You have to press here.
+[adjectives]
+offen|open|Die Tür ist ___.|The door is open.
+geschlossen|closed,shut|Das Museum ist heute ___.|The museum is closed today.
+frei|free,available,vacant|Ist der Stuhl noch ___?|Is the chair still free?
+günstig|good value,cheap,inexpensive|Das Angebot ist sehr ___.|The offer is very good value.
+weit|far,wide|Das ist nicht ___.|It is not far.
+nah|near,close|Der Park ist ganz ___.|The park is very near.
+laut|loud,noisy|Die Straße ist sehr ___.|The street is very loud.
+leise|quiet,quietly|Bitte seid ___!|Please be quiet!|not loud
+modern|modern|Das Museum ist sehr ___.|The museum is very modern.
+hoch|high,tall|Das Haus ist sehr ___.|The house is very high.
+direkt|direct,directly,straight|Der Zug fährt ___ nach Wien.|The train goes directly to Vienna.
+kostenlos|free of charge,free|Der Plan ist ___.|The map is free of charge.
+eilig|urgent,in a hurry|Ich habe es sehr ___.|I am in a great hurry.
+eng|narrow,tight|Die Straße ist sehr ___.|The street is very narrow.
+[others]
+wo:adverb|where|Weißt du, ___ der Bahnhof ist?|Do you know where the station is?|in which place|question_word|Wo ___? (du bist)~Where are you?~bist du|Wo ___ die Post? (die Post ist)~Where is the post office?~ist
+wohin:adverb|where,where to|Ich weiß nicht, ___ der Bus fährt.|I do not know where the bus goes.|to which place|question_word|Wohin ___? (Sie fahren)~Where are you going?~fahren Sie|Wohin ___ er? (er geht: verb only)~Where is he going?~geht
+woher:adverb|where from,from where|Ich weiß nicht, ___ er kommt.|I do not know where he comes from.||question_word|Woher ___? (du kommst)~Where do you come from?~kommst du|Woher ___ das? (Sie wissen)~How do you know that?~wissen Sie
+geradeaus:adverb|straight ahead,straight on|Gehen Sie immer ___!|Keep going straight ahead!||adverb_fixed|Nicht links und nicht rechts, sondern ___. (geradeaus / zurück)~Not left and not right, but straight ahead.~geradeaus|Fahren Sie hier ___, nicht abbiegen! (geradeaus / links)~Drive straight on here, do not turn!~geradeaus
+zurück:adverb|back|Eine Fahrkarte hin und ___, bitte.|A return ticket, please.||adverb_fixed|Ich fahre am Montag nach Rom und am Freitag ___. (zurück / geradeaus)~I am going to Rome on Monday and back on Friday.~zurück|Hier sind zehn Euro. – Sie bekommen zwei Euro ___. (zurück / geradeaus)~Here are ten euros. – You get two euros back.~zurück
+zu:preposition|to|Ich gehe ___ meiner Schwester.|I am going to my sister's.|a person or place|prep_dative|Ich gehe zu ___ Arzt. (ein, der Arzt)~I am going to a doctor.~einem|zu ___ Schule (die Schule)~to the school~der
+von:preposition|from,of|Der Bus kommt ___ der Post.|The bus is coming from the post office.||prep_dative|von ___ Arbeit (die Arbeit)~from work~der|ein Freund von ___ Bruder (mein, der Bruder)~a friend of my brother~meinem
+bei:preposition|at,near,with|Ich wohne ___ meinen Eltern.|I live with my parents.|at someone's place|prep_dative|bei ___ Bank (die Bank)~at the bank~der|Ich bin bei ___ Arzt. (ein, der Arzt)~I am at a doctor's.~einem
+an:preposition|at,on,by|Er wartet ___ der Haltestelle.|He is waiting at the stop.|at the edge or side of|prep_two_way|Das Bild hängt an ___ Wand. (die Wand, wo?)~The picture hangs on the wall.~der|Ich gehe an ___ Tür. (die Tür, wohin?)~I go to the door.~die
+hinter:preposition|behind|Der Park ist ___ dem Hotel.|The park is behind the hotel.||prep_two_way|Der Garten ist hinter ___ Haus. (das Haus, wo?)~The garden is behind the house.~dem|Er geht hinter ___ Haus. (das Haus, wohin?)~He goes behind the house.~das
+zwischen:preposition|between|Die Bank ist ___ der Post und dem Kino.|The bank is between the post office and the cinema.||prep_two_way|Das Café liegt zwischen ___ Park und der Kirche. (der Park, wo?)~The café is between the park and the church.~dem|Stell den Stuhl zwischen ___ Tisch und das Bett! (der Tisch, wohin?)~Put the chair between the table and the bed!~den

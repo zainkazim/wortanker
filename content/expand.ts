@@ -5,7 +5,8 @@ import { adjectives, nouns, others, variants, verbs, type Row } from './batch-01
 import { difficulty, verbShape } from './difficulty.ts'
 import { LESSONS, type LessonText } from './grammar.ts'
 import { RULES } from './rules.ts'
-import { STAGE_ROWS } from './stage-rows.ts'
+import { readLessons, readStage } from './stage-files.ts'
+import { FIRST_ROWS } from './stage-rows.ts'
 
 export interface ReviewRecord { hash: string; status: 'approved' | 'rejected'; reviewer: string; reviewedAt: string; comment: string; factSource: string }
 /** `compared` is 0 for words without a forms table, such as prepositions. A reviewer must source those. */
@@ -134,16 +135,17 @@ function wrongWords(r: Row, stage: Row[]): string[] {
 export interface Item { id: string; hash: string; row: Row | null; entry(review?: ReviewRecord, fact?: FactRecord): Entry }
 /** A grammar lesson follows words 10, 30, 50, 70 and 90. */
 export function allItems(): Item[] {
-  const stages: Partial<Record<Level, Row[]>> = { A1: [...nouns, ...verbs, ...adjectives, ...others], ...STAGE_ROWS }
-  return LEVELS.flatMap(({ level, first }) => {
-    const rows = orderRows(stages[level] ?? [], level)
-    const lessons = LESSONS.filter((l) => l.level === level)
+  const firstRows: Partial<Record<Level, Row[]>> = { A1: [...nouns, ...verbs, ...adjectives, ...others], ...FIRST_ROWS }
+  const stages = LEVELS.flatMap(({ level, first, last }) => Array.from({ length: last - first + 1 }, (_, i) => ({ level, stage: first + i, isFirst: i === 0 })))
+  return stages.flatMap(({ level, stage, isFirst }) => {
+    const rows = orderRows((isFirst ? firstRows[level] : readStage(stage)?.rows) ?? [], level)
+    const lessons = isFirst ? LESSONS.filter((l) => l.level === level) : readLessons(stage, level)
     return rows.flatMap((row, i): Item[] => {
-      const place: Place = { level, batchId: first, order: (first - 1) * 100 + i + 1, distractorsDe: wrongWords(row, rows) }
+      const place: Place = { level, batchId: stage, order: (stage - 1) * 100 + i + 1, distractorsDe: wrongWords(row, rows) }
       const lesson = i % 20 === 9 ? lessons[(i - 9) / 20] : undefined
       return [
         { id: `de-${slug(row.de)}-${row.pos}`, hash: rowHash(row), row, entry: (r, f) => expand(row, place, r, f) },
-        ...(lesson ? [{ id: `grammar-${lesson.id}`, hash: lessonHash(lesson), row: null, entry: (r?: ReviewRecord) => expandLesson(lesson, first, place.order, r) }] : []),
+        ...(lesson ? [{ id: `grammar-${lesson.id}`, hash: lessonHash(lesson), row: null, entry: (r?: ReviewRecord) => expandLesson(lesson, stage, place.order, r) }] : []),
       ]
     })
   })

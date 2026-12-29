@@ -1,0 +1,70 @@
+@ no-article-adjectives | frische Luft: adjectives without an article
+= Without an article the adjective takes the ending of der, die, das: frische Luft (die), kaltes Wasser (das), starker Wind (der).
++ Materials, weather, food, and plurals.
+- In the plural the ending is -e: wilde Tiere, but mit wilden Tieren.
+* der → -er: starker Regen
+* das → -es: kaltes Wasser
+* dative: mit frischer Luft, bei starkem Regen
+> Frische Luft tut gut. | Fresh air does you good.
+> Bei starkem Regen bleiben wir hier. | In heavy rain we stay here.
+> Wilde Tiere leben im Wald. | Wild animals live in the forest.
+? ___ Luft (frisch, die Luft) | fresh air | frische || ___ Energie (sauber, die Energie) | clean energy | saubere
+? ___ Wasser (kalt, das Wasser) | cold water | kaltes || ___ Wetter (schön, das Wetter) | nice weather | schönes
+? ___ Tiere (wild, plural) | wild animals | wilde || ___ Bäume (alt, plural) | old trees | alte
+? bei ___ Regen (stark, der Regen) | in heavy rain | starkem || mit ___ Energie (sauber, die Energie) | with clean energy | sauberer
+@ passive-alternatives | man, sich lassen, ist zu
+= Three ways to avoid the passive: Man kann es recyceln. Es lässt sich recyceln. Es ist zu recyceln.
++ Rules, possibilities, instructions.
+- Ist zu can mean must or can. The situation shows which.
+* man + active verb
+* sich lassen + infinitive = can be done
+* sein + zu + infinitive = must or can be done
+> Glas lässt sich gut recyceln. | Glass can easily be recycled.
+> Der Müll ist zu trennen. | The rubbish has to be separated.
+> Man darf hier kein Feuer machen. | You are not allowed to make a fire here.
+? Glas ___ sich leicht recyceln. | Glass can easily be recycled. | lässt || Die Probleme ___ sich lösen. | The problems can be solved. | lassen
+? Der Müll ist ___ trennen. | The rubbish has to be separated. | zu || Das ist nicht ___ glauben! | That is unbelievable! | zu
+? ___ kann den Berg gut sehen. | The mountain can be seen well. | Man || Hier darf ___ nicht baden. | Bathing is not allowed here. | man
+? Das Fenster lässt sich nicht ___. (öffnen / geöffnet) | The window cannot be opened. | öffnen || Der Fluss ist gut ___. (zu sehen / gesehen) | The river can be seen well. | zu sehen
+@ indem | indem: how you do something
+= Indem explains the method, like by doing. The verb goes to the end: Man spart Strom, indem man das Licht ausmacht.
++ Answers to wie?
+- Dadurch, dass means the same but sounds more formal.
+* Clause second: Wir schützen die Natur, indem wir weniger fliegen.
+* Clause first: Indem wir weniger fliegen, schützen wir die Natur.
+* It is not in dem: das Haus, in dem ich wohne.
+> Du hilfst, indem du Müll trennst. | You help by separating rubbish.
+> Er lernt, indem er viel liest. | He learns by reading a lot.
+> Indem man Rad fährt, spart man Geld. | By cycling you save money.
+? Man spart Wasser, ___ man kurz duscht. | You save water by taking short showers. | indem || Sie schützt die Umwelt, ___ sie Rad fährt. | She protects the environment by cycling. | indem
+? Wir sparen Strom, indem wir das Licht ___. (ausmachen) | We save electricity by turning off the light. | ausmachen || Er hilft den Bienen, indem er Blumen ___. (pflanzen) | He helps the bees by planting flowers. | pflanzt
+? Indem du weniger fliegst, ___ du das Klima. (schützen) | By flying less, you protect the climate. | schützt || Indem man Müll trennt, ___ man der Natur. (helfen) | By separating rubbish, you help nature. | hilft
+? Das ist das Haus, ___ ich wohne. (indem / in dem) | That is the house I live in. | in dem || Er lernt, ___ er viel übt. (indem / in dem) | He learns by practising a lot. | indem
+@ so-wie-als | so groß wie, größer als, with whole clauses
+= Compare with wie when things are equal and als when they differ. A whole clause has the verb at the end: besser, als ich dachte.
++ Comparing with what you thought, knew or expected.
+- Nicht so … wie is the easy way to say less.
+* genauso schön wie früher
+* wärmer als gestern
+* wärmer, als wir erwartet haben
+> Das Wetter ist besser, als ich dachte. | The weather is better than I thought.
+> Es ist nicht so kalt wie im Januar. | It is not as cold as in January.
+> Der Weg war länger, als er aussah. | The way was longer than it looked.
+? Heute ist es wärmer ___ gestern. | Today it is warmer than yesterday. | als || Der See ist tiefer ___ der Fluss. | The lake is deeper than the river. | als
+? Heute ist es genauso warm ___ gestern. | Today it is just as warm as yesterday. | wie || Der Hund ist so groß ___ ein Schaf. | The dog is as big as a sheep. | wie
+? Der Berg ist höher, als ich ___. (denken, Vergangenheit) | The mountain is higher than I thought. | dachte || Es war schöner, als wir erwartet ___. | It was nicer than we had expected. | hatten / haben
+? Der Winter war nicht ___ kalt wie früher. | The winter was not as cold as it used to be. | so || Die Biene ist fast ___ groß wie die Fliege. | The bee is almost as big as the fly. | so
+@ irgend | irgendwo, irgendwer, irgendein
+= Irgend- means some or any, no matter which: irgendwo, irgendwann, irgendwie, irgendein.
++ When the exact place, time or person does not matter.
+- Irgendein ends like ein. In the plural it is irgendwelche.
+* irgendwo = somewhere, irgendwann = sometime
+* irgendwie = somehow
+* irgendjemand = someone, irgendetwas = something
+> Irgendwo im Wald lebt ein Fuchs. | Somewhere in the forest there lives a fox.
+> Irgendwie schaffen wir das. | We will manage it somehow.
+> Gib mir irgendein Buch! | Give me any book!
+? Der Schlüssel muss ___ sein. (Ort) | The key must be somewhere. | irgendwo || ___ in diesem Wald ist ein See. (Ort) | Somewhere in this forest there is a lake. | Irgendwo
+? ___ wird der Regen aufhören. (Zeit) | At some point the rain will stop. | Irgendwann || Wir müssen es ___ schaffen. (Weg) | We have to manage it somehow. | irgendwie
+? Er hat ___ Tier gesehen. (irgendein-, das Tier) | He saw some animal or other. | irgendein || Sie hat ___ Blume gepflückt. (irgendein-, die Blume) | She picked some flower or other. | irgendeine
+? Hast du ___ Fragen? (irgendwelch-, plural) | Do you have any questions? | irgendwelche || Kennst du ___ Vögel? (irgendwelch-, plural) | Do you know any birds? | irgendwelche

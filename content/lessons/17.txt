@@ -1,0 +1,70 @@
+@ genitive | des Mannes, der Frau: the genitive
+= The genitive shows who something belongs to: der, das → des with -s or -es on the noun; die and plural → der.
++ Mostly written and formal language.
+- In conversation von + dative is common: der Preis von dem Auto.
+* der Preis des Autos
+* der Name der Bank
+* mein → meines / meiner: das Konto meines Vaters
+> Der Preis des Produkts ist hoch. | The price of the product is high.
+> Die Farbe der Tasche gefällt mir. | I like the colour of the bag.
+> Das ist das Konto meiner Frau. | That is my wife's account.
+? der Preis ___ Autos (das Auto) | the price of the car | des || die Größe ___ Zimmers (das Zimmer) | the size of the room | des
+? der Name ___ Bank (die Bank) | the name of the bank | der || die Höhe ___ Steuer (die Steuer) | the amount of the tax | der
+? das Ende des ___ (der Vertrag) | the end of the contract | Vertrags / Vertrages || der Preis des ___ (das Produkt) | the price of the product | Produkts / Produktes
+? das Geld ___ Vaters (mein, der Vater) | my father's money | meines || das Konto ___ Schwester (mein, die Schwester) | my sister's account | meiner
+@ genitive-prepositions | wegen, trotz, während, statt
+= These prepositions take the genitive: wegen des Preises, trotz der Kosten, während der Woche.
++ Writing and careful speech.
+- In conversation people often use the dative: wegen dem Regen.
+* wegen = because of, trotz = in spite of
+* während = during, statt = instead of
+* des + -s: trotz des Regens
+> Wegen des hohen Preises kaufe ich es nicht. | I am not buying it because of the high price.
+> Während der Arbeit telefoniert er nicht. | He does not make calls during work.
+> Statt eines Autos kaufte sie ein Rad. | Instead of a car she bought a bike.
+? ___ des Regens bleiben wir zu Hause. (Grund) | Because of the rain we are staying at home. | Wegen || Er kommt ___ der Kälte ohne Jacke. (Überraschung) | He comes without a jacket in spite of the cold. | trotz
+? während ___ Pause (die Pause) | during the break | der || wegen ___ Krankheit (die Krankheit) | because of the illness | der
+? trotz ___ Preises (der Preis) | in spite of the price | des || wegen ___ Wetters (das Wetter) | because of the weather | des
+? ___ des Essens sprachen wir viel. (Zeit) | During the meal we talked a lot. | Während || ___ einer Karte bekam ich Bargeld. (Ersatz) | Instead of a card I got cash. | Statt
+@ comparative-noun | ein billigeres Angebot
+= Before a noun the comparative takes the normal adjective ending: billiger → ein billigeres Angebot.
++ Comparing two things.
+- Mehr and weniger never take an ending: mehr Geld.
+* der günstigere Vertrag
+* eine bessere Idee
+* ein kleineres Auto
+> Ich suche ein billigeres Handy. | I am looking for a cheaper phone.
+> Gibt es eine bessere Lösung? | Is there a better solution?
+> Der teurere Vertrag ist nicht besser. | The more expensive contract is not better.
+? Ich suche ein ___ Auto. (klein, mehr als jetzt) | I am looking for a smaller car. | kleineres || Haben Sie ein ___ Angebot? (gut, mehr als dieses) | Do you have a better offer? | besseres
+? Das ist eine ___ Tasche. (schön, mehr als die andere) | That is a nicer bag. | schönere || Ich brauche eine ___ Wohnung. (groß, mehr als jetzt) | I need a bigger flat. | größere
+? der ___ Preis (niedrig, von zwei Preisen) | the lower price | niedrigere || der ___ Weg (kurz, von zwei Wegen) | the shorter way | kürzere
+? Er verdient ___ Geld als ich. (viel, Vergleich) | He earns more money than I do. | mehr || Ich habe ___ Zeit als du. (wenig, Vergleich) | I have less time than you. | weniger
+@ je-desto | je mehr, desto besser
+= Je + comparative with the verb at the end, then desto + comparative with the verb directly after.
++ Two things that change together.
+- Umso can replace desto: Je mehr, umso besser.
+* Je mehr ich spare, desto reicher werde ich.
+* Short form without verbs: Je früher, desto besser.
+* The comma stands before desto.
+> Je länger ich warte, desto teurer wird es. | The longer I wait, the more expensive it gets.
+> Je billiger das Produkt ist, desto schneller ist es kaputt. | The cheaper the product is, the sooner it breaks.
+> Je mehr, desto besser! | The more the better!
+? Je mehr du kaufst, ___ billiger wird es. | The more you buy, the cheaper it gets. | desto / umso || Je früher du buchst, ___ günstiger ist es. | The earlier you book, the cheaper it is. | desto / umso
+? ___ länger ich warte, desto teurer wird es. | The longer I wait, the more expensive it gets. | Je || ___ mehr er verdient, desto mehr gibt er aus. | The more he earns, the more he spends. | Je
+? Je mehr ich arbeite, desto müder ___. (ich werde) | The more I work, the more tired I get. | werde ich || Je älter er wird, desto weniger ___. (er kauft) | The older he gets, the less he buys. | kauft er
+? Je ___ der Preis ist, desto weniger Leute kaufen. (hoch) | The higher the price, the fewer people buy. | höher || Je mehr du übst, desto ___ wirst du. (gut) | The more you practise, the better you get. | besser
+@ jemand-niemand | jemand, niemand, etwas, nichts, alles
+= Jemand and niemand are for people, etwas, nichts and alles are for things. The verb has the er form.
++ When you do not name the person or thing.
+- Jemand and niemand may take endings: Ich sehe niemanden. Ich helfe jemandem.
+* jemand ↔ niemand
+* etwas ↔ nichts
+* alle = all people, alles = everything
+> Ist da jemand? | Is anyone there?
+> Niemand kauft das. | Nobody buys that.
+> Alles ist teurer geworden. | Everything has become more expensive.
+? Der Laden ist leer, da ist ___. | The shop is empty, there is nobody there. | niemand || ___ hat angerufen, aber ich kenne den Namen nicht. | Someone called, but I do not know the name. | Jemand
+? Ich habe kein Geld, ich kaufe ___. | I have no money, I am buying nothing. | nichts || Möchtest du ___ trinken? | Would you like something to drink? | etwas
+? ___ ist teurer geworden: Brot, Milch, Strom. (alle / alles) | Everything has become more expensive: bread, milk, electricity. | Alles || ___ waren zufrieden. (alle / alles; Personen) | Everyone was satisfied. | Alle
+? Ich kenne hier ___. (niemand, Akkusativ) | I do not know anyone here. | niemanden || Er hilft ___. (jemand, Dativ) | He is helping someone. | jemandem

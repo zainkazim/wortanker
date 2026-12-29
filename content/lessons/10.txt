@@ -1,0 +1,70 @@
+@ stellen-stehen | stellen or stehen, legen or liegen
+= Stellen, legen, hängen, setzen = movement (wohin? accusative). Stehen, liegen, hängen, sitzen = position (wo? dative).
++ Moving furniture and saying where things are.
+- Hängen is the same word for both; only the case changes.
+* Ich stelle die Lampe auf den Tisch.
+* Die Lampe steht auf dem Tisch.
+* stellen/stehen: upright; legen/liegen: flat
+> Leg das Kissen auf das Sofa! | Put the cushion on the sofa!
+> Das Kissen liegt auf dem Sofa. | The cushion is on the sofa.
+> Der Eimer steht im Flur. | The bucket is in the hall.
+? Ich ___ den Sessel ans Fenster. (stelle / stehe) | I am putting the armchair by the window. | stelle || Der Sessel ___ am Fenster. (stellt / steht) | The armchair is by the window. | steht
+? Das Buch ___ auf dem Boden. (legt / liegt) | The book is on the floor. | liegt || Er ___ die Decke auf das Bett. (legt / liegt) | He puts the blanket on the bed. | legt
+? Ich stelle die Pflanze auf ___ Balkon. (der Balkon) | I am putting the plant on the balcony. | den || Die Pflanze steht auf ___ Balkon. (der Balkon) | The plant is on the balcony. | dem
+? Ich hänge das Bild an ___ Wand. (die Wand) | I am hanging the picture on the wall. | die || Das Bild hängt an ___ Wand. (die Wand) | The picture is hanging on the wall. | der
+@ dative-prepositions | aus, bei, mit, nach, seit, von, zu
+= These seven prepositions always take the dative: dem, der, den + n.
++ Always, for places, people and time.
+- Short forms: beim, vom, zum, zur.
+* der, das → dem: mit dem Nachbarn, aus dem Haus
+* die → der: bei der Nachbarin
+* plural → den + -n: mit den Kindern
+> Ich wohne bei meiner Tante. | I live with my aunt.
+> Er spricht mit dem Vermieter. | He is talking to the landlord.
+> Sie zieht aus der Wohnung aus. | She is moving out of the flat.
+? Ich spreche mit ___ Vermieter. (der Vermieter) | I am talking to the landlord. | dem || Er kommt aus ___ Bad. (das Bad) | He is coming out of the bathroom. | dem
+? Sie wohnt bei ___ Nachbarin. (die Nachbarin) | She lives with the neighbour. | der || nach ___ Renovierung (die Renovierung) | after the renovation | der
+? Wir spielen mit ___ Kindern. (die Kinder) | We are playing with the children. | den || Das ist ein Paket von ___ Großeltern. (die Großeltern) | That is a parcel from the grandparents. | den
+? Ich gehe ___ Briefkasten. (zu + dem) | I am going to the letterbox. | zum || Ich gehe ___ Haltestelle. (zu + der) | I am going to the stop. | zur
+@ genitive-names | Annas Wohnung, die Wohnung von Anna
+= With names add -s, without an apostrophe: Annas Wohnung. In conversation use von + dative: die Wohnung von meiner Schwester.
++ Saying who owns something.
+- Names ending in -s, -ß, -x or -z take only an apostrophe: Hans' Auto.
+* Toms Fahrrad = das Fahrrad von Tom
+* die Tür von der Garage
+* The thing after a name has no article: Annas Schlüssel.
+> Das ist Peters Zimmer. | That is Peter's room.
+> Ist das das Auto von deinem Vater? | Is that your father's car?
+> Marias Nachbarn sind nett. | Maria's neighbours are nice.
+? Das ist ___ Wohnung. (Anna) | That is Anna's flat. | Annas || Wo ist ___ Fahrrad? (Tom) | Where is Tom's bicycle? | Toms
+? das Haus von ___ Bruder (mein, der Bruder) | my brother's house | meinem || die Garage von ___ Vater (mein, der Vater) | my father's garage | meinem
+? die Wohnung von ___ Schwester (mein, die Schwester) | my sister's flat | meiner || das Zimmer von ___ Tochter (mein, die Tochter) | my daughter's room | meiner
+? Das ist das Auto ___ Peter. | That is Peter's car. | von || Das sind Schlüssel ___ der Nachbarin. | Those are the neighbour's keys. | von
+@ perfekt-prefix | Perfekt with prefixes: aufgeräumt, bezahlt
+= Separable verbs put -ge- in the middle: aufgeräumt. Verbs with be-, ver-, er-, ent- and verbs in -ieren have no ge-: bezahlt, repariert.
++ All participles.
+- The ending can still be -en: eingezogen, bekommen.
+* aufräumen → aufgeräumt; anmelden → angemeldet
+* vermieten → vermietet; benutzen → benutzt
+* reparieren → repariert; renovieren → renoviert
+> Ich habe die Küche aufgeräumt. | I have tidied up the kitchen.
+> Wir haben das Bad renoviert. | We have renovated the bathroom.
+> Er hat die Wohnung vermietet. | He has rented out the flat.
+? Ich habe das Zimmer ___. (aufräumen) | I have tidied up the room. | aufgeräumt || Sie hat die Tür ___. (aufmachen) | She has opened the door. | aufgemacht
+? Der Hausmeister hat die Heizung ___. (reparieren) | The caretaker has repaired the heating. | repariert || Wir haben die Küche ___. (renovieren) | We have renovated the kitchen. | renoviert
+? Er hat das Zimmer ___. (vermieten) | He has rented out the room. | vermietet || Hast du die Miete schon ___? (bezahlen) | Have you paid the rent yet? | bezahlt
+? Wann seid ihr ___? (einziehen) | When did you move in? | eingezogen || Ich habe die Flasche ___. (wegwerfen) | I have thrown away the bottle. | weggeworfen
+@ indefinite-one | einer, eine, eins: one of them
+= When the noun is missing, ein gets a full ending: Hast du einen Stuhl? – Ja, hier ist einer.
++ Einer, keiner, meiner instead of a noun.
+- In the plural use welche: Hast du Nägel? – Ja, ich habe welche.
+* der: einer, keiner; accusative einen
+* die: eine, keine
+* das: eins, keins
+> Ist hier ein Lift? – Ja, da ist einer. | Is there a lift here? – Yes, there is one.
+> Ich brauche ein Glas. Hast du eins? | I need a glass. Do you have one?
+> Brauchst du Batterien? Hier sind welche. | Do you need batteries? Here are some.
+? Ist das ein Hammer? – Ja, das ist ___. | Is that a hammer? – Yes, it is one. | einer || Gibt es einen Balkon? – Nein, da ist ___. (kein-) | Is there a balcony? – No, there is not one. | keiner
+? Ich suche ein Kissen. Hast du ___? | I am looking for a pillow. Do you have one? | eins || Ich habe kein Kabel. Hast du auch ___? (kein-) | I have no cable. Do you not have one either? | keins
+? Brauchst du eine Lampe? Hier ist ___. | Do you need a lamp? Here is one. | eine || Ich habe eine Schere, er hat ___. (kein-) | I have scissors, he has none. | keine
+? Hast du Nägel? – Ja, ich habe ___. | Do you have nails? – Yes, I have some. | welche || Wir haben keine Kerzen. Habt ihr ___? | We have no candles. Do you have some? | welche

@@ -55,7 +55,7 @@ switch (cmd) {
     break
   }
   case 'factcheck': {
-    const facts = await factCheck(items.flatMap((i) => (i.row ? [{ id: i.id, row: i.row, hash: i.hash }] : [])))
+    const facts = await factCheck(items.flatMap((i) => (i.row ? [{ id: i.id, row: i.row, hash: i.hash }] : [])), read<FactRecord>(FACTS), (f) => save(FACTS, f))
     save(FACTS, facts)
     const compared = Object.values(facts).filter((f) => f.compared > 0).length
     const bad = Object.entries(facts).filter(([, f]) => f.mismatches.length)

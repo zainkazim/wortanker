@@ -1,0 +1,105 @@
+# Environment, nature and animals
+[nouns]
+der Umweltschutz|-|environmental protection|Für den ___ kann jeder etwas tun.|Everyone can do something for environmental protection.
+die Umweltverschmutzung|-|environmental pollution,pollution|Die ___ ist ein großes Problem.|Environmental pollution is a big problem.
+das Klima|+s|climate|Das ___ wird immer wärmer.|The climate is getting warmer and warmer.
+der Klimawandel|-|climate change|Der ___ betrifft uns alle.|Climate change affects us all.
+die Erde|-|earth,soil|Die ___ dreht sich um die Sonne.|The earth goes round the sun.
+die Welt|+en|world|Sie will die ___ sehen.|She wants to see the world.
+der Mond|+e|moon|Heute Nacht scheint der ___ hell.|The moon is shining brightly tonight.
+der Stern|+e|star|Am Himmel sieht man einen ___.|You can see a star in the sky.
+das Tal|Täler|valley|Das Dorf liegt im ___.|The village is in the valley.
+der Hügel|=|hill|Auf dem ___ steht eine Kirche.|There is a church on the hill.
+der Gipfel|=|summit,peak|Um zwölf waren wir auf dem ___.|At twelve we were on the summit.
+die Wiese|+n|meadow|Auf der ___ stehen Kühe.|There are cows in the meadow.
+der Bach|Bäche|stream,brook|Der ___ fließt durch den Wald.|The stream flows through the forest.
+die Wüste|+n|desert|In der ___ regnet es fast nie.|It almost never rains in the desert.
+das Ufer|=|bank,shore|Am ___ sitzen viele Leute.|Many people are sitting on the bank.|of a river or lake
+die Welle|+n|wave|Eine große ___ kam auf uns zu.|A big wave came towards us.
+der Sand|-|sand|Die Kinder spielen im ___.|The children are playing in the sand.
+das Gras|Gräser|grass|Das ___ ist noch nass.|The grass is still wet.
+das Blatt|Blätter|leaf,sheet|Ein gelbes ___ fällt vom Baum.|A yellow leaf falls from the tree.
+der Ast|Äste|branch|Der Vogel sitzt auf einem ___.|The bird is sitting on a branch.
+die Wurzel|+n|root|Die ___ des Baumes ist sehr tief.|The root of the tree is very deep.
+die Rose|+n|rose|Er schenkte ihr eine ___.|He gave her a rose.
+das Insekt|+en|insect|Eine Biene ist ein ___.|A bee is an insect.
+die Biene|+n|bee|Die ___ sucht eine Blume.|The bee is looking for a flower.
+die Fliege|+n|fly,bow tie|In meiner Suppe ist eine ___!|There is a fly in my soup!
+die Mücke|+n|mosquito,midge|Mich hat eine ___ gestochen.|A mosquito has bitten me.
+das Huhn|Hühner|hen,chicken|Das ___ legt jeden Tag ein Ei.|The hen lays an egg every day.|living animal
+das Schwein|+e|pig|Das ___ liegt im Dreck.|The pig is lying in the dirt.
+das Schaf|+e|sheep|Das ___ frisst Gras.|The sheep is eating grass.
+der Hase|+n|hare,rabbit|Ein ___ läuft über das Feld.|A hare is running across the field.
+der Bär|+en|bear|Der ___ schläft im Winter.|The bear sleeps in winter.
+der Löwe|+n|lion|Der ___ schläft unter dem Baum.|The lion is sleeping under the tree.
+der Affe|+n|monkey,ape|Der ___ klettert auf den Baum.|The monkey is climbing the tree.
+der Zoo|+s|zoo|Am Sonntag gehen wir in den ___.|On Sunday we are going to the zoo.
+das Haustier|+e|pet|Wir möchten ein ___.|We would like a pet.
+der Abfall|Abfälle|waste,rubbish,litter|Bitte werfen Sie keinen ___ auf den Boden!|Please do not throw litter on the ground!
+das Plastik|-|plastic|Wir wollen weniger ___ benutzen.|We want to use less plastic.
+die Abgase|ONLY|exhaust fumes,emissions|Die ___ sind schlecht für die Luft.|The exhaust fumes are bad for the air.
+der Verbrauch|-|consumption,use|Der ___ von Strom ist gestiegen.|The consumption of electricity has risen.
+der Rohstoff|+e|raw material|Öl ist ein wichtiger ___.|Oil is an important raw material.
+die Kohle|+n|coal|Früher heizte man mit ___.|People used to heat with coal.
+das Gas|+e|gas|Wir kochen mit ___.|We cook with gas.
+das Kraftwerk|+e|power station,power plant|Das alte ___ wird geschlossen.|The old power station is being closed.
+das Feuer|=|fire|Das ___ ist noch heiß.|The fire is still hot.
+der Brand|Brände|fire,blaze|Der ___ zerstörte das ganze Haus.|The blaze destroyed the whole house.|destructive
+das Hochwasser|=|flood,high water|Nach dem Regen kam das ___.|After the rain came the flood.
+das Erdbeben|=|earthquake|Das ___ dauerte nur Sekunden.|The earthquake lasted only seconds.
+die Katastrophe|+n|disaster,catastrophe|Der Sturm war eine ___.|The storm was a disaster.
+die Hitze|-|heat|Bei dieser ___ bleibe ich zu Hause.|I am staying at home in this heat.
+die Kälte|-|cold,coldness|Bei der ___ friert der See zu.|The lake freezes over in the cold.
+der Wetterbericht|+e|weather report,weather forecast|Laut ___ schneit es morgen.|According to the weather report it will snow tomorrow.
+der Blitz|+e|lightning,flash|Der ___ schlug in den Baum ein.|The lightning struck the tree.
+der Donner|=|thunder|Der ___ macht dem Hund Angst.|The thunder scares the dog.
+der Regenbogen|Regenbögen|rainbow|Nach dem Regen sahen wir einen ___.|After the rain we saw a rainbow.
+[verbs]
+schützen|~|protect|Wir müssen die Natur ___.|We have to protect nature.
+verschmutzen|~|pollute,make dirty|Die Fabrik darf den Fluss nicht ___.|The factory must not pollute the river.
+zerstören|~|destroy|Ein Feuer kann den ganzen Wald ___.|A fire can destroy the whole forest.
+verbrauchen|~|use up,consume|Wir ___ zu viel Wasser.|We consume too much water.
+recyceln|recycelt|hat recycelt|recycelte|recycle|Glas kann man gut ___.|Glass can easily be recycled.
+brennen|brennt|hat gebrannt|brannte|burn|Nasses Holz will nicht ___.|Wet wood does not want to burn.
+verbrennen|verbrennt|hat verbrannt|verbrannte|burn,burn up|Man soll keinen Müll im Garten ___.|You should not burn rubbish in the garden.|destroy with fire
+fressen|frisst|hat gefressen|fraß|eat|Die Katze will nichts ___.|The cat does not want to eat anything.|animals
+bellen|bellt|hat gebellt|bellte|bark|Der Hund muss immer ___.|The dog always has to bark.
+stechen|sticht|hat gestochen|stach|sting,prick,bite|Eine Biene kann dich ___.|A bee can sting you.
+klettern|~ist|climb|Affen können gut ___.|Monkeys can climb well.
+fließen|fließt|ist geflossen|floss|flow|Das Wasser muss langsam ___.|The water has to flow slowly.
+schmelzen|schmilzt|ist geschmolzen|schmolz|melt|Das Eis wird in der Sonne ___.|The ice will melt in the sun.
+ernten|erntet|hat geerntet|erntete|harvest,pick|Im Herbst können wir die Äpfel ___.|In autumn we can harvest the apples.
+leeren|~|empty|Kannst du bitte den Mülleimer ___?|Can you empty the bin, please?
+aussterben|stirbt aus|ist ausgestorben|starb aus|die out,become extinct|Viele Tiere könnten bald ___.|Many animals could soon become extinct.
+beobachten|~|observe,watch|Wir wollen die Vögel ___.|We want to watch the birds.
+jagen|~|hunt,chase|Katzen ___ gern Mäuse.|Cats like to hunt mice.
+züchten|~|breed,grow|Er will Rosen ___.|He wants to grow roses.
+auftauchen|taucht auf|ist aufgetaucht|tauchte auf|appear,turn up,surface|Plötzlich kann ein Problem ___.|Suddenly a problem can turn up.
+tauchen|~|dive|In diesem See kann man gut ___.|You can dive well in this lake.
+untergehen|geht unter|ist untergegangen|ging unter|set,go down,sink|Bald wird die Sonne ___.|The sun will soon set.|the sun or a ship
+aufgehen|geht auf|ist aufgegangen|ging auf|rise,come up,open|Morgen wird die Sonne um sechs ___.|Tomorrow the sun will rise at six.|the sun
+ab+kühlen|~|cool down|Am Abend soll es endlich ___.|It is supposed to cool down at last in the evening.
+sich verändern|~|change|Das Klima wird sich weiter ___.|The climate will continue to change.|with sich
+[adjectives]
+umweltfreundlich|environmentally friendly,eco-friendly|Radfahren ist ___.|Cycling is environmentally friendly.
+schädlich|harmful|Abgase sind ___ für die Gesundheit.|Exhaust fumes are harmful to health.
+natürlich|natural|Dieses Produkt ist ganz ___.|This product is completely natural.
+künstlich|artificial|Das Licht hier ist ___.|The light here is artificial.
+wild|wild|Die Katze ist noch ganz ___.|The cat is still quite wild.
+zahm|tame|Das Pferd ist sehr ___.|The horse is very tame.
+heftig|violent,heavy,intense|Der Sturm war sehr ___.|The storm was very violent.
+mild|mild|Der Winter war sehr ___.|The winter was very mild.
+feucht|damp,humid,moist|Die Luft ist sehr ___.|The air is very humid.
+riesig|huge,enormous|Der Baum ist ___.|The tree is huge.
+winzig|tiny|Das Insekt ist ___.|The insect is tiny.
+lebenswichtig|vital,essential|Wasser ist ___.|Water is vital.
+erneuerbar|renewable|Windenergie ist ___.|Wind energy is renewable.
+bedroht|endangered,threatened|Viele Tiere sind heute ___.|Many animals are endangered today.
+[others]
+hinauf:adverb|up,upwards|Wir gehen den Berg ___.|We are going up the mountain.||adverb_fixed|Der Gipfel ist oben, also müssen wir ___. (hinauf / hinunter)~The summit is at the top, so we have to go up.~hinauf|Die Katze klettert den Baum ___, bis ganz oben. (hinauf / hinunter)~The cat climbs up the tree, right to the top.~hinauf
+hinunter:adverb|down,downwards|Wir fahren den Berg ___.|We are driving down the mountain.||adverb_fixed|Das Tal ist unten, also gehen wir ___. (hinunter / hinauf)~The valley is at the bottom, so we go down.~hinunter|Der Ball rollt die Treppe ___ in den Keller. (hinunter / hinauf)~The ball rolls down the stairs into the cellar.~hinunter
+ringsherum:adverb|all around|Der See ist schön, ___ stehen Bäume.|The lake is beautiful, there are trees all around.||adverb_fixed|Das Haus steht im Wald, ___ sind nur Bäume. (ringsherum / hinauf)~The house is in the forest, all around there are only trees.~ringsherum|Der Garten ist sicher, ___ ist ein Zaun. (ringsherum / hinunter)~The garden is safe, there is a fence all around.~ringsherum
+irgendwann:adverb|sometime,at some point,some day|Das Öl wird ___ zu Ende sein.|The oil will run out at some point.||adverb_fixed|Ich weiß nicht wann, aber ___ hört der Regen auf. (irgendwann / nirgends)~I do not know when, but at some point the rain will stop.~irgendwann|Nicht heute, nicht morgen, aber ___ sehen wir uns. (irgendwann / nirgends)~Not today, not tomorrow, but some day we will see each other.~irgendwann
+dagegen:adverb|against it,on the other hand|Viele wollen das Kraftwerk, ich bin ___.|Many want the power station, I am against it.||adverb_fixed|Bist du dafür oder ___? (dagegen / damit)~Are you for it or against it?~dagegen|Der Plan ist schlecht, ich stimme ___. (dagegen / dafür)~The plan is bad, I am voting against it.~dagegen
+dafür:adverb|for it,in return,in favour|Der Park kostet Geld, aber alle sind ___.|The park costs money, but everyone is in favour.||adverb_fixed|Die Idee ist gut, ich bin ___. (dafür / dagegen)~The idea is good, I am in favour of it.~dafür|Wer den Baum pflanzen will, stimmt ___. (dafür / dagegen)~Those who want to plant the tree vote for it.~dafür
+beide:pronoun|both|Wir haben zwei Hunde, ___ sind braun.|We have two dogs, both are brown.||pronoun_case|Ich mag ___ Tiere. (beid-, die Tiere)~I like both animals.~beide|mit ___ Händen (beid-, die Hände)~with both hands~beiden

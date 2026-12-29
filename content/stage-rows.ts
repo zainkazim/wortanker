@@ -30,19 +30,24 @@ const USE: Record<string, { rule: RuleKey; governs?: Forms['governs']; usage: [s
   hinsichtlich: { rule: 'prep_genitive', governs: 'genitive', usage: ['hinsichtlich ___ Preises (der Preis)|with regard to the price|des', 'hinsichtlich ___ Qualität (die Qualität)|with regard to the quality|der'] },
 }
 
-const SEIN_FACT = new Set(['bleiben', 'passieren', 'gelingen', 'scheitern'])
-const WEAK = new Set(['Kollege', 'Nachbar'])
+const SEIN_FACT = new Set(['bleiben', 'passieren', 'gelingen', 'scheitern', 'geschehen'])
+const WEAK = new Set(['Kollege', 'Nachbar', 'Junge', 'Kunde', 'Herr', 'Tourist', 'Patient', 'Polizist', 'Präsident', 'Journalist', 'Praktikant', 'Experte', 'Zeuge', 'Held', 'Erbe', 'Bauer', 'Neffe', 'Löwe', 'Affe', 'Hase', 'Gedanke', 'Christ', 'Assistent', 'Soldat', 'Pilot', 'Automat', 'Elefant', 'Bär', 'Kandidat', 'Buchstabe', 'Glaube', 'Wille', 'Konsument', 'Produzent', 'Idiot', 'Planet', 'Lieferant', 'Spezialist', 'Name', 'Fotograf', 'Demonstrant'])
 
-function nounRule(article: string, de: string, plural: string | null): RuleKey {
+export function nounRule(article: string, de: string, plural: string | null, file = false): RuleKey {
   if (!plural && article === 'ONLY') return 'plural_only'
   if (WEAK.has(de)) return 'n_noun'
+  if (file) {
+    if (article === 'die' && plural === `${de}nen`) return 'in_suffix'
+    if (article === 'das' && /(chen|lein)$/.test(de) && plural === de) return 'chen_neuter'
+    if (article === 'der' && /(tag|woch|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|Frühling|Sommer|Herbst|Winter|mittag|abend)$/.test(de) && /^(Mon|Diens|Mitt|Donners|Frei|Sams|Sonn|Jan|Feb|Mär|Apr|Mai|Jun|Jul|Aug|Sep|Okt|Nov|Dez|Früh|Som|Her|Win|Vor|Nach)/.test(de)) return 'time_masc'
+  }
   if (article === 'die' && de.endsWith('ung')) return 'ung_fem'
   if (article === 'die' && /(heit|keit|schaft|ät|ion)$/.test(de)) return 'heit_fem'
   if (article === 'das' && /[a-zäöü]en$/.test(de)) return 'verb_noun'
   if (article === 'die' && de.endsWith('e') && (!plural || plural === `${de}n`)) return 'e_fem'
   return 'gender_fact'
 }
-function verbRule(v: { bare: string; reflexive: boolean; separable: boolean; participle: string; aux: string }): RuleKey {
+export function verbRule(v: { bare: string; reflexive: boolean; separable: boolean; participle: string; aux: string }): RuleKey {
   if (v.separable) return 'separable'
   if (SEIN_FACT.has(v.bare)) return 'sein_fact'
   if (v.reflexive) return 'reflexive'
@@ -94,4 +99,4 @@ function parse(text: StageText): Row[] {
     }),
   ]
 }
-export const STAGE_ROWS: Partial<Record<Level, Row[]>> = { A2: parse(A2), B1: parse(B1), B2: parse(B2) }
+export const FIRST_ROWS: Partial<Record<Level, Row[]>> = { A2: parse(A2), B1: parse(B1), B2: parse(B2) }

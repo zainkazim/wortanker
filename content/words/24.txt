@@ -1,0 +1,105 @@
+# Education, culture and leisure
+[nouns]
+das Gymnasium|Gymnasien|grammar school,secondary school,high school|Meine Tochter geht aufs ___.|My daughter goes to grammar school.
+die Grundschule|+n|primary school,elementary school|Die ___ dauert vier Jahre.|Primary school lasts four years.
+die Hochschule|+n|university,college|An dieser ___ kann man Kunst studieren.|You can study art at this university.|general word
+das Abitur|-|A-levels,school-leaving exam|Ohne ___ kann man hier nicht studieren.|You cannot study here without the school-leaving exam.
+das Diplom|+e|diploma,degree|Ihr ___ wurde hier anerkannt.|Her diploma was recognised here.
+das Semester|=|semester,term|Das ___ beginnt im Oktober.|The semester begins in October.
+die Vorlesung|+en|lecture|Die ___ ist um zehn.|The lecture is at ten.
+der Vortrag|Vorträge|talk,lecture,presentation|Sie hält einen ___ über Vögel.|She is giving a talk about birds.
+das Referat|+e|presentation,paper|Ich muss ein ___ in Geschichte halten.|I have to give a presentation in history.|at school
+der Professor|+en|professor|Der ___ erklärt alles sehr gut.|The professor explains everything very well.
+der Schulleiter|=|headmaster,head teacher,principal|Der ___ begrüßt die Eltern.|The headmaster welcomes the parents.
+der Teilnehmer|=|participant|Jeder ___ bekommt ein Zertifikat.|Every participant gets a certificate.
+das Zertifikat|+e|certificate|Nach dem Kurs gibt es ein ___.|There is a certificate after the course.
+die Anmeldung|+en|registration,enrolment|Die ___ ist bis Freitag möglich.|Registration is possible until Friday.
+das Wissen|-|knowledge|Sein ___ über Musik ist groß.|His knowledge of music is great.|what you know in general
+die Wissenschaft|+en|science|Die ___ hat darauf keine Antwort.|Science has no answer to that.
+der Wissenschaftler|=|scientist|Der ___ forscht in Berlin.|The scientist does research in Berlin.
+die Kunst|Künste|art|Moderne ___ gefällt mir nicht.|I do not like modern art.
+das Kunstwerk|+e|work of art|Dieses ___ ist sehr teuer.|This work of art is very expensive.
+der Maler|=|painter|Der ___ lebte in Wien.|The painter lived in Vienna.
+das Gemälde|=|painting|Das ___ hängt im Museum.|The painting hangs in the museum.
+der Dichter|=|poet|Der ___ schrieb viele Lieder.|The poet wrote many songs.
+das Gedicht|+e|poem|Sie kann das ___ auswendig.|She knows the poem by heart.
+der Autor|+en|author,writer|Der ___ liest aus seinem Buch.|The author is reading from his book.
+der Schriftsteller|=|writer,author|Der ___ bekam einen Preis für seine Romane.|The writer got a prize for his novels.|longer word for Autor
+die Literatur|+en|literature|Sie studiert deutsche ___.|She is studying German literature.
+der Verlag|+e|publishing house,publisher|Der ___ druckt das Buch im Mai.|The publisher is printing the book in May.
+das Kapitel|=|chapter|Das erste ___ ist langweilig.|The first chapter is boring.
+die Bühne|+n|stage|Der Sänger steht auf der ___.|The singer is on the stage.
+das Publikum|-|audience|Das ___ klatschte lange.|The audience clapped for a long time.
+der Applaus|-|applause|Am Ende gab es viel ___.|At the end there was a lot of applause.
+die Vorstellung|+en|performance,idea,imagination|Die ___ beginnt um acht.|The performance begins at eight.
+die Rolle|+n|role,part|Sie spielt die ___ der Mutter.|She plays the role of the mother.
+der Regisseur|+e|director|Der ___ dreht einen neuen Film.|The director is making a new film.
+die Oper|+n|opera,opera house|Wir gehen heute in die ___.|We are going to the opera today.
+das Orchester|=|orchestra|Das ___ spielt Mozart.|The orchestra is playing Mozart.
+der Chor|Chöre|choir|Meine Mutter singt im ___.|My mother sings in the choir.
+das Instrument|+e|instrument|Spielst du ein ___?|Do you play an instrument?
+die Trommel|+n|drum|Die ___ ist sehr laut.|The drum is very loud.
+die Geige|+n|violin|Sie spielt seit Jahren ___.|She has played the violin for years.
+der Wettkampf|Wettkämpfe|competition,contest|Der ___ findet im Stadion statt.|The competition takes place in the stadium.|sports
+das Turnier|+e|tournament|Unser Verein hat das ___ gewonnen.|Our club won the tournament.
+der Spieler|=|player|Der ___ hat sich verletzt.|The player has injured himself.
+der Trainer|=|coach,trainer|Der ___ ist mit dem Team zufrieden.|The coach is satisfied with the team.
+der Gegner|=|opponent|Der ___ war heute stärker.|The opponent was stronger today.
+die Niederlage|+n|defeat|Die ___ war sehr bitter.|The defeat was very bitter.
+der Sieg|+e|victory,win|Der ___ kam in der letzten Minute.|The victory came in the last minute.
+der Rekord|+e|record|Sie hat einen neuen ___ aufgestellt.|She has set a new record.
+das Rätsel|=|puzzle,riddle|Ich kann das ___ nicht lösen.|I cannot solve the puzzle.
+das Kartenspiel|+e|card game|Dieses ___ ist für Kinder.|This card game is for children.
+das Silvester|=|New Year's Eve|An ___ gibt es Feuerwerk.|There are fireworks on New Year's Eve.
+das Feuerwerk|+e|fireworks,firework display|Das ___ beginnt um Mitternacht.|The fireworks begin at midnight.
+das Ostern|=|Easter|An ___ suchen die Kinder Eier.|The children look for eggs at Easter.
+der Karneval|+s|carnival|Im ___ tragen alle Kostüme.|Everyone wears costumes at carnival.
+das Kostüm|+e|costume,suit|Das ___ ist selbst gemacht.|The costume is home-made.
+die Bildung|-|education|Jedes Kind hat ein Recht auf ___.|Every child has a right to education.
+[verbs]
+forschen|~|research,do research|Sie will an der Universität ___.|She wants to do research at the university.
+aus+bilden|~|train,educate|Der Betrieb will junge Leute ___.|The company wants to train young people.
+sich vor+bereiten|~|prepare,get ready|Ich muss mich auf die Prüfung ___.|I have to prepare for the exam.|with sich
+sich merken|~|remember,memorise,keep in mind|Die Zahl kann ich mir gut ___.|I can remember the number well.|with sich (mir)
+begreifen|begreift|hat begriffen|begriff|grasp,understand,comprehend|Das kann ich nicht ___.|I cannot grasp that.
+nach+denken|denkt nach|hat nachgedacht|dachte nach|think about,reflect,think|Darüber muss ich noch ___.|I still have to think about that.|for a while; with über
+überlegen|~|consider,think over|Das muss ich mir noch ___.|I still have to think that over.
+beschreiben|beschreibt|hat beschrieben|beschrieb|describe|Können Sie das Bild ___?|Can you describe the picture?
+beantworten|~|answer|Ich kann die Frage nicht ___.|I cannot answer the question.|always with an object
+ergänzen|~|complete,add|Bitte ___ Sie den Satz!|Please complete the sentence!
+ordnen|~|put in order,sort,arrange|Du musst die Bilder ___.|You have to put the pictures in order.
+zeichnen|zeichnet|hat gezeichnet|zeichnete|draw|Sie kann sehr gut ___.|She can draw very well.|with a pencil
+klatschen|~|clap|Am Ende müssen alle ___.|Everyone has to clap at the end.
+auf+führen|~|perform,stage|Die Schüler wollen ein Stück ___.|The pupils want to perform a play.
+aus+stellen|~|exhibit,issue,display|Das Museum will Bilder von ihr ___.|The museum wants to exhibit pictures by her.
+turnen|~|do gymnastics|Im Sportunterricht müssen wir ___.|In PE we have to do gymnastics.
+reiten|reitet|ist geritten|ritt|ride,ride a horse|Meine Tochter möchte ___ lernen.|My daughter would like to learn to ride.
+segeln|~|sail|Im Sommer wollen wir auf dem See ___.|In summer we want to sail on the lake.
+angeln|~|fish,go fishing|Mein Opa geht gern ___.|My grandpa likes to go fishing.
+besiegen|~|defeat,beat|Wir können den Gegner ___.|We can defeat the opponent.
+sich beteiligen|~|take part,participate,get involved|Alle sollen sich ___.|Everyone should take part.|with sich
+sich amüsieren|~|have fun,enjoy oneself|Auf dem Fest wollen wir uns ___.|We want to have fun at the party.|with sich
+sich verkleiden|~|dress up|Im Karneval wollen sich alle ___.|Everyone wants to dress up at carnival.|in a costume; with sich
+durchfallen|fällt durch|ist durchgefallen|fiel durch|fail|Wer nicht lernt, kann leicht ___.|If you do not study, you can easily fail.|an exam
+[adjectives]
+gebildet|educated|Seine Frau ist sehr ___.|His wife is very educated.
+begabt|gifted,talented|Das Kind ist musikalisch ___.|The child is musically gifted.
+musikalisch|musical|Die ganze Familie ist ___.|The whole family is musical.
+künstlerisch|artistic|Sie ist sehr ___.|She is very artistic.
+klassisch|classical,classic|Die Musik war ___.|The music was classical.
+historisch|historic,historical|Das Gebäude ist ___.|The building is historic.
+unterhaltsam|entertaining|Der Abend war sehr ___.|The evening was very entertaining.
+beeindruckend|impressive|Die Ausstellung war ___.|The exhibition was impressive.
+großartig|great,magnificent|Das Konzert war ___!|The concert was great!|stronger than gut
+schrecklich|terrible,awful|Der Film war ___.|The film was terrible.
+theoretisch|theoretical,in theory|Der Unterricht ist sehr ___.|The lessons are very theoretical.
+wissenschaftlich|scientific,academic|Der Text ist ___.|The text is scientific.
+kulturell|cultural,culturally|Die Stadt hat ___ viel zu bieten.|Culturally the town has a lot to offer.
+sinnvoll|sensible,meaningful,useful|Ein Wörterbuch ist hier ___.|A dictionary is useful here.
+[others]
+auswendig:adverb|by heart|Ich kann das Gedicht ___.|I know the poem by heart.||adverb_fixed|Sie braucht das Buch nicht, sie kann den Text ___. (auswendig / kaum)~She does not need the book, she knows the text by heart.~auswendig|Lernen Sie die Wörter bitte ___, ohne Zettel! (auswendig / selten)~Please learn the words by heart, without notes!~auswendig
+gleichzeitig:adverb|at the same time,simultaneously|Alle sprechen ___.|Everyone is talking at the same time.||adverb_fixed|Ich kann nicht ___ lesen und singen. (gleichzeitig / nacheinander)~I cannot read and sing at the same time.~gleichzeitig|Beide Filme beginnen um acht, also ___. (gleichzeitig / nacheinander)~Both films start at eight, so at the same time.~gleichzeitig
+nacheinander:adverb|one after the other|Die Schüler sprechen ___.|The pupils speak one after the other.||adverb_fixed|Nicht alle auf einmal, bitte ___! (nacheinander / gleichzeitig)~Not all at once, one after the other please!~nacheinander|Erst kam Tom, dann Eva, dann Ali: Sie kamen ___. (nacheinander / gleichzeitig)~First came Tom, then Eva, then Ali: they came one after the other.~nacheinander
+genauso:adverb|just as,just the same,exactly as|Der zweite Film war ___ gut wie der erste.|The second film was just as good as the first.||adverb_fixed|Tom ist 1,80 m, Ali auch: Er ist ___ groß. (genauso / kaum)~Tom is 1.80 m, so is Ali: he is just as tall.~genauso|Das Buch ist ___ spannend wie der Film. (genauso / gleichzeitig)~The book is just as exciting as the film.~genauso
+hauptsächlich:adverb|mainly,chiefly|Ich lese ___ Krimis.|I mainly read crime novels.||adverb_fixed|Von zehn Büchern sind acht Romane: Sie liest ___ Romane. (hauptsächlich / selten)~Of ten books, eight are novels: she mainly reads novels.~hauptsächlich|Im Chor singen ___ Frauen und nur zwei Männer. (hauptsächlich / kaum)~It is mainly women who sing in the choir and only two men.~hauptsächlich
+wohl:adverb|probably,I suppose|Das Konzert ist ___ schon zu Ende.|The concert is probably over already.||adverb_fixed|Er ist nicht da, er ist ___ krank. (wohl / nacheinander)~He is not here, he is probably ill.~wohl|Das Licht ist aus, sie schlafen ___ schon. (wohl / nie)~The light is off, they are probably asleep already.~wohl

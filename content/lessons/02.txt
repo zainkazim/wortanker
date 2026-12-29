@@ -1,0 +1,70 @@
+@ ein-eine | ein or eine?
+= For der and das words use ein, for die words use eine: ein Tisch, ein Brot, eine Tasse.
++ Naming something for the first time, after sein.
+- There is no word for "a" in the plural: Das sind Tassen.
+* der Apfel → ein Apfel
+* das Ei → ein Ei
+* die Banane → eine Banane
+> Das ist ein Apfel. | That is an apple.
+> Das ist eine Suppe. | That is a soup.
+> Das sind Eier. | Those are eggs.
+? Das ist ___ Kuchen. (der Kuchen) | That is a cake. | ein || Das ist ___ Löffel. (der Löffel) | That is a spoon. | ein
+? Das ist ___ Tomate. (die Tomate) | That is a tomato. | eine || Das ist ___ Flasche. (die Flasche) | That is a bottle. | eine
+? Das ist ___ Glas. (das Glas) | That is a glass. | ein || Das ist ___ Restaurant. (das Restaurant) | That is a restaurant. | ein
+? ___ Apfel ist rot. (der oder ein? We know which apple.) | The apple is red. | Der || ___ Suppe ist heiß. (die oder eine? We know which soup.) | The soup is hot. | Die
+@ stem-changes | Verbs that change a vowel: du isst, er fährt
+= Some verbs change their vowel, but only with du and er/sie/es: ich esse, du isst, er isst.
++ Common verbs with e or a: essen, nehmen, sprechen, geben, lesen, sehen, schlafen, fahren.
+- With ich, wir, ihr and sie the vowel stays: ich nehme, ihr nehmt.
+* e → i: essen, er isst; nehmen, er nimmt; geben, er gibt
+* e → ie: lesen, er liest; sehen, er sieht
+* a → ä: schlafen, er schläft; fahren, er fährt
+> Sie isst gern Obst. | She likes eating fruit.
+> Nimmst du Zucker? | Do you take sugar?
+> Er schläft noch. | He is still asleep.
+? Er ___ keinen Fisch. (essen) | He does not eat fish. | isst || Was ___ du? (essen) | What are you eating? | isst
+? ___ du Milch in den Kaffee? (nehmen) | Do you take milk in your coffee? | Nimmst || Sie ___ einen Salat. (nehmen; eine Frau) | She is having a salad. | nimmt
+? Er ___ ein Buch. (lesen) | He is reading a book. | liest || Sie ___ das Restaurant nicht. (sehen; eine Frau) | She does not see the restaurant. | sieht
+? Ich ___ Suppe. (essen) | I am eating soup. | esse || Ihr ___ zu viel. (essen) | You (plural) eat too much. | esst
+@ mag-moechte | ich mag and ich möchte
+= Ich mag = I like. Ich möchte = I would like. Use möchte to order politely.
++ Food, people, things you like, and polite wishes.
+- For activities use gern: Ich koche gern.
+* ich mag, du magst, er mag, wir mögen
+* ich möchte, du möchtest, er möchte, wir möchten
+* Ich möchte einen Tee trinken. The second verb goes to the end.
+> Ich mag Schokolade. | I like chocolate.
+> Ich möchte ein Eis, bitte. | I would like an ice cream, please.
+> Möchten Sie bestellen? | Would you like to order?
+? Ich ___ einen Kaffee, bitte. (mag / möchte) | I would like a coffee, please. | möchte || Wir ___ zahlen, bitte. (mögen / möchten) | We would like to pay, please. | möchten
+? Ich ___ keinen Käse. Er schmeckt mir nie. (mag / möchte) | I do not like cheese. It never tastes good to me. | mag || ___ du Hunde? (mögen) | Do you like dogs? | Magst
+? ___ du etwas trinken? (möchte) | Would you like something to drink? | Möchtest || Was ___ Sie essen? (möchte) | What would you like to eat? | möchten
+? Ich möchte ein Brot ___. (kaufen / kaufe) | I would like to buy a loaf of bread. | kaufen || Er möchte Suppe ___. (isst / essen) | He would like to eat soup. | essen
+@ plurals | How nouns make their plural
+= German has several plural endings, and the article is always die. Learn the plural with the word.
++ All nouns that you can count.
+- Some words have only one form: das Obst, die Milch.
+* -e words usually add -n: die Tasse, die Tassen
+* Many add -e or -er, often with an umlaut: der Saft, die Säfte; das Glas, die Gläser
+* Words from other languages often add -s: das Café, die Cafés
+> Die Gläser sind leer. | The glasses are empty.
+> Ich brauche zwei Flaschen Wasser. | I need two bottles of water.
+> Die Löffel sind hier. | The spoons are here.
+? zwei ___ (die Tasse) | two cups | Tassen || drei ___ (die Flasche) | three bottles | Flaschen
+? zwei ___ (das Café) | two cafés | Cafés || drei ___ (das Restaurant) | three restaurants | Restaurants
+? zwei ___ (das Glas) | two glasses | Gläser || drei ___ (das Ei) | three eggs | Eier
+? ___ Löffel sind neu. (der, die or das? plural) | The spoons are new. | Die || ___ Messer sind scharf. (der, die or das? plural) | The knives are sharp. | Die
+@ quantities | ein Glas Wasser: no word for "of"
+= After an amount the noun follows directly, without von: eine Tasse Tee, ein Kilo Kartoffeln.
++ Containers, weights and numbers.
+- Before the masculine and neuter words Kilo, Liter, Gramm and Glas the number does not change them: zwei Kilo, zwei Glas Wein.
+* eine Flasche Wasser, ein Glas Milch
+* ein Kilo Äpfel: things you count are plural
+* zwei Kilo, drei Liter: no plural ending
+> Ich möchte ein Glas Saft. | I would like a glass of juice.
+> Wir brauchen zwei Kilo Kartoffeln. | We need two kilos of potatoes.
+> Eine Tasse Kaffee, bitte! | A cup of coffee, please!
+? Eine Tasse ___, bitte. (Tee / von Tee) | A cup of tea, please. | Tee || Ein Glas ___, bitte. (von Wasser / Wasser) | A glass of water, please. | Wasser
+? ein Kilo ___ (der Apfel) | a kilo of apples | Äpfel || ein Kilo ___ (die Tomate) | a kilo of tomatoes | Tomaten
+? zwei ___ Fleisch (das Kilo) | two kilos of meat | Kilo || drei ___ Milch (der Liter) | three litres of milk | Liter
+? ___ Flasche Wein (ein-) | a bottle of wine | eine || ___ Glas Bier (ein-) | a glass of beer | ein

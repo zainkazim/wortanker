@@ -22,7 +22,7 @@ export function Welcome() {
       {step === 0 && <p className="small">Already using Wortanker on another device? <Link to="/settings">Restore your backup</Link>.</p>}
       {step === 0 && (
         <section className="card">
-          <p>Learn German words so that they stay in your head. The road goes from A1 to B1 with 2,500 words, then on to B2 with {words} in total. The first 100 words of each level are ready now.</p>
+          <p>Learn German words so that they stay in your head. The road goes from A1 to B1 with 2,500 words, then on to B2 with {words} in total. A1, A2 and B1 are ready in full, and so are the first 100 words of B2.</p>
           <h2>Why use it</h2>
           <WhyUse />
         </section>

@@ -1,0 +1,105 @@
+# Travel, nature and weather
+[nouns]
+der Reisepass|Reisepässe|passport|Mein ___ ist noch zwei Jahre gültig.|My passport is valid for another two years.
+der Ausweis|+e|identity card,ID card,ID|Zeigen Sie bitte Ihren ___!|Please show your identity card!
+das Visum|Visa|visa|Für China brauche ich ein ___.|I need a visa for China.
+die Grenze|+n|border,limit|An der ___ gibt es eine Kontrolle.|There is a check at the border.
+der Zoll|Zölle|customs,customs duty|Wir müssen noch durch den ___.|We still have to go through customs.
+das Ausland|-|abroad,foreign countries|Sie arbeitet im ___.|She works abroad.
+der Tourist|+en|tourist|Der ___ sucht sein Hotel.|The tourist is looking for his hotel.
+der Reiseführer|=|travel guide,guidebook,tour guide|Der ___ hat viele Fotos.|The travel guide has many photos.
+das Reisebüro|+s|travel agency|Das ___ hat gute Angebote.|The travel agency has good offers.
+der Flug|Flüge|flight|Der ___ dauert drei Stunden.|The flight takes three hours.
+der Hafen|Häfen|harbour,port,harbor|Das Schiff liegt im ___.|The ship is in the harbour.
+die Fähre|+n|ferry|Die ___ fährt um acht.|The ferry leaves at eight.
+die Ankunft|Ankünfte|arrival|Die ___ ist um 14 Uhr.|The arrival is at 2 pm.
+der Bahnsteig|+e|platform|Wir warten auf dem ___.|We are waiting on the platform.|where you stand
+das Gleis|+e|track,platform|Der Zug fährt von ___ 3.|The train leaves from platform 3.|with a number
+der Schalter|=|counter,ticket desk,switch|Am ___ ist eine lange Schlange.|There is a long queue at the counter.
+die Auskunft|Auskünfte|information|Ich brauche eine ___.|I need some information.|given at a desk
+der Fahrplan|Fahrpläne|timetable|Der ___ hängt an der Haltestelle.|The timetable is up at the stop.|bus or train
+der Anschluss|Anschlüsse|connection|In Köln haben Sie ___ nach Paris.|In Cologne you have a connection to Paris.|next train
+die Autobahn|+en|motorway,highway|Auf der ___ ist Stau.|There is a traffic jam on the motorway.
+der Stau|+s|traffic jam|Wir stehen im ___.|We are stuck in a traffic jam.
+der Parkplatz|Parkplätze|car park,parking space,parking lot|Der ___ kostet nichts.|The car park is free.
+die Tankstelle|+n|petrol station,gas station|Wo ist die nächste ___?|Where is the nearest petrol station?
+das Benzin|-|petrol,gas|Das ___ wird immer teurer.|Petrol is getting more and more expensive.
+der Führerschein|+e|driving licence,driver's license|Hast du schon einen ___?|Do you have a driving licence yet?
+das Rad|Räder|wheel,bike|Ein ___ am Koffer ist kaputt.|A wheel on the suitcase is broken.
+das Motorrad|Motorräder|motorbike,motorcycle|Mein Onkel fährt ___.|My uncle rides a motorbike.
+die Fahrt|+en|journey,drive,ride|Die ___ dauert zwei Stunden.|The journey takes two hours.|by car, bus or train
+der Aufenthalt|+e|stay,stop|Wir wünschen Ihnen einen schönen ___!|We wish you a pleasant stay!
+die Unterkunft|Unterkünfte|accommodation,place to stay|Wir suchen eine billige ___.|We are looking for cheap accommodation.
+die Jugendherberge|+n|youth hostel|Wir schlafen in einer ___.|We are sleeping in a youth hostel.
+das Doppelzimmer|=|double room|Ich möchte ein ___ mit Bad.|I would like a double room with a bathroom.
+das Einzelzimmer|=|single room|Haben Sie noch ein ___ frei?|Do you still have a single room free?
+die Rezeption|+en|reception,front desk|Der Schlüssel ist an der ___.|The key is at reception.|in a hotel
+der Rucksack|Rucksäcke|rucksack,backpack|Mein ___ ist sehr schwer.|My rucksack is very heavy.
+das Zelt|+e|tent|Wir schlafen im ___.|We are sleeping in a tent.
+der Strand|Strände|beach|Wir liegen am ___.|We are lying on the beach.
+die Insel|+n|island|Die ___ ist sehr klein.|The island is very small.
+der See|+n|lake|Wir schwimmen im ___.|We are swimming in the lake.|masculine
+der Fluss|Flüsse|river|Der ___ ist sehr lang.|The river is very long.
+der Wald|Wälder|forest,wood,woods|Wir gehen im ___ spazieren.|We are going for a walk in the forest.
+die Landschaft|+en|landscape,scenery|Die ___ ist wunderschön.|The landscape is beautiful.
+die Natur|-|nature|Am Wochenende bin ich gern in der ___.|At the weekend I like being in nature.
+die Luft|Lüfte|air|Die ___ in den Bergen ist gut.|The air in the mountains is good.
+der Stein|+e|stone,rock|In meinem Schuh ist ein ___.|There is a stone in my shoe.
+die Temperatur|+en|temperature|Die ___ liegt bei 20 Grad.|The temperature is 20 degrees.
+der Sturm|Stürme|storm|In der Nacht kommt ein ___.|A storm is coming in the night.|strong wind
+der Nebel|=|fog,mist|Am Morgen gibt es viel ___.|In the morning there is a lot of fog.
+die Sehenswürdigkeit|+en|sight,tourist attraction|Der Turm ist eine ___.|The tower is a tourist attraction.
+der Turm|Türme|tower|Vom ___ sieht man die ganze Stadt.|You can see the whole city from the tower.
+die Altstadt|Altstädte|old town|Unser Hotel ist in der ___.|Our hotel is in the old town.
+die Führung|+en|guided tour,tour,leadership|Die ___ beginnt um elf.|The guided tour begins at eleven.
+die Postkarte|+n|postcard|Ich schreibe dir eine ___.|I will write you a postcard.
+die Ansage|+n|announcement|Hast du die ___ gehört?|Did you hear the announcement?|loudspeaker
+der Vogel|Vögel|bird|Der ___ singt im Baum.|The bird is singing in the tree.
+das Pferd|+e|horse|Das ___ läuft über die Wiese.|The horse is running across the meadow.
+die Kuh|Kühe|cow|Die ___ gibt Milch.|The cow gives milk.
+das Feld|+er|field|Der Bauer arbeitet auf dem ___.|The farmer is working in the field.
+die Küste|+n|coast|Wir fahren an die ___.|We are going to the coast.
+[verbs]
+buchen|~|book|Ich möchte einen Flug ___.|I would like to book a flight.
+landen|~ist|land|Wir werden in zehn Minuten ___.|We will land in ten minutes.
+übernachten|~|stay overnight,spend the night|Wir wollen im Hotel ___.|We want to stay overnight in the hotel.
+besichtigen|~|visit,see,look round|Wir wollen das Schloss ___.|We want to visit the castle.|a sight
+tanken|~|fill up,get petrol|Ich muss noch ___.|I still have to get petrol.
+überholen|~|overtake,pass|Hier darf man nicht ___.|You are not allowed to overtake here.
+bremsen|~|brake|Bei Regen muss man früh ___.|In rain you have to brake early.
+losfahren|fährt los|ist losgefahren|fuhr los|set off,leave|Wir müssen um sechs Uhr ___.|We have to set off at six o'clock.
+ausgehen|geht aus|ist ausgegangen|ging aus|go out|Heute Abend will ich ___.|I want to go out tonight.
+verreisen|~ist|go away,go on a trip|Im Sommer wollen wir ___.|In summer we want to go away.
+zelten|~|camp|Wir wollen am See ___.|We want to camp by the lake.
+sich verlaufen|verläuft sich|hat verlaufen|verlief sich|get lost,lose one's way|In dieser Stadt kann man sich leicht ___.|You can easily get lost in this city.|on foot; with sich
+sich erkundigen|~|enquire,ask|Ich will mich nach dem Preis ___.|I want to enquire about the price.|with sich
+beachten|~|observe,pay attention to,note|Sie müssen die Regeln ___.|You have to observe the rules.
+erlauben|~|allow,permit|Das kann ich dir nicht ___.|I cannot allow you that.
+verbieten|verbietet|hat verboten|verbot|forbid,ban|Das kann er mir nicht ___.|He cannot forbid me that.
+steigen|steigt|ist gestiegen|stieg|climb,rise|Morgen soll die Temperatur ___.|The temperature is supposed to rise tomorrow.
+sinken|sinkt|ist gesunken|sank|sink,fall,drop|In der Nacht wird die Temperatur ___.|The temperature will drop in the night.
+frieren|friert|hat gefroren|fror|freeze,be cold|Ohne Jacke wirst du ___.|Without a jacket you will be cold.
+blühen|~|bloom,blossom|Im Mai werden die Rosen ___.|The roses will bloom in May.
+fangen|fängt|hat gefangen|fing|catch|Der Hund will den Ball ___.|The dog wants to catch the ball.
+genießen|genießt|hat genossen|genoss|enjoy|Wir wollen den Urlaub ___.|We want to enjoy the holiday.
+erleben|~|experience,live to see|Auf Reisen kann man viel ___.|You can experience a lot when travelling.
+[adjectives]
+gültig|valid|Das Ticket ist heute ___.|The ticket is valid today.
+ungültig|invalid,not valid|Mein Ausweis ist leider ___.|Unfortunately my ID is invalid.
+verboten|forbidden,not allowed|Rauchen ist hier ___.|Smoking is forbidden here.
+erlaubt|allowed,permitted|Ist Parken hier ___?|Is parking allowed here?
+verspätet|delayed,late|Der Zug kommt ___ an.|The train is arriving late.|train or plane
+flach|flat|Das Land ist sehr ___.|The country is very flat.
+wunderschön|beautiful,gorgeous|Der Strand ist ___.|The beach is gorgeous.|stronger than schön
+bekannt|well-known,famous,known|Das Museum ist sehr ___.|The museum is very well-known.
+wolkig|cloudy|Morgen wird es ___.|It will be cloudy tomorrow.
+regnerisch|rainy|Der Herbst ist oft ___.|Autumn is often rainy.
+neblig|foggy,misty|Am Morgen ist es oft ___.|It is often foggy in the morning.
+international|international|Der Flughafen ist ___.|The airport is international.
+stürmisch|stormy|Auf dem Meer war es ___.|It was stormy at sea.
+[others]
+entlang:preposition|along|Wir gehen den Fluss ___.|We are walking along the river.|after the noun|prep_accusative|Gehen Sie ___ Straße entlang! (die Straße)~Walk along the street!~die|Wir fahren ___ Fluss entlang. (der Fluss)~We are driving along the river.~den
+durch:preposition|through|Wir fahren ___ den Tunnel.|We are driving through the tunnel.||prep_accusative|Wir laufen durch ___ Park. (der Park)~We are walking through the park.~den|Er reist durch ___ Welt. (die Welt)~He travels through the world.~die
+gegenüber:preposition|opposite,across from|Das Hotel ist ___ dem Bahnhof.|The hotel is opposite the station.||prep_dative|gegenüber ___ Museum (das Museum)~opposite the museum~dem|gegenüber ___ Kirche (die Kirche)~opposite the church~der
+unterwegs:adverb|on the way,out and about|Wir sind schon ___.|We are already on the way.||adverb_fixed|Wo bist du? – Im Zug, ich bin schon ___. (unterwegs / zu Hause)~Where are you? – On the train, I am already on the way.~unterwegs|Sie reist viel und ist immer ___. (unterwegs / rückwärts)~She travels a lot and is always out and about.~unterwegs
+rückwärts:adverb|backwards|Er fährt ___ aus der Garage.|He is driving backwards out of the garage.||adverb_fixed|Nicht vorwärts, sondern ___! (rückwärts / unterwegs)~Not forwards, but backwards!~rückwärts|Kannst du ___ gehen, ohne zu sehen, wohin? (rückwärts / geradeaus)~Can you walk backwards without seeing where to?~rückwärts

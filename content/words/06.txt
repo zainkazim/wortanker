@@ -1,0 +1,105 @@
+# Body, hobbies and daily life
+[nouns]
+der Körper|=|body|Sport ist gut für den ___.|Sport is good for the body.
+der Kopf|Köpfe|head|Mein ___ tut weh.|My head hurts.
+das Haar|+e|hair|In der Suppe ist ein ___!|There is a hair in the soup!
+das Gesicht|+er|face|Wasch dir bitte das ___!|Please wash your face!
+das Auge|+n|eye|Mein linkes ___ ist rot.|My left eye is red.
+das Ohr|+en|ear|Mein ___ tut weh.|My ear hurts.
+die Nase|+n|nose|Deine ___ ist kalt.|Your nose is cold.
+der Mund|Münder|mouth|Mach bitte den ___ auf!|Please open your mouth!
+der Zahn|Zähne|tooth|Das Baby hat einen ___.|The baby has a tooth.
+der Hals|Hälse|neck,throat|Mein ___ tut weh.|My throat hurts.
+der Arm|+e|arm|Sie hat das Kind auf dem ___.|She has the child in her arm.
+die Hand|Hände|hand|Gib mir deine ___!|Give me your hand!
+der Finger|=|finger|Mein ___ tut weh.|My finger hurts.
+der Bauch|Bäuche|stomach,belly,tummy|Mein ___ ist voll.|My stomach is full.
+der Rücken|=|back|Mein ___ tut weh.|My back hurts.|body part
+das Bein|+e|leg|Er hat sich das ___ gebrochen.|He has broken his leg.
+der Fuß|Füße|foot|Wir gehen zu ___.|We are going on foot.
+das Herz|+en|heart|Mein ___ schlägt schnell.|My heart is beating fast.
+das Fieber|-|fever,temperature|Das Kind hat ___.|The child has a fever.
+das Medikament|+e|medicine,medication|Das ___ hilft gut.|The medicine helps well.
+der Sport|-|sport,sports,exercise|Ich mache gern ___.|I like doing sport.
+der Fußball|Fußbälle|football,soccer|Die Kinder spielen ___.|The children are playing football.
+der Ball|Bälle|ball|Der ___ ist im Garten.|The ball is in the garden.
+das Hobby|+s|hobby|Mein ___ ist Kochen.|My hobby is cooking.
+die Musik|-|music|Ich höre gern ___.|I like listening to music.
+das Lied|+er|song|Das ___ ist sehr alt.|The song is very old.
+die Gitarre|+n|guitar|Er spielt ___.|He plays the guitar.
+das Klavier|+e|piano|Meine Tochter spielt ___.|My daughter plays the piano.
+der Film|+e|film,movie|Der ___ war sehr gut.|The film was very good.
+das Foto|+s|photo,photograph|Das ist ein ___ von meiner Familie.|This is a photo of my family.
+das Spiel|+e|game,match|Das ___ beginnt um drei.|The game starts at three.
+der Hund|+e|dog|Der ___ will in den Park.|The dog wants to go to the park.
+die Katze|+n|cat|Die ___ schläft auf dem Sofa.|The cat is sleeping on the sofa.
+das Tier|+e|animal|Welches ___ magst du?|Which animal do you like?
+der Baum|Bäume|tree|Im Garten steht ein ___.|There is a tree in the garden.
+die Blume|+n|flower|Die ___ ist rot.|The flower is red.
+das Meer|+e|sea|Wir fahren ans ___.|We are going to the sea.|salt water, neuter
+der Berg|+e|mountain|Der ___ ist 2000 Meter hoch.|The mountain is 2000 metres high.
+das Baby|+s|baby|Das ___ schläft jetzt.|The baby is sleeping now.
+der Junge|+n|boy|Der ___ ist fünf Jahre alt.|The boy is five years old.
+das Mädchen|=|girl|Das ___ spielt im Garten.|The girl is playing in the garden.
+die Oma|+s|grandma,granny|Meine ___ kocht sehr gut.|My grandma cooks very well.|family word
+der Opa|+s|grandpa,granddad|Mein ___ ist achtzig.|My grandpa is eighty.
+der Onkel|=|uncle|Mein ___ lebt in Wien.|My uncle lives in Vienna.
+die Tante|+n|aunt|Meine ___ hat zwei Kinder.|My aunt has two children.
+der Gast|Gäste|guest|Heute kommt ein ___.|A guest is coming today.
+die Party|+s|party|Am Freitag ist eine ___.|There is a party on Friday.|informal
+der Brief|+e|letter|Ich schreibe einen ___.|I am writing a letter.
+die E-Mail|+s|email|Ich schicke dir eine ___.|I will send you an email.
+das Internet|-|internet|Das steht im ___.|It is on the internet.
+das Problem|+e|problem|Ich habe ein ___.|I have a problem.
+[verbs]
+wissen|weiß|hat gewusst|wusste|know|Das kann ich nicht ___.|I cannot know that.|a fact
+kennen|kennt|hat gekannt|kannte|know,be familiar with|Du musst dieses Lied ___!|You must know this song!|a person or place
+glauben|~|believe,think|Das kann ich nicht ___.|I cannot believe that.
+lieben|~|love|Man muss Kinder ___.|You have to love children.
+schwimmen|schwimmt|ist geschwommen|schwamm|swim|Ich kann gut ___.|I can swim well.
+wandern|~ist|hike,go hiking|Am Sonntag wollen wir ___.|We want to go hiking on Sunday.
+malen|~|paint,draw|Die Kinder wollen ein Bild ___.|The children want to paint a picture.
+fotografieren|~|photograph,take photos,take pictures|Hier darf man nicht ___.|You are not allowed to take photos here.
+rauchen|~|smoke|Hier darf man nicht ___.|You are not allowed to smoke here.
+wehtun|tut weh|hat wehgetan|tat weh|hurt|Das kann ein bisschen ___.|That can hurt a little.
+weinen|~|cry|Das Baby muss nicht ___.|The baby does not have to cry.
+danken|~|thank|Ich möchte dir ___.|I would like to thank you.
+grüßen|~|greet,say hello|Ich soll dich von Anna ___.|Anna asked me to say hello to you.
+vor+stellen|~|introduce,imagine|Ich möchte dir meine Frau ___.|I would like to introduce my wife to you.
+heiraten|heiratet|hat geheiratet|heiratete|marry,get married|Sie wollen im Mai ___.|They want to get married in May.
+buchstabieren|~|spell|Können Sie das bitte ___?|Can you spell that, please?
+aus+füllen|~|fill in,fill out|Bitte das Formular ___!|Please fill in the form!
+drucken|~|print|Kann ich hier etwas ___?|Can I print something here?
+sollen|soll|hat gesollt|sollte|should,be supposed to|Er hätte früher kommen ___.|He should have come earlier.|modal verb
+dürfen|darf|hat gedurft|durfte|be allowed to,may|Er wird heute nicht mitkommen ___.|He will not be allowed to come along today.|modal verb
+tun|tut|hat getan|tat|do|Was kann ich für Sie ___?|What can I do for you?
+joggen|~ist|jog,go jogging|Am Morgen will ich ___.|In the morning I want to go jogging.
+[adjectives]
+nett|nice,kind|Deine Freunde sind sehr ___.|Your friends are very nice.
+lustig|funny|Der Film ist sehr ___.|The film is very funny.
+traurig|sad|Warum bist du so ___?|Why are you so sad?
+glücklich|happy|Wir sind sehr ___.|We are very happy.
+böse|angry,evil,cross|Bist du mir ___?|Are you angry with me?
+interessant|interesting|Das Buch ist ___.|The book is interesting.
+falsch|wrong,false|Die Antwort ist ___.|The answer is wrong.
+einfach|simple,easy|Die Aufgabe ist ganz ___.|The task is quite simple.
+schlank|slim,slender|Meine Schwester ist groß und ___.|My sister is tall and slim.
+dick|fat,thick|Die Katze ist zu ___.|The cat is too fat.
+dünn|thin|Das Papier ist sehr ___.|The paper is very thin.
+stark|strong|Mein Bruder ist sehr ___.|My brother is very strong.
+ledig|single,unmarried|Ich bin nicht verheiratet, ich bin ___.|I am not married, I am single.
+beliebt|popular|Fußball ist hier sehr ___.|Football is very popular here.
+gleich|same,equal|Alle Bälle sind ___.|All the balls are the same.
+blond|blond,blonde,fair-haired|Seine Haare sind ___.|His hair is blond.
+[others]
+wer:pronoun|who|Ich weiß nicht, ___ das ist.|I do not know who that is.||question_word|Wer ___ heute? (kommen)~Who is coming today?~kommt|Wer ___ Deutsch? (sprechen)~Who speaks German?~spricht
+was:pronoun|what|Weißt du, ___ das ist?|Do you know what that is?||question_word|Was ___ am Samstag? (du machst)~What are you doing on Saturday?~machst du|Was ___ das? (kosten)~What does that cost?~kostet
+wie:adverb|how|Ich weiß nicht, ___ das geht.|I do not know how that works.||question_word|Wie ___? (Sie heißen)~What is your name?~heißen Sie|Wie ___ der Film? (sein)~How is the film?~ist
+warum:adverb|why|Ich weiß nicht, ___ er weint.|I do not know why he is crying.||question_word|Warum ___ so müde? (du bist)~Why are you so tired?~bist du|Warum ___ ihr nicht? (kommen)~Why are you not coming?~kommt
+viel:pronoun|much,a lot,a lot of|Ich habe heute ___ Arbeit.|I have a lot of work today.||quantity|Er hat ___ Geld, er ist reich. (viel / wenig)~He has a lot of money, he is rich.~viel|Ich habe nicht ___ Zeit, nur fünf Minuten. (viel / wenig)~I do not have much time, only five minutes.~viel
+wenig:pronoun|little,not much|Ich habe heute ___ Zeit.|I have little time today.||quantity|Er schläft ___, nur vier Stunden. (viel / wenig)~He sleeps little, only four hours.~wenig|Ich habe ___ Geld, nur drei Euro. (viel / wenig)~I have little money, only three euros.~wenig
+alle:pronoun|all,everyone,everybody|Es sind ___ da.|Everyone is here.||pronoun_case|Ich kenne ___ Kinder. (all-, die Kinder)~I know all the children.~alle|mit ___ Kindern (all-, die Kinder)~with all the children~allen
+jeder:pronoun|every,each,everyone|Das weiß ___ Mensch.|Every person knows that.|with a masculine noun|pronoun_case|Ich jogge ___ Tag. (jed-, der Tag)~I jog every day.~jeden|___ Woche gehe ich schwimmen. (jed-, die Woche)~I go swimming every week.~Jede
+man:pronoun|you,one,people|Hier darf ___ nicht rauchen.|You are not allowed to smoke here.|people in general|pronoun_fixed|Was ___ man hier? (machen)~What does one do here?~macht|In Wien ___ man Deutsch. (sprechen)~In Vienna people speak German.~spricht
+zusammen:adverb|together|Wir lernen ___ Deutsch.|We are learning German together.||adverb_fixed|Tom und Anna wohnen ___, in einer Wohnung. (zusammen / allein)~Tom and Anna live together, in one flat.~zusammen|Zahlen Sie ___ oder getrennt? (zusammen / allein)~Are you paying together or separately?~zusammen
+allein:adverb|alone,on one's own|Sie wohnt ___.|She lives alone.||adverb_fixed|Er wohnt nicht mit Freunden, er wohnt ___. (allein / zusammen)~He does not live with friends, he lives alone.~allein|Kannst du das ___ machen oder brauchst du Hilfe? (allein / zusammen)~Can you do that on your own or do you need help?~allein

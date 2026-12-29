@@ -29,11 +29,20 @@ function SyncLine() {
   )
 }
 
+/** Tab bar signs. The word below each one says what it is. */
+const TABS = [
+  ['/journey', 'Roadmap', 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14'],
+  ['/today', 'Today', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 3'],
+  ['/dictionary', 'Dictionary', 'M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14'],
+  ['/progress', 'Progress', 'M5 20v-7M12 20V4M19 20v-11'],
+] as const
+
 function Shell() {
   const { app, corpus, snapshot } = useApp()
   useStudyTimer()
   // Study needs a starting level; reading and settings do not.
-  const choosing = !snapshot!.user.level && /^\/(today|journey|practice|progress|tonight)/.test(useLocation().pathname)
+  const { pathname } = useLocation()
+  const choosing = !snapshot!.user.level && /^\/(today|journey|practice|progress|tonight)/.test(pathname)
   useEffect(() => {
     const visible = () => { if (document.visibilityState === 'visible') void app.onVisible(); else void app.saveSession() }
     const online = () => void app.syncNow()
@@ -50,11 +59,12 @@ function Shell() {
         <SyncLine />
         <Link to="/settings">Settings</Link>
       </header>
-      {corpus!.manifest.status === 'draft' && <p className="draft">Draft word list: not yet checked by a German-language reviewer.</p>}
+      {/* Not while practising: there the question needs the space, and has its own button for mistakes. */}
+      {corpus!.manifest.status === 'draft' && /^\/(journey|dictionary|word)/.test(pathname) && <p className="draft">Draft word list, not checked by a German teacher. Found a mistake? Tap “Report a mistake” on that word.</p>}
       <UpdatePrompt />
       <main id="main">{choosing ? <Welcome /> : <Outlet />}</main>
       <nav aria-label="Main">
-        <NavLink to="/journey">Roadmap</NavLink><NavLink to="/today">Today</NavLink><NavLink to="/dictionary">Dictionary</NavLink><NavLink to="/progress">Progress</NavLink>
+        {TABS.map(([to, label, d]) => <NavLink key={to} to={to}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>{label}</NavLink>)}
       </nav>
     </div>
   )

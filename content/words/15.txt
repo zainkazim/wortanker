@@ -1,0 +1,105 @@
+# Travel problems and traffic
+[nouns]
+die Umleitung|+en|diversion,detour|Wegen der Baustelle gibt es eine ___.|There is a diversion because of the roadworks.
+die Baustelle|+n|building site,roadworks,construction site|Vor unserem Haus ist eine ___.|There is a building site in front of our house.
+die Kreuzung|+en|crossroads,junction,intersection|An der ___ biegen Sie rechts ab.|Turn right at the crossroads.
+die Kurve|+n|bend,curve|Vor der ___ muss man bremsen.|You have to brake before the bend.
+das Tempo|+s|speed,pace|Das ___ ist hier auf 30 begrenzt.|The speed is limited to 30 here.
+die Geschwindigkeit|+en|speed,velocity|Der Zug fährt mit hoher ___.|The train travels at high speed.|formal word
+das Verkehrsmittel|=|means of transport|Das Fahrrad ist mein liebstes ___.|The bicycle is my favourite means of transport.
+der Fußgänger|=|pedestrian|Der ___ hat hier Vorrang.|The pedestrian has priority here.
+der Radfahrer|=|cyclist|Der ___ trägt einen Helm.|The cyclist is wearing a helmet.
+der Helm|+e|helmet|Ohne ___ fahre ich nicht Rad.|I do not cycle without a helmet.
+das Verkehrsschild|+er|traffic sign,road sign|Hast du das ___ nicht gesehen?|Did you not see the traffic sign?
+die Strafe|+n|punishment,fine,penalty|Für falsches Parken gibt es eine ___.|There is a fine for illegal parking.
+der Zusammenstoß|Zusammenstöße|collision,crash|Bei dem ___ wurde niemand verletzt.|Nobody was injured in the collision.
+der Reifen|=|tyre,tire|Der ___ hat ein Loch.|The tyre has a hole.
+das Loch|Löcher|hole|In der Straße ist ein ___.|There is a hole in the road.
+der Motor|+en|engine,motor|Der ___ macht seltsame Geräusche.|The engine is making strange noises.
+die Werkstatt|Werkstätten|garage,workshop|Das Auto ist in der ___.|The car is at the garage.|for repairs
+die Panne|+n|breakdown|Auf der Autobahn hatten wir eine ___.|We had a breakdown on the motorway.|vehicle
+der Lkw|+s|lorry,truck|Der ___ fährt sehr langsam.|The lorry is driving very slowly.
+der Kofferraum|Kofferräume|boot,trunk|Die Taschen sind im ___.|The bags are in the boot.
+der Sicherheitsgurt|+e|seat belt,safety belt|Im Auto muss man den ___ anlegen.|You have to put on the seat belt in the car.
+der Schaffner|=|ticket inspector,conductor|Der ___ kontrolliert die Fahrkarten.|The conductor is checking the tickets.
+der Passagier|+e|passenger|Der letzte ___ steigt ein.|The last passenger is boarding.|plane or ship
+der Fahrgast|Fahrgäste|passenger|Der ___ hat kein Ticket.|The passenger has no ticket.|bus or train
+das Abteil|+e|compartment|In unserem ___ ist noch ein Platz frei.|There is still a free seat in our compartment.
+der Schlafwagen|=|sleeping car|Wir fahren im ___ nach Wien.|We are travelling to Vienna in the sleeping car.
+die Durchsage|+n|announcement|Wegen des Lärms habe ich die ___ nicht verstanden.|I did not understand the announcement because of the noise.|over a loudspeaker; not Ansage
+der Ausfall|Ausfälle|cancellation,failure|Der ___ des Zuges war ärgerlich.|The cancellation of the train was annoying.
+der Ersatz|-|replacement,substitute|Für den kaputten Koffer bekam ich ___.|I got a replacement for the broken suitcase.
+die Entschädigung|+en|compensation|Wegen der Verspätung bekommen Sie eine ___.|You will get compensation because of the delay.
+die Erstattung|+en|refund,reimbursement|Die ___ dauert zwei Wochen.|The refund takes two weeks.
+die Gebühr|+en|fee,charge|Für das Gepäck zahlt man eine ___.|You pay a fee for the luggage.
+das Fundbüro|+s|lost property office,lost and found|Vielleicht ist deine Tasche im ___.|Maybe your bag is at the lost property office.
+der Dieb|+e|thief|Der ___ hat mein Handy genommen.|The thief took my phone.
+der Diebstahl|Diebstähle|theft|Ich möchte einen ___ melden.|I would like to report a theft.
+die Botschaft|+en|embassy,message|Ohne Pass müssen Sie zur ___.|Without a passport you must go to the embassy.
+die Gegend|+en|area,region|In dieser ___ gibt es viele Seen.|There are many lakes in this area.
+die Entfernung|+en|distance|Die ___ beträgt zehn Kilometer.|The distance is ten kilometres.
+die Strecke|+n|route,stretch,distance|Diese ___ fahre ich jeden Tag.|I drive this route every day.
+der Umweg|+e|detour,long way round|Wir haben einen ___ gemacht.|We took the long way round.|extra distance
+die Orientierung|-|orientation,sense of direction|Im Nebel verloren wir die ___.|In the fog we lost our orientation.
+der Stadtplan|Stadtpläne|city map,street map|Auf dem ___ finde ich die Straße nicht.|I cannot find the street on the city map.
+der Vorort|+e|suburb|Wir wohnen in einem ruhigen ___.|We live in a quiet suburb.
+die Fremdsprache|+n|foreign language|Spanisch ist meine erste ___.|Spanish is my first foreign language.
+das Abenteuer|=|adventure|Die Reise war ein echtes ___.|The trip was a real adventure.
+das Erlebnis|+se|experience,adventure|Der Flug war ein tolles ___.|The flight was a great experience.|something that happened to you
+die Erinnerung|+en|memory,reminder|Das Foto ist eine schöne ___.|The photo is a nice memory.
+das Andenken|=|souvenir,keepsake|Ich habe ein ___ aus Rom mitgebracht.|I brought a souvenir from Rome.
+die Verpflegung|-|food,catering,board|Die ___ im Hotel war gut.|The food in the hotel was good.|meals provided
+die Rücksicht|-|consideration|Bitte nehmen Sie ___ auf Kinder!|Please show consideration for children!
+das Gebiet|+e|area,territory,field|In diesem ___ leben Bären.|Bears live in this area.|land or subject
+der Rückweg|+e|way back|Auf dem ___ hatten wir Stau.|On the way back we were in a traffic jam.
+[verbs]
+überqueren|~|cross|Hier dürfen Sie die Straße nicht ___.|You must not cross the street here.
+ausweichen|weicht aus|ist ausgewichen|wich aus|avoid,swerve,make way|Der Fahrer konnte dem Hund ___.|The driver was able to avoid the dog.|by moving aside
+beschleunigen|~|accelerate,speed up|Auf der Autobahn kann man schnell ___.|You can accelerate quickly on the motorway.
+stoßen|stößt|hat gestoßen|stieß|push,bump,knock|Pass auf, du kannst dir den Kopf ___!|Watch out, you can bump your head!
+zusammenstoßen|stößt zusammen|ist zusammengestoßen|stieß zusammen|collide,crash|An dieser Ecke können leicht Autos ___.|Cars can easily collide at this corner.
+melden|~|report|Sie müssen den Unfall ___.|You have to report the accident.
+warnen|~|warn|Das Schild soll vor Gefahr ___.|The sign is meant to warn of danger.
+aufhalten|hält auf|hat aufgehalten|hielt auf|hold up,delay,stop|Ich will Sie nicht lange ___.|I do not want to hold you up for long.
+ausfallen|fällt aus|ist ausgefallen|fiel aus|be cancelled,be canceled|Bei Sturm kann der Flug ___.|The flight can be cancelled in a storm.
+sich verspäten|~|be late,be delayed|Der Zug wird sich leider ___.|Unfortunately the train will be late.|with sich
+sich verfahren|verfährt sich|hat verfahren|verfuhr sich|get lost,take the wrong road|Ohne Navi kann man sich hier leicht ___.|Without satnav it is easy to get lost here.|in a car; with sich
+begleiten|~|accompany,go with|Darf ich Sie zum Bahnhof ___?|May I accompany you to the station?
+zurücklassen|lässt zurück|hat zurückgelassen|ließ zurück|leave behind|Wir mussten das Gepäck ___.|We had to leave the luggage behind.
+verschwinden|verschwindet|ist verschwunden|verschwand|disappear,vanish|Mein Koffer kann doch nicht einfach ___!|My suitcase cannot just disappear!
+entdecken|~|discover|Zu Fuß kann man viel ___.|You can discover a lot on foot.
+erkennen|erkennt|hat erkannt|erkannte|recognise,recognize|Im Dunkeln kann man nichts ___.|You cannot recognise anything in the dark.
+bemerken|~|notice|Der Fahrer konnte den Radfahrer nicht ___.|The driver could not notice the cyclist.
+erstatten|~|refund,reimburse|Die Bahn muss den Preis ___.|The railway has to refund the price.
+verlängern|~|extend,prolong|Wir möchten den Aufenthalt ___.|We would like to extend our stay.
+stoppen|~|stop|Die Polizei wollte das Auto ___.|The police wanted to stop the car.
+sich auskennen|kennt sich aus|hat ausgekannt|kannte sich aus|know one's way around,know a lot about|Sie muss sich hier gut ___.|She must know her way around here well.|with sich
+sich treffen|trifft sich|hat getroffen|traf sich|meet,meet up|Wir können uns am Bahnhof ___.|We can meet at the station.|with sich
+sich nähern|~|approach,come closer|Das Schiff wird sich langsam dem Hafen ___.|The ship will slowly approach the harbour.|with sich
+ab+schleppen|~|tow away,tow|Die Polizei lässt das Auto ___.|The police are having the car towed away.
+zurück+kehren|~ist|return,go back|Er will in seine Heimat ___.|He wants to return to his home country.|formal
+[adjectives]
+gesperrt|closed,blocked|Die Straße ist wegen Bauarbeiten ___.|The road is closed because of construction work.|road
+verletzt|injured,hurt|Zum Glück ist niemand ___.|Fortunately nobody is injured.
+vorsichtig|careful,cautious|Fahr bitte ___!|Please drive carefully!
+sicher|safe,sure,certain|Der Weg ist ___.|The path is safe.
+unsicher|unsafe,uncertain,insecure|Bei Eis sind die Straßen ___.|The roads are unsafe in icy conditions.
+glatt|slippery,smooth|Vorsicht, die Straße ist ___!|Careful, the road is slippery!
+ärgerlich|annoying,annoyed|Die Verspätung ist wirklich ___.|The delay is really annoying.
+anstrengend|tiring,exhausting,strenuous|Die Reise war sehr ___.|The journey was very tiring.
+erschöpft|exhausted,worn out|Nach der Wanderung waren wir ___.|After the hike we were exhausted.
+unbekannt|unknown,unfamiliar|Der Grund ist noch ___.|The reason is still unknown.
+menschenleer|deserted,empty of people|Der Strand war ___.|The beach was deserted.
+überfüllt|overcrowded,packed|Der Zug war völlig ___.|The train was completely overcrowded.
+verständlich|understandable,comprehensible|Die Durchsage war kaum ___.|The announcement was hardly understandable.
+abenteuerlich|adventurous|Die Fahrt durch die Berge war ___.|The drive through the mountains was adventurous.
+[others]
+außerhalb:preposition|outside,out of|Das Hotel liegt ___ der Stadt.|The hotel is outside the city.||prep_genitive|außerhalb ___ Dorfes (das Dorf)~outside the village~des|außerhalb ___ Saison (die Saison)~out of season~der
+innerhalb:preposition|within,inside|Sie bekommen das Geld ___ einer Woche.|You will get the money within a week.||prep_genitive|innerhalb ___ Gebäudes (das Gebäude)~inside the building~des|innerhalb ___ Stadt (die Stadt)~within the city~der
+solange:conjunction|as long as,while|Bleiben Sie sitzen, ___ der Bus fährt.|Stay seated as long as the bus is moving.||verb_last_any|Solange es regnet, ___ hier. (wir warten)~As long as it is raining, we will wait here.~warten wir|Ich passe auf, solange du ___. (du schläfst)~I will keep watch while you sleep.~schläfst
+inzwischen:adverb|meanwhile,in the meantime,by now|Der Zug ist ___ angekommen.|The train has arrived in the meantime.||adverb_first|Inzwischen ___ es wieder. (regnen)~It is raining again by now.~regnet|Ich hole das Auto. Inzwischen ___ hier. (du wartest)~I will get the car. Meanwhile you wait here.~wartest du
+anschließend:adverb|afterwards,subsequently|Wir essen und fahren ___ weiter.|We will eat and drive on afterwards.|formal|adverb_first|Anschließend ___ ins Hotel. (wir fahren)~Afterwards we will go to the hotel.~fahren wir|Anschließend ___ der Bus zurück. (fahren)~Afterwards the bus goes back.~fährt
+umsonst:adverb|for nothing,in vain,free|Wir haben zwei Stunden ___ gewartet.|We waited two hours for nothing.||adverb_fixed|Der Zug fiel aus, ich bin ganz ___ zum Bahnhof gefahren. (umsonst / pünktlich)~The train was cancelled, I went to the station for nothing.~umsonst|Der Eintritt kostet nichts, er ist ___. (umsonst / teuer)~Admission costs nothing, it is free.~umsonst
+nachdem:conjunction|after|Wir fuhren los, ___ wir gefrühstückt hatten.|We set off after we had had breakfast.|joins two clauses|verb_last_any|Nachdem er angekommen ___, rief er an. (war / hat)~After he had arrived, he called.~war|Nachdem ich gegessen ___, ging ich schlafen. (hatte / war)~After I had eaten, I went to sleep.~hatte
+unterhalb:preposition|below|Das Dorf liegt ___ der Burg.|The village lies below the castle.||prep_genitive|unterhalb ___ Gipfels (der Gipfel)~below the summit~des|unterhalb ___ Brücke (die Brücke)~below the bridge~der
+vorwärts:adverb|forwards,forward|Im Stau ging es nur langsam ___.|In the traffic jam we only moved forward slowly.||adverb_fixed|Nicht rückwärts, sondern ___! (vorwärts / umsonst)~Not backwards, but forwards!~vorwärts|Die Schlange bewegt sich endlich ___. (vorwärts / umsonst)~The queue is finally moving forwards.~vorwärts

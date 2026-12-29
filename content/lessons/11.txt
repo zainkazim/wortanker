@@ -1,0 +1,70 @@
+@ modal-past | konnte, musste, wollte
+= Modal verbs use the simple past, without an umlaut: ich konnte, ich musste, ich durfte, ich wollte, ich sollte.
++ Talking about school, childhood and yesterday.
+- Mögen becomes mochte: Ich mochte Mathe nicht.
+* ich konnte, du konntest, er konnte, wir konnten
+* The second verb goes to the end: Ich musste arbeiten.
+* No ge- form is needed.
+> Gestern konnte ich nicht kommen. | I could not come yesterday.
+> Wir mussten viel lernen. | We had to study a lot.
+> Als Kind wollte ich Pilot werden. | As a child I wanted to become a pilot.
+? Gestern ___ ich nicht kommen. (können) | Yesterday I could not come. | konnte || Er ___ schon mit vier lesen. (können) | He could already read at four. | konnte
+? Ich ___ am Samstag arbeiten. (müssen) | I had to work on Saturday. | musste || Wir ___ einen Test schreiben. (müssen) | We had to write a test. | mussten
+? Als Kind ___ ich nicht fernsehen. (dürfen) | As a child I was not allowed to watch TV. | durfte || Wir ___ im Unterricht nicht essen. (dürfen) | We were not allowed to eat in class. | durften
+? Was ___ du als Kind werden? (wollen) | What did you want to be as a child? | wolltest || Sie ___ Ärztin werden. (wollen; eine Frau) | She wanted to become a doctor. | wollte
+@ indirect-questions | Ich weiß nicht, wo er arbeitet
+= Inside a longer sentence, a question has the verb at the end. Yes/no questions start with ob.
++ After ich weiß nicht, können Sie mir sagen, ich frage mich.
+- If the first part is a question, end with a question mark: Weißt du, wo er ist?
+* Wo ist das Büro? → Wissen Sie, wo das Büro ist?
+* Kommt er? → Ich weiß nicht, ob er kommt.
+* Put a comma before the question part.
+> Können Sie mir sagen, wann der Kurs beginnt? | Can you tell me when the course begins?
+> Ich weiß nicht, ob sie Zeit hat. | I do not know whether she has time.
+> Weißt du, was das bedeutet? | Do you know what that means?
+? Ich weiß nicht, wo er ___. (arbeiten) | I do not know where he works. | arbeitet || Weißt du, wann der Kurs ___? (beginnen) | Do you know when the course begins? | beginnt
+? Ich weiß nicht, ___ er heute kommt. (Ja oder nein?) | I do not know whether he is coming today. | ob || Er fragt, ___ du Zeit hast. (Ja oder nein?) | He is asking whether you have time. | ob
+? Können Sie mir sagen, ___ das Büro ist? (Ort) | Can you tell me where the office is? | wo || Weißt du, ___ die Prüfung dauert? (wie lange / ob) | Do you know how long the exam takes? | wie lange
+? Weißt du, was ___? (das kostet / kostet das) | Do you know what that costs? | das kostet || Ich frage, ob ___. (hat sie Zeit / sie Zeit hat) | I am asking whether she has time. | sie Zeit hat
+@ weil-denn | weil, denn, deshalb: giving reasons
+= Weil sends the verb to the end. Denn changes nothing. Deshalb gives the result, and the verb comes right after it.
++ Reasons in speech and writing.
+- In a short spoken answer you can start with weil: Warum? – Weil ich müde bin.
+* Ich lerne, weil ich eine Prüfung habe.
+* Ich lerne, denn ich habe eine Prüfung.
+* Ich habe eine Prüfung, deshalb lerne ich.
+> Sie ist müde, weil sie viel arbeitet. | She is tired because she works a lot.
+> Er bleibt hier, denn er ist krank. | He is staying here because he is ill.
+> Ich habe Zeit, deshalb helfe ich dir. | I have time, so I will help you.
+? Er kommt nicht, weil er krank ___. (sein) | He is not coming because he is ill. | ist || Ich lerne Deutsch, weil ich hier ___. (arbeiten) | I am learning German because I work here. | arbeite
+? Ich gehe nach Hause, ___ ich bin müde. (weil / denn) | I am going home because I am tired. | denn || Ich gehe nach Hause, ___ ich müde bin. (weil / denn) | I am going home because I am tired. | weil
+? Der Drucker ist kaputt, deshalb ___ den Techniker an. (ich rufe) | The printer is broken, so I am calling the technician. | rufe ich || Morgen ist frei, deshalb ___ lange. (wir schlafen) | Tomorrow is a day off, so we will sleep late. | schlafen wir
+? Ich habe Hunger, ___ esse ich etwas. (weil / deshalb) | I am hungry, so I am eating something. | deshalb || Warum lachst du? – ___ das lustig ist. (Weil / Denn) | Why are you laughing? – Because that is funny. | Weil
+@ werden-become | werden: ich werde Ärztin
+= Werden means become or get: Er wird Lehrer. Es wird dunkel. Forms: ich werde, du wirst, er wird.
++ Jobs, age, weather and changes.
+- Werden also makes the future and the passive; you learn these in B1.
+* Ich werde im Mai 30.
+* Es wird kalt.
+* Perfekt: Er ist Arzt geworden.
+> Meine Tochter wird Ingenieurin. | My daughter is going to be an engineer.
+> Im Winter wird es früh dunkel. | It gets dark early in winter.
+> Er ist krank geworden. | He has become ill.
+? Mein Sohn ___ Polizist. | My son is becoming a policeman. | wird || Was ___ du nach der Schule? | What will you become after school? | wirst
+? Im Oktober ___ es kalt. | It gets cold in October. | wird || Ich ___ morgen zwanzig. | I am turning twenty tomorrow. | werde
+? Sie ist Lehrerin ___. | She has become a teacher. | geworden || Es ist spät ___. | It has got late. | geworden
+? Wir ___ langsam müde. | We are slowly getting tired. | werden || Wann ___ ihr endlich fertig? | When will you finally be finished? | werdet
+@ n-t-adjectives | der neue Chef: adjectives after der
+= After der, die, das the ending is -e in the basic form. In the plural and in all changed forms it is -en.
++ After der, dieser, jeder and welcher.
+- The accusative changes only der: den neuen Chef.
+* der neue Chef, die neue Chefin, das neue Büro
+* die neuen Kollegen (plural)
+* den neuen Chef, mit dem neuen Chef
+> Die junge Lehrerin ist nett. | The young teacher is nice.
+> Ich kenne den neuen Kollegen. | I know the new colleague.
+> Die alten Computer sind langsam. | The old computers are slow.
+? der ___ Chef (neu) | the new boss | neue || die ___ Aufgabe (schwer) | the difficult task | schwere
+? das ___ Büro (klein) | the small office | kleine || die ___ Schülerin (gut) | the good pupil | gute
+? die ___ Schüler (neu, plural) | the new pupils | neuen || die ___ Wörter (schwer, plural) | the difficult words | schweren
+? Ich nehme den ___ Stift. (rot) | I am taking the red pen. | roten || mit dem ___ Computer (neu) | with the new computer | neuen
