@@ -4,14 +4,16 @@ import type { Corpus, Entry, Level, Manifest, PartOfSpeech } from '../engine/typ
 
 export async function loadCorpus(root = '/', fetcher: typeof fetch = fetch): Promise<Corpus> {
   const get = async <T,>(path: string): Promise<T> => {
-    const res = await fetcher(path)
+    // A phone connection can stall without an error. Then a second request usually gets through.
+    const res = await fetcher(path, { signal: AbortSignal.timeout(20_000) }).catch(() => fetcher(path))
     if (!res.ok) throw new Error(`Could not load the word list (${res.status}).`)
     return res.json() as Promise<T>
   }
   const { corpusVersion } = await get<{ corpusVersion: string }>(`${root}content/current.json`)
   const base = `${root}content/${corpusVersion}`
   const manifest = await get<Manifest>(`${base}/manifest.json`)
-  const files = await Promise.all(manifest.batches.map((b) => get<Entry[]>(`${base}/${b.file}`)))
+  const names = [...new Set(manifest.batches.map((b) => b.file))]
+  const files = await Promise.all(names.map((f) => get<Entry[]>(`${base}/${f}`)))
   return { manifest, entries: new Map(files.flat().map((e) => [e.id, e])) }
 }
 
