@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { useApp } from '../app/context.tsx'
 import { message } from '../app/controller.ts'
+import { saveFile } from '../app/phone.ts'
+import { HomeScreenSteps } from '../ui/HomeScreen.tsx'
 import { Dialog, Page } from '../ui/components.tsx'
 import { formatDateTime, plural } from '../ui/labels.ts'
 
@@ -33,6 +35,7 @@ export function DeleteButton({ label = 'Delete all my data' }: { label?: string 
 export function Settings() {
   const { app, account, snapshot, pending, lastSyncAt } = useApp()
   const [note, setNote] = useState('')
+  const [file, setFile] = useState<File | null>(null)
   const [leaving, setLeaving] = useState(false)
   const s = snapshot!.user.settings
   const s0 = snapshot!.user.level
@@ -40,14 +43,13 @@ export function Settings() {
   const download = async () => {
     try {
       const data = await app.exportData()
-      const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }))
-      const a = document.createElement('a')
-      a.href = url
-      a.download = `wortanker-export-${data.exportedAt.slice(0, 10)}.json`
-      a.click()
-      URL.revokeObjectURL(url)
+      if (await saveFile(`wortanker-export-${data.exportedAt.slice(0, 10)}.json`, JSON.stringify(data, null, 2)) === 'cancelled') { setNote('Backup not saved.'); return }
       setNote(`Exported ${plural(data.attempts.length, 'confirmed answer')}${data.pendingNotConfirmed.length ? ` and ${data.pendingNotConfirmed.length} not yet confirmed` : ''}.`)
     } catch (e) { setNote(`Export failed: ${message(e)}`) }
+  }
+  const restore = async () => {
+    try { const n = await app.restoreBackup(await file!.text()); setNote(`Restored ${plural(n, 'word')}.`); setFile(null) }
+    catch (e) { setNote(`Nothing was changed. ${message(e)}`); setFile(null) }
   }
   const local = app.backend.kind === 'local'
   return (
@@ -67,15 +69,21 @@ export function Settings() {
       </section>
       <section className="card">
         <h2>Your data</h2>
-        <p>{local ? 'Progress is stored only in this browser. Clearing browser data deletes it, so export a copy now and then. Exports are for your records: this version cannot import them.'
+        <p>{local ? 'Progress is stored only in this browser. Clearing browser data deletes it, so save a backup now and then. Use the same file to move your progress to another device.'
           : `Signed in as ${account!.label}. Last sync ${lastSyncAt ? formatDateTime(lastSyncAt) : 'not yet'}.`}</p>
         <p className="muted small">No microphone, location, contacts, advertising or tracking. Answers are scored on your device, so this is a private record, not a certificate.</p>
-        <div className="row"><button onClick={() => void download()}>Export my data</button>{!local && <button onClick={() => setLeaving(true)}>Sign out</button>}<DeleteButton /></div>
+        <div className="row"><button onClick={() => void download()}>{local ? 'Save a backup' : 'Export my data'}</button>{local && <label className="filebutton">Restore a backup<input type="file" accept=".json,.txt,application/json,text/plain" onChange={(e) => { setFile(e.target.files?.[0] ?? null); e.target.value = '' }} /></label>}{!local && <button onClick={() => setLeaving(true)}>Sign out</button>}<DeleteButton /></div>
+        <Dialog title="Restore this backup?" open={!!file} onClose={() => setFile(null)}>
+          <p>{file?.name}</p>
+          <p>{snapshot!.words.size ? `This replaces everything on this device, including your results for ${plural(snapshot!.words.size, 'word or lesson', 'words and lessons')}.` : 'This device has no results yet, so nothing is lost.'}</p>
+          <div className="row"><button className="primary" onClick={() => void restore()}>Restore</button><button onClick={() => setFile(null)}>Cancel</button></div>
+        </Dialog>
         <Dialog title="Sign out?" open={leaving} onClose={() => setLeaving(false)}>
           <p>{pending.length ? `${plural(pending.length, 'answer')} not yet synced will be lost. Go online first to keep them.` : 'Your progress is synced. Private data on this device will be cleared.'}</p>
           <div className="row"><button className={pending.length ? 'danger' : 'primary'} onClick={() => void app.signOut()}>Sign out</button><button onClick={() => setLeaving(false)}>Cancel</button></div>
         </Dialog>
       </section>
+      <section className="card"><h2>On your iPhone</h2><HomeScreenSteps /><p className="muted small">The icon keeps its own progress. To bring yours along, save a backup here and restore it there.</p></section>
       <p><Link to="/references">References and licences</Link></p>
     </Page>
   )

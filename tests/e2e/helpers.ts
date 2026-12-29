@@ -48,7 +48,14 @@ export const draft = (page: Page): Promise<Draft> => page.evaluate(() => new Pro
 }))
 
 export async function answer(page: Page, how: 'right' | 'wrong') {
-  const q = (await draft(page)).active!.question
+  // The screen may be a moment ahead of the disk, so wait until both show the same open question.
+  await page.locator('#prompt').waitFor()
+  let active = (await draft(page))?.active
+  for (let i = 0; i < 100 && (!active || active.feedback || active.question.prompt !== await page.locator('#prompt').textContent()); i++) {
+    await page.waitForTimeout(20)
+    active = (await draft(page))?.active
+  }
+  const q = active!.question
   if (q.choices) {
     const c = q.choices.find((x) => q.accepted.includes(x) === (how === 'right'))!
     await page.getByRole('group').getByRole('button', { name: c, exact: true }).click()
@@ -62,12 +69,12 @@ export async function answer(page: Page, how: 'right' | 'wrong') {
 /** Plays the open round to its end with right answers. */
 export async function finishRound(page: Page) {
   for (let i = 0; i < 60; i++) {
-    await page.locator('h1').waitFor()
+    await page.locator('.word, #prompt').or(page.getByRole('heading', { name: 'Round finished' })).first().waitFor()
     if (await page.getByRole('heading', { name: 'Round finished' }).isVisible()) return i
-    if (await page.getByText(/^(New word|Grammar lesson)$/).isHidden()) await answer(page, 'right')
-    const before = JSON.stringify((await draft(page)).queue.length)
+    if (await page.locator('#prompt').isVisible()) await answer(page, 'right')
+    const word = await page.locator('.word').count() ? await page.locator('.word').textContent() : null
     await page.getByRole('button', { name: 'Continue' }).click()
-    await page.waitForFunction((n) => !document.querySelector('.feedback') || document.title.startsWith('Round') || n === '', before)
+    await page.waitForFunction((w) => w === null ? !document.querySelector('.feedback') : document.querySelector('.word')?.textContent !== w, word)
   }
   throw new Error('round did not end')
 }

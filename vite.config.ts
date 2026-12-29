@@ -11,14 +11,18 @@ export default defineConfig(({ mode }) => {
     react(),
     VitePWA({
       registerType: 'prompt', // the learner decides when to update; see UpdatePrompt.tsx
-      includeAssets: ['logo.svg'],
+      includeAssets: ['logo.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Wortanker', short_name: 'Wortanker', description: 'German words that stay.',
         theme_color: '#0B6B63', background_color: '#F7F5EF', display: 'standalone', start_url: `${base}journey`, scope: base, lang: 'en',
-        icons: [{ src: `${base}logo.svg`, sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
+        icons: [
+          { src: `${base}icon-192.png`, sizes: '192x192', type: 'image/png' },
+          { src: `${base}icon-512.png`, sizes: '512x512', type: 'image/png', purpose: 'any maskable' },
+          { src: `${base}logo.svg`, sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+        ],
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,json}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,json}'],
         navigateFallback: `${base}index.html`,
         navigateFallbackDenylist: [/^\/__/, /\/content\//],
       },

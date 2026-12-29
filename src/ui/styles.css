@@ -12,7 +12,7 @@ h3 { font-size: 1rem; margin: 1rem 0 .25rem; }
 p { margin: .5rem 0; }
 a { color: var(--primary); }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
-.app { max-width: 46rem; margin: 0 auto; padding: 0 1rem 6rem; }
+.app { max-width: 46rem; margin: 0 auto; padding: env(safe-area-inset-top) max(1rem, env(safe-area-inset-right)) calc(6rem + env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left)); }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; padding: .5rem 0; }
 header > :nth-child(2) { flex: 1; }
 header a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; }
@@ -126,3 +126,13 @@ h3:first-child { margin-top: 0; }
 .stop.done .dot, .stop.next .dot, .stop.active .dot { background: var(--tone); color: #fff; }
 .stop.next, .stop.active { border-color: var(--tone); border-width: 3px; }
 .stop.active .dot { background: var(--accent); color: var(--ink); }
+.phone { border: 2px solid var(--primary); }
+.filebutton { display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: .5rem .9rem; border: 1px solid #7d8b90; border-radius: 8px; background: var(--surface); font-weight: 400; cursor: pointer; }
+.filebutton input[type=file] { position: absolute; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0; margin: 0; opacity: 0; }
+.filebutton:focus-within { outline: 3px solid var(--ink); outline-offset: 2px; }
+button, a, summary, label { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.voice { display: flex; align-items: center; min-height: 44px; } /* as tall as the Listen button that may replace it */
+/* The next step stays under the thumb, just above the menu, on any screen height. */
+html { scroll-padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
+.thumb { position: sticky; bottom: calc(64px + env(safe-area-inset-bottom)); z-index: 1; background: var(--surface); padding: .5rem 0; margin: .5rem 0 0; }
+.thumb .big { margin-top: 0; }

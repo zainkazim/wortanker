@@ -34,4 +34,4 @@ Problems found while building, all fixed:
 
 - Local mode, so the app is usable before a Firebase account exists. It trusts this device's clock.
 - Modal verbs have no participle check.
-- Exports cannot be imported (also outside the brief's MVP).
+- Backups can be restored in local mode (added with spec 003).

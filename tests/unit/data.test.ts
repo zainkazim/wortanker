@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { LocalStore } from '../../src/data/localStore.ts'
 import { Outbox, type NewEvent } from '../../src/data/outbox.ts'
 import { withPending, type ProgressStore } from '../../src/data/store.ts'
+import { parseBackup } from '../../src/data/backup.ts'
 import { getGateState } from '../../src/engine/gate.ts'
 import { attempt, corpusOf, H, noun, T0, V } from './fixtures.ts'
 
@@ -168,5 +169,39 @@ describe('own data', () => {
     expect([await box.pending(), await box.draft()]).toEqual([[], null])
     await store.deleteAll(() => {})
     expect((await store.load(corpus)).words.size).toBe(0)
+  })
+})
+
+describe('FR-203: backup moves to another device', () => {
+  const phone = () => LocalStore.open(`phone${n}`, () => now)
+  it('restores every result and replaces what was there', async () => {
+    await pass()
+    const file = JSON.stringify(await store.exportAll())
+    const p = await phone()
+    await p.load(corpus); await p.setLevel('A1', corpus)
+    await p.commitAttempt(attempt({ outcome: 'wrong' }))
+    await p.restore(parseBackup(file, corpus))
+    const { exportedAt: _a, ...got } = await p.exportAll()
+    const { exportedAt: _b, ...want } = JSON.parse(file)
+    expect(got).toEqual(want)
+  })
+  it('refuses other files, damaged backups and newer word lists, and says why', async () => {
+    await pass()
+    const good = await store.exportAll()
+    const bad = (change: (d: typeof good) => void) => { const d = structuredClone(good); change(d); return () => parseBackup(JSON.stringify(d), corpus) }
+    expect(() => parseBackup('hello', corpus)).toThrow('not a Wortanker backup')
+    expect(() => parseBackup('{}', corpus)).toThrow('not a Wortanker backup')
+    expect(bad((d) => { d.corpusVersion = 'later' })).toThrow('newer word list')
+    expect(bad((d) => { d.words[0]!.facets.article!.status = 'x' as never })).toThrow('damaged')
+    expect(bad((d) => { delete (d as Partial<typeof d>).attempts })).toThrow('damaged')
+    expect(bad(() => {})).not.toThrow()
+  })
+  it('a restore that fails half way changes nothing', async () => {
+    await pass()
+    const before = await store.load(corpus)
+    const d = structuredClone(await store.exportAll())
+    ;(d.reports as unknown[]).push({ noKey: true })
+    await expect(store.restore(d)).rejects.toThrow()
+    expect(await store.load(corpus)).toEqual(before)
   })
 })

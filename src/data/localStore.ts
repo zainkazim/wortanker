@@ -138,6 +138,27 @@ export class LocalStore implements ProgressStore {
     }
   }
 
+  async restore(d: ExportData) {
+    const names = ['user', 'words', 'attempts', 'sessions', 'tonight', 'gates', 'reports'] as const
+    const tx = this.db.transaction(names, 'readwrite')
+    const writes: Promise<unknown>[] = []
+    try {
+      for (const n of names) writes.push(tx.objectStore(n).clear())
+      writes.push(tx.objectStore('user').put(d.user, ME))
+      for (const x of d.words) writes.push(tx.objectStore('words').put(x))
+      for (const x of d.attempts) writes.push(tx.objectStore('attempts').put(x))
+      for (const x of d.sessions) writes.push(tx.objectStore('sessions').put(x))
+      for (const x of d.tonight) writes.push(tx.objectStore('tonight').put(x))
+      for (const x of d.gates) writes.push(tx.objectStore('gates').put(x))
+      for (const x of d.reports) writes.push(tx.objectStore('reports').put(x))
+      await Promise.all([...writes, tx.done])
+    } catch (err) {
+      try { tx.abort() } catch { /* already ended */ }
+      await Promise.allSettled([...writes, tx.done])
+      throw err
+    }
+  }
+
   async deleteAll(onStage: (s: DeleteStage) => void) {
     onStage('profile')
     const names = ['user', 'words', 'attempts', 'sessions', 'tonight', 'gates', 'reports'] as const
