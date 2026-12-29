@@ -27,7 +27,7 @@ export function Guide() {
             <tbody>{corpus!.manifest.levels.map((l) => <tr key={l.level}><th scope="row">{l.level} {l.name}</th><td>{l.last - l.first + 1}</td><td>{((l.last - l.first + 1) * 100).toLocaleString('en-GB')}</td><td>{(l.last * 100).toLocaleString('en-GB')}</td></tr>)}</tbody>
           </table>
         </div>
-        <p>One stage is 100 words and 5 grammar lessons. The first stage of each level is ready. The others are planned.</p>
+        <p>One stage is 100 words and 5 grammar lessons. A1, A2 and B1 are ready in full. B2 has its first stage; the others are planned.</p>
       </section>
       <section className="card">
         <h2>Difficulty points</h2>

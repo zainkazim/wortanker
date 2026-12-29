@@ -18,6 +18,7 @@ The reasons and the experience behind this are in [why.md](why.md).
   The next button is in view without scrolling, does not move, and never loses a tap.
 - **FR-203** A backup file moves all progress to another device. A damaged or foreign file changes nothing.
 - **FR-204** Running costs are zero: no paid API, no server, no account.
+- **FR-206** Colours mean one thing everywhere: blue can be tapped or is where you are, green is right or finished, red is wrong or deletes, orange asks for attention. A word or sign always says the same. Light and dark follow the phone, text passes WCAG AA, and buttons are at least 44 points.
 - **FR-205** (step 2) The Flutter app reads the same word files and the same backup file, and follows the same learning rules.
 
 ## Success

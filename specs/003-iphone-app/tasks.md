@@ -7,6 +7,7 @@
 - [X] T203 Home Screen guide in `src/ui/HomeScreen.tsx`
 - [X] T204 Backup through the share sheet, and restore with checks in `src/app/phone.ts`, `src/data/backup.ts`
 - [X] T205 Tests in Safari's engine in `tests/e2e/phone.spec.ts`
+- [X] T208 Colours, dark mode, phone text size, tab icons and 44-point buttons (FR-206) in `src/ui/styles.css`, tested in `tests/e2e/quality.spec.ts`
 - [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
 - [ ] T207 OWNER Seven days of phone-only study (SC-202)
 

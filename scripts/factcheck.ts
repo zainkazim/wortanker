@@ -46,15 +46,31 @@ export function compare(row: Row, tables: Table[]): string[] {
   return results.sort((a, b) => a.length - b.length)[0]!
 }
 
-export async function factCheck(items: { id: string; row: Row; hash: string }[]): Promise<Record<string, FactRecord>> {
-  const out: Record<string, FactRecord> = {}
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+/** Asks for 50 pages at a time with a pause between, and waits when the site says so. Words confirmed earlier are kept. */
+export async function factCheck(all: { id: string; row: Row; hash: string }[], known: Record<string, FactRecord>, progress: (facts: Record<string, FactRecord>) => void): Promise<Record<string, FactRecord>> {
+  const kept = all.filter((x) => known[x.id]?.hash === x.hash && known[x.id]!.mismatches.length === 0)
+  const out: Record<string, FactRecord> = Object.fromEntries(kept.map((x) => [x.id, known[x.id]!]))
+  const items = all.filter((x) => !out[x.id])
   const checkedAt = new Date().toISOString().slice(0, 10)
   for (let i = 0; i < items.length; i += 50) {
     const part = items.slice(i, i + 50)
     const params = new URLSearchParams({
       action: 'query', prop: 'revisions', rvprop: 'ids|content', rvslots: 'main', format: 'json', formatversion: '2', titles: part.map((x) => page(x.row)).join('|'),
     })
-    const res = await fetch('https://de.wiktionary.org/w/api.php', { method: 'POST', body: params, headers: { 'User-Agent': 'vocabulary-factcheck/1.0' }, signal: AbortSignal.timeout(30_000) })
+    let res: Response
+    for (let attempt = 1; ; attempt++) {
+      try {
+        res = await fetch('https://de.wiktionary.org/w/api.php', { method: 'POST', body: params, headers: { 'User-Agent': 'vocabulary-factcheck/1.0' }, signal: AbortSignal.timeout(90_000) })
+      } catch (e) {
+        if (attempt === 6) throw e
+        await sleep(10_000)
+        continue
+      }
+      if (res.status !== 429 || attempt === 6) break
+      await sleep(Math.max(Number(res.headers.get('retry-after')) || 0, 20 * attempt) * 1000)
+    }
     if (!res.ok) throw new Error(`Wiktionary answered ${res.status}`)
     const data = await res.json() as { query: { pages: { title: string; revisions?: { revid: number; slots: { main: { content: string } } }[] }[] } }
     const pages = new Map(data.query.pages.map((p) => [p.title, p.revisions?.[0]]))
@@ -62,6 +78,8 @@ export async function factCheck(items: { id: string; row: Row; hash: string }[])
       const rev = pages.get(page(row))
       out[id] = { hash, checkedAt, compared: wanted(row).length, revision: rev?.revid ?? 0, mismatches: rev ? compare(row, parseTables(rev.slots.main.content)) : ['page not found'] }
     }
+    progress(out)
+    if (i + 50 < items.length) await sleep(4000)
   }
   return out
 }

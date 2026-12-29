@@ -1,0 +1,70 @@
+@ hin-her | hin and her: away from me or towards me
+= Her means towards the speaker, hin means away: Komm her! Geh hin!
++ With wo-, da- and with prepositions: hinein, heraus, hinauf, herunter.
+- In conversation both become r-: rein, raus, rauf, runter.
+* Komm herein! – I am inside.
+* Geh hinaus! – I am inside, you go out.
+* Woher kommst du? Wohin gehst du?
+> Komm bitte her! | Please come here!
+> Er geht die Treppe hinunter. | He goes down the stairs.
+> Komm rein! | Come in!
+? Komm bitte ___, ich will dir etwas zeigen! (hin / her) | Please come here, I want to show you something! | her || Das Konzert ist toll, geh doch auch ___! (hin / her) | The concert is great, go there too! | hin
+? ___ kommst du? – Aus Polen. | Where do you come from? – From Poland. | Woher || ___ gehst du? – In den Keller. | Where are you going? – To the cellar. | Wohin
+? Ich bin im Haus. Kommen Sie bitte ___! (herein / hinein) | I am in the house. Please come in! | herein || Ich stehe draußen. Er geht ohne mich ins Haus ___. (herein / hinein) | I am standing outside. He goes into the house without me. | hinein
+? Ich bin oben. Komm bitte zu mir ___! (herauf / hinauf) | I am upstairs. Please come up to me! | herauf || Ich bin oben und gehe jetzt in den Keller ___. (herunter / hinunter) | I am upstairs and am now going down to the cellar. | hinunter
+@ nicht-position | Where does nicht go?
+= Nicht stands before the part it denies. To deny the whole sentence it goes near the end, before the second verb part.
++ Before adjectives, places and prepositions: nicht groß, nicht in Berlin.
+- With a noun without an article use kein: Ich habe kein Haus.
+* Ich kaufe das Haus nicht.
+* Das Haus ist nicht groß.
+* Ich habe das Haus nicht gekauft.
+> Wir wohnen nicht in der Stadt. | We do not live in the city.
+> Ich kenne den Vermieter nicht. | I do not know the landlord.
+> Er hat den Zaun nicht gestrichen. | He has not painted the fence.
+? Das Haus ist ___. (nicht groß / groß nicht) | The house is not big. | nicht groß || Wir wohnen ___. (nicht hier / hier nicht) | We do not live here. | nicht hier
+? Ich kenne ___. (nicht den Mann / den Mann nicht; the whole sentence) | I do not know the man. | den Mann nicht || Er kauft ___. (nicht das Haus / das Haus nicht; the whole sentence) | He is not buying the house. | das Haus nicht
+? Ich habe die Wand ___. (nicht gestrichen / gestrichen nicht) | I have not painted the wall. | nicht gestrichen || Er kann die Kiste ___. (nicht heben / heben nicht) | He cannot lift the box. | nicht heben
+? Wir haben ___ Garten. (nicht / keinen) | We do not have a garden. | keinen || Das ist ___ mein Garten. (nicht / kein) | That is not my garden. | nicht
+@ prefix-separable-or-not | umziehen or übersetzen: does it split?
+= Ab, an, auf, aus, ein, mit, zu always split. Be, ent, er, ge, ver, zer never split. Um, über, unter, durch can do both.
++ Listen to the stress: a stressed prefix splits.
+- Umbauen splits, umarmen does not: Er umarmt sie.
+* UMziehen: Ich ziehe um. (stress on um)
+* überSETzen: Ich übersetze den Text. (stress on setzen)
+* zu in the middle only when it splits: umzuziehen, zu übersetzen
+> Wir bauen das Bad um. | We are converting the bathroom.
+> Er unterschreibt den Mietvertrag. | He signs the tenancy agreement.
+> Sie überlegt es sich noch. | She is still thinking it over.
+? Wir ziehen im Mai ___. (umziehen) | We are moving in May. | um || Sie bauen das Haus ___. (umbauen) | They are converting the house. | um
+? Er ___ den Vertrag. (unterschreiben) | He signs the contract. | unterschreibt || Sie ___ den Text. (übersetzen; eine Frau) | She is translating the text. | übersetzt
+? Wir haben vor, bald ___. (umziehen) | We are planning to move soon. | umzuziehen || Er bittet mich, den Vertrag ___. (unterschreiben) | He asks me to sign the contract. | zu unterschreiben
+? Ich habe den Brief ___. (übersetzen) | I have translated the letter. | übersetzt || Wir haben die Küche ___. (umbauen) | We have converted the kitchen. | umgebaut
+@ entlang-gegenueber | gegenüber, entlang, um … herum
+= Some place words can follow the noun: den Fluss entlang, dem Park gegenüber.
++ Describing where a house is and how to get there.
+- Gegenüber takes the dative; entlang after the noun takes the accusative.
+* gegenüber dem Rathaus or dem Rathaus gegenüber
+* die Straße entlang
+* um das Haus herum
+> Die Bank ist gegenüber der Post. | The bank is opposite the post office.
+> Gehen Sie den Fluss entlang! | Go along the river!
+> Um das Haus herum ist ein Garten. | There is a garden around the house.
+? Wir wohnen gegenüber ___ Bahnhof. (der Bahnhof) | We live opposite the station. | dem || Die Bäckerei ist gegenüber ___ Schule. (die Schule) | The bakery is opposite the school. | der
+? Gehen Sie ___ Fluss entlang! (der Fluss) | Walk along the river! | den || Wir fahren ___ Straße entlang. (die Straße) | We are driving along the road. | die
+? Um den See ___ stehen Häuser. | There are houses around the lake. | herum || Der Hund läuft um das Haus ___. | The dog runs around the house. | herum
+? Sein Haus steht direkt ___, auf der anderen Seite. | His house is directly opposite, on the other side. | gegenüber || Gehen Sie immer die Mauer ___! | Keep going along the wall! | entlang
+@ haette-sollen | Du hättest fragen sollen
+= To say what was a mistake, use hätte + infinitive + sollen, müssen or können: Du hättest anrufen können.
++ Regret and criticism about the past.
+- Both verbs at the end stay infinitives; there is no gesollt here.
+* ich hätte, du hättest, er hätte
+* hätte … sollen = should have
+* hätte … können = could have
+> Wir hätten das Haus nicht kaufen sollen. | We should not have bought the house.
+> Du hättest mir helfen können! | You could have helped me!
+> Er hätte den Vertrag lesen müssen. | He ought to have read the contract.
+? Du ___ mich fragen sollen. | You should have asked me. | hättest || Wir ___ früher kommen sollen. | We should have come earlier. | hätten
+? Ich hätte den Vertrag lesen ___. (sollen / gesollt) | I should have read the contract. | sollen || Er hätte anrufen ___. (können / gekonnt) | He could have called. | können
+? Ich hätte das Dach reparieren ___. (Fehler: es war mein Rat an mich) | I should have repaired the roof. | sollen || Du hättest mir helfen ___! (Es war möglich.) | You could have helped me! | können
+? Er hätte mehr ___ sollen. (sparen) | He should have saved more. | sparen || Sie hätte den Makler ___ sollen. (anrufen) | She should have called the estate agent. | anrufen

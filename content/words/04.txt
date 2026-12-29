@@ -1,0 +1,105 @@
+# Time, days and weather
+[nouns]
+der Montag|+e|Monday|Am ___ beginnt der Kurs.|The course starts on Monday.
+der Dienstag|+e|Tuesday|Am ___ arbeite ich nicht.|I do not work on Tuesday.
+der Mittwoch|+e|Wednesday|Am ___ habe ich Deutsch.|I have German on Wednesday.
+der Donnerstag|+e|Thursday|Heute ist ___.|Today is Thursday.
+der Freitag|+e|Friday|Am ___ gehen wir ins Kino.|On Friday we are going to the cinema.
+der Samstag|+e|Saturday|Am ___ schlafe ich lange.|I sleep late on Saturday.
+der Sonntag|+e|Sunday|Am ___ besuchen wir Oma.|On Sunday we visit Grandma.
+das Wochenende|+n|weekend|Was machst du am ___?|What are you doing at the weekend?
+der Januar|+e|January|Im ___ ist es kalt.|It is cold in January.
+der Februar|+e|February|Der ___ ist kurz.|February is short.
+der März|+e|March|Im ___ beginnt der Frühling.|Spring begins in March.
+der April|+e|April|Im ___ regnet es oft.|It often rains in April.
+der Mai|+e|May|Im ___ ist es schön warm.|It is nice and warm in May.
+der Juni|+s|June|Mein Geburtstag ist im ___.|My birthday is in June.
+der Juli|+s|July|Im ___ haben die Kinder Ferien.|The children have holidays in July.
+der August|+e|August|Im ___ ist es heiß.|It is hot in August.
+der September|=|September|Die Schule beginnt im ___.|School starts in September.
+der Oktober|=|October|Im ___ sind die Bäume bunt.|The trees are colourful in October.
+der November|=|November|Im ___ ist es oft grau.|It is often grey in November.
+der Dezember|=|December|Im ___ ist Weihnachten.|Christmas is in December.
+der Frühling|+e|spring|Im ___ blühen die Blumen.|The flowers bloom in spring.|season
+der Sommer|=|summer|Im ___ fahren wir ans Meer.|In summer we go to the sea.
+der Herbst|+e|autumn,fall|Im ___ wird es kälter.|It gets colder in autumn.
+der Winter|=|winter|Im ___ gibt es Schnee.|There is snow in winter.
+der Vormittag|+e|morning,late morning|Am ___ habe ich einen Kurs.|I have a class in the morning.|between breakfast and noon
+der Mittag|+e|noon,midday|Am ___ esse ich im Büro.|At noon I eat in the office.
+der Nachmittag|+e|afternoon|Am ___ spielen die Kinder.|The children play in the afternoon.
+die Nacht|Nächte|night|Gute ___!|Good night!
+die Stunde|+n|hour,lesson|Der Film dauert eine ___.|The film lasts one hour.
+die Minute|+n|minute|Warte bitte eine ___!|Please wait a minute!
+die Sekunde|+n|second|Das dauert nur eine ___.|That only takes a second.
+das Datum|Daten|date|Welches ___ ist heute?|What is today's date?
+der Kalender|=|calendar|Der Termin steht im ___.|The appointment is in the calendar.
+der Moment|+e|moment|Einen ___, bitte!|One moment, please!
+die Pause|+n|break|Wir machen jetzt eine ___.|We are taking a break now.
+der Anfang|Anfänge|beginning,start|Der ___ ist immer schwer.|The beginning is always hard.
+das Ende|+n|end|Am ___ des Films weint sie.|At the end of the film she cries.
+das Mal|+e|time,occasion|Das ist das erste ___.|That is the first time.|how often
+die Sonne|+n|sun|Heute scheint die ___.|The sun is shining today.
+der Regen|-|rain|Der ___ ist sehr stark.|The rain is very heavy.
+der Schnee|-|snow|Im Garten liegt ___.|There is snow in the garden.
+der Wind|+e|wind|Der ___ ist heute kalt.|The wind is cold today.
+die Wolke|+n|cloud|Am Himmel ist eine ___.|There is a cloud in the sky.
+der Himmel|=|sky,heaven|Der ___ ist blau.|The sky is blue.
+das Weihnachten|=|Christmas|Zu ___ kommt die ganze Familie.|The whole family comes at Christmas.
+das Fest|+e|festival,party,celebration|Das ___ ist am Samstag.|The party is on Saturday.|big party or public holiday
+die Ferien|ONLY|school holidays,holidays,vacation|Im Juli sind ___.|The school holidays are in July.|from school
+der Wecker|=|alarm clock|Der ___ klingelt um sechs.|The alarm clock rings at six.
+die Jahreszeit|+en|season|Welche ___ magst du?|Which season do you like?
+das Gewitter|=|thunderstorm,storm|Am Abend kommt ein ___.|A thunderstorm is coming in the evening.|with thunder and lightning
+[verbs]
+aufwachen|wacht auf|ist aufgewacht|wachte auf|wake up|Morgen muss ich früh ___.|I have to wake up early tomorrow.
+einschlafen|schläft ein|ist eingeschlafen|schlief ein|fall asleep|Ich kann nicht ___.|I cannot fall asleep.
+dauern|~|last,take|Wie lange wird das ___?|How long will that take?|time
+starten|~ist|start,take off|Das Flugzeug wird gleich ___.|The plane is about to take off.|plane or race
+enden|~|end|Der Kurs soll um sechs ___.|The course is supposed to end at six.
+planen|~|plan|Wir müssen die Woche ___.|We have to plan the week.
+regnen|~|rain|Morgen soll es ___.|It is supposed to rain tomorrow.
+schneien|~|snow|Im Januar kann es ___.|It can snow in January.
+scheinen|scheint|hat geschienen|schien|shine,seem|Morgen soll die Sonne ___.|The sun is supposed to shine tomorrow.
+treffen|trifft|hat getroffen|traf|meet|Ich will Freunde ___.|I want to meet friends.
+feiern|~|celebrate,party|Wir wollen deinen Geburtstag ___.|We want to celebrate your birthday.
+tanzen|~|dance|Sie kann sehr gut ___.|She can dance very well.
+singen|singt|hat gesungen|sang|sing|Wir wollen ein Lied ___.|We want to sing a song.
+spielen|~|play|Die Kinder wollen draußen ___.|The children want to play outside.
+fernsehen|sieht fern|hat ferngesehen|sah fern|watch TV,watch television|Am Abend will ich ___.|In the evening I want to watch TV.
+wiederholen|~|repeat,revise|Können Sie das bitte ___?|Can you repeat that, please?
+schaffen|~|manage,get done|Ich kann das heute nicht ___.|I cannot manage that today.|finish it successfully
+sich freuen|~|be happy,look forward,be glad|Die Kinder werden sich ___.|The children will be happy.|with sich
+sich beeilen|~|hurry,hurry up|Wir müssen uns ___.|We have to hurry.|with sich
+zurück+kommen|kommt zurück|ist zurückgekommen|kam zurück|come back,return|Wann wirst du ___?|When will you come back?
+[adjectives]
+früh|early|Es ist noch sehr ___.|It is still very early.
+spät|late|Es ist schon ___.|It is already late.
+schnell|fast,quick,quickly|Der Zug ist sehr ___.|The train is very fast.
+langsam|slow,slowly|Bitte sprechen Sie ___!|Please speak slowly!
+sonnig|sunny|Heute ist es ___ und warm.|Today it is sunny and warm.
+windig|windy|Am Meer ist es oft ___.|It is often windy by the sea.
+nass|wet|Meine Schuhe sind ___.|My shoes are wet.
+trocken|dry|Der Sommer war sehr ___.|The summer was very dry.
+wach|awake|Bist du schon ___?|Are you awake already?
+nächste|next|Der ___ Kurs beginnt im Mai.|The next course starts in May.
+ganz|whole,entire|Ich bin den ___ Tag zu Hause.|I am at home the whole day.
+halb|half|Es ist ___ acht.|It is half past seven.
+kühl|cool|Am Abend ist es ___.|It is cool in the evening.
+täglich|daily,every day|Das Café ist ___ geöffnet.|The café is open daily.
+[others]
+heute:adverb|today|Was machst du ___?|What are you doing today?||adverb_first|Heute ___ ins Kino. (wir gehen)~Today we are going to the cinema.~gehen wir|Heute ___ zu Hause. (ich arbeite)~Today I am working from home.~arbeite ich
+morgen:adverb|tomorrow|Wir sehen uns ___!|See you tomorrow!||adverb_first|Morgen ___ nach Köln. (ich fahre)~Tomorrow I am going to Cologne.~fahre ich|Morgen ___ keine Schule. (wir haben)~Tomorrow we have no school.~haben wir
+gestern:adverb|yesterday|Ich war ___ krank.|I was ill yesterday.||adverb_first|Gestern ___ im Kino. (wir waren)~Yesterday we were at the cinema.~waren wir|Gestern ___ keine Zeit. (ich hatte)~Yesterday I had no time.~hatte ich
+jetzt:adverb|now|Ich muss ___ gehen.|I have to go now.||adverb_first|Jetzt ___ nach Hause. (ich gehe)~Now I am going home.~gehe ich|Jetzt ___ Kaffee. (wir trinken)~Now we are drinking coffee.~trinken wir
+immer:adverb|always|Er kommt ___ zu spät.|He is always late.||adverb_fixed|Ich trinke jeden Tag Kaffee, also ___. (immer / nie)~I drink coffee every day, so always.~immer|Sie lacht viel und ist ___ freundlich. (nie / immer)~She laughs a lot and is always friendly.~immer
+oft:adverb|often|Wir gehen ___ spazieren.|We often go for walks.||adverb_fixed|Ich sehe Oma viermal pro Woche, also ___. (oft / nie)~I see Grandma four times a week, so often.~oft|In London regnet es ___. (nie / oft)~It often rains in London.~oft
+manchmal:adverb|sometimes|Ich koche ___ am Wochenende.|I sometimes cook at the weekend.||adverb_first|Manchmal ___ sehr müde. (ich bin)~Sometimes I am very tired.~bin ich|Manchmal ___ Pizza. (wir essen)~Sometimes we eat pizza.~essen wir
+nie:adverb|never|Er trinkt ___ Kaffee.|He never drinks coffee.||adverb_fixed|Ich esse kein Fleisch, also ___. (immer / nie)~I do not eat meat, so never.~nie|Es ist im Sommer warm, es schneit ___. (nie / oft)~It is warm in summer, it never snows.~nie
+schon:adverb|already|Es ist ___ zehn Uhr.|It is already ten o'clock.||adverb_fixed|Bist du ___ fertig? – Ja! (schon / noch)~Are you finished already? – Yes!~schon|Er ist erst vier und kann ___ lesen. (schon / nie)~He is only four and can already read.~schon
+wann:adverb|when|Weißt du, ___ der Zug kommt?|Do you know when the train comes?|question word|question_word|Wann ___ nach Hause? (du kommst)~When are you coming home?~kommst du|Wann ___ der Film? (der Film beginnt)~When does the film begin?~beginnt
+um:preposition|at,around|Der Kurs beginnt ___ neun Uhr.|The course starts at nine o'clock.|clock time|prep_accusative|Wir sitzen um ___ Tisch. (der Tisch)~We are sitting around the table.~den|Er geht um ___ Park. (der Park)~He walks around the park.~den
+vor:preposition|before,in front of,ago|Ich dusche ___ dem Frühstück.|I shower before breakfast.||prep_two_way|vor ___ Kurs (der Kurs, wann?)~before the course~dem|Er stellt den Koffer vor ___ Tür. (die Tür, wohin?)~He puts the suitcase in front of the door.~die
+nach:preposition|after,to|Wir gehen ___ dem Essen spazieren.|We go for a walk after the meal.||prep_dative|nach ___ Schule (die Schule)~after school~der|nach ___ Kurs (der Kurs)~after the course~dem
+bald:adverb|soon|Ich komme ___ zurück.|I will be back soon.||adverb_first|Bald ___ Ferien. (wir haben)~Soon we will have holidays.~haben wir|Bald ___ fertig. (ich bin)~Soon I will be finished.~bin ich
+dann:adverb|then,after that|Ich dusche und ___ frühstücke ich.|I shower and then I have breakfast.||adverb_first|Ich esse, dann ___ zur Arbeit. (ich gehe)~I eat, then I go to work.~gehe ich|Erst kochen wir, dann ___. (wir essen)~First we cook, then we eat.~essen wir
+bis:preposition|until,till,by|Ich arbeite ___ fünf Uhr.|I work until five o'clock.||prep_accusative|bis ___ Montag (nächste-, der Montag)~until next Monday~nächsten|bis ___ Woche (nächste-, die Woche)~until next week~nächste

@@ -1,0 +1,70 @@
+@ opinion-phrases | Meiner Meinung nach …
+= After an opinion phrase at the start, the verb comes next: Meiner Meinung nach ist das falsch.
++ Discussions, exams, letters.
+- Ich denke, dass … sends the verb to the end.
+* Meiner Meinung nach …
+* Ich bin der Meinung, dass …
+* Ich bin dafür, dass … / Ich bin dagegen, dass …
+> Meiner Meinung nach hat er recht. | In my opinion he is right.
+> Ich bin der Meinung, dass wir warten sollten. | I am of the opinion that we should wait.
+> Da stimme ich dir zu. | I agree with you there.
+? Meiner Meinung nach ___ zu teuer. (das ist) | In my opinion that is too expensive. | ist das || Meiner Meinung nach ___ recht. (sie hat) | In my opinion she is right. | hat sie
+? Ich bin der Meinung, ___ wir mehr tun müssen. | I am of the opinion that we have to do more. | dass || Ich bin dagegen, ___ alles teurer wird. | I am against everything getting more expensive. | dass
+? ___ Meinung nach ist das falsch. (mein-) | In my opinion that is wrong. | Meiner || Ich bin ___ Meinung, dass er lügt. (die Meinung) | I am of the opinion that he is lying. | der
+? Ich finde, dass das eine gute Idee ___. (sein) | I think that is a good idea. | ist || Ich glaube, dass er recht ___. (haben) | I believe that he is right. | hat
+@ modal-particles | doch, mal, ja, denn: small words, big effect
+= These small words change the tone. Mal makes a request friendly, denn makes a question interested, doch insists, ja shows shared knowledge.
++ Spoken German, in the middle of the sentence.
+- You cannot translate them one to one, and they are never stressed.
+* Komm mal her! (friendly)
+* Was machst du denn da? (interested, surprised)
+* Das weißt du doch! (you should know)
+> Hilf mir mal bitte! | Give me a hand, please!
+> Wie heißt du denn? | So what is your name?
+> Das ist ja toll! | Oh, that is great!
+? Kannst du ___ kurz kommen? (freundliche Bitte: mal / denn) | Can you just come here a moment? | mal || Schau ___, was ich habe! (freundlich: mal / denn) | Just look what I have! | mal
+? Was ist ___ los? (interessierte Frage: denn / ja) | So what is going on? | denn || Wo warst du ___? (interessierte Frage: denn / ja) | So where were you? | denn
+? Das habe ich dir ___ schon gesagt! (doch / denn) | But I have told you that already! | doch || Komm ___ mit, es wird lustig! (doch / denn) | Do come along, it will be fun! | doch
+? Das ist ___ eine Überraschung! (ja / denn) | Well, that is a surprise! | ja || Du bist ___ ganz nass! (ja / mal) | Why, you are all wet! | ja
+@ modal-guess | Er muss krank sein: how sure are you?
+= Modal verbs can show how sure you are: muss = I am sure, dürfte = probably, könnte = maybe, kann nicht = impossible.
++ Guessing about now.
+- For guesses about the past use the Perfekt infinitive: Er muss krank gewesen sein.
+* Er muss zu Hause sein. (The light is on.)
+* Das könnte stimmen. (maybe)
+* Das kann nicht sein! (impossible)
+> Sie muss sehr müde sein. | She must be very tired.
+> Das dürfte reichen. | That should be enough.
+> Er könnte im Stau stehen. | He could be stuck in traffic.
+? Das Licht ist an, sie ___ zu Hause sein. (ganz sicher) | The light is on, she must be at home. | muss || Er lacht laut, der Film ___ lustig sein. (ganz sicher) | He is laughing out loud, the film must be funny. | muss
+? Er ist nicht da. Er ___ krank sein. (vielleicht; können) | He is not here. He could be ill. | könnte || Das ___ stimmen, aber ich weiß es nicht. (vielleicht; können) | That could be right, but I do not know. | könnte
+? Das ___ nicht wahr sein! (unmöglich) | That cannot be true! | kann || Er ist in Rom. Du ___ ihn nicht gesehen haben! (unmöglich) | He is in Rome. You cannot have seen him! | kannst
+? Sie muss gestern sehr müde gewesen ___. | She must have been very tired yesterday. | sein || Er muss den Termin vergessen ___. | He must have forgotten the appointment. | haben
+@ naemlich-darum | nämlich, darum, deswegen: more ways to give reasons
+= Nämlich gives a reason and stands after the verb, never first. Darum and deswegen give the result, and the verb follows.
++ To avoid repeating weil and deshalb.
+- Do not use weil and nämlich together.
+* Ich gehe. Ich bin nämlich müde.
+* Ich bin müde. Darum gehe ich.
+* Ich bin müde, deswegen gehe ich.
+> Er kommt nicht. Er ist nämlich krank. | He is not coming. He is ill, you see.
+> Es war zu teuer, darum kaufte ich es nicht. | It was too expensive, so I did not buy it.
+> Sie hat Fieber. Deswegen bleibt sie hier. | She has a fever. That is why she is staying here.
+? Ich muss gehen. Ich habe ___ einen Termin. (nämlich / darum) | I have to go. I have an appointment, you see. | nämlich || Er lacht. Er hat ___ gewonnen. (nämlich / darum) | He is laughing. He has won, you see. | nämlich
+? Ich habe einen Termin. ___ muss ich gehen. (Nämlich / Darum) | I have an appointment. That is why I have to go. | Darum || Es regnet, ___ bleiben wir hier. (nämlich / deswegen) | It is raining, so we are staying here. | deswegen
+? Sie ist krank. Darum ___ nicht. (sie kommt) | She is ill. That is why she is not coming. | kommt sie || Das Brot ist alt, deswegen ___ es nicht. (ich esse) | The bread is old, so I am not eating it. | esse ich
+? Wir nehmen ein Taxi. Es ___ spät. (ist nämlich / nämlich ist) | We are taking a taxi. It is late, you see. | ist nämlich || Sie spart. Sie ___ ein Auto kaufen. (will nämlich / nämlich will) | She is saving. She wants to buy a car, you see. | will nämlich
+@ fixed-verb-phrases | eine Entscheidung treffen: noun and verb together
+= Some nouns always go with one verb. Learn them as a pair: eine Frage stellen, eine Entscheidung treffen.
++ Discussions, letters and exams.
+- Do not translate word for word: English "make a decision" is not machen.
+* eine Frage stellen = ask a question
+* eine Entscheidung treffen = make a decision
+* Bescheid sagen = let someone know
+> Darf ich eine Frage stellen? | May I ask a question?
+> Wir müssen eine Entscheidung treffen. | We have to make a decision.
+> Sag mir bitte Bescheid! | Please let me know!
+? Darf ich eine Frage ___? (stellen / machen) | May I ask a question? | stellen || Er will mir eine Frage ___. (machen / stellen) | He wants to ask me a question. | stellen
+? Wir müssen eine Entscheidung ___. (machen / treffen) | We have to make a decision. | treffen || Ich kann diese Entscheidung nicht ___. (treffen / stellen) | I cannot make this decision. | treffen
+? Sag mir bitte ___! (Bescheid / Entscheidung) | Please let me know! | Bescheid || Er hat mir nicht ___ gesagt. (Frage / Bescheid) | He did not let me know. | Bescheid
+? Du musst auf die Kinder Rücksicht ___. (nehmen / machen) | You have to show consideration for the children. | nehmen || Darf ich am Gespräch ___? (teilnehmen / teilmachen) | May I take part in the conversation? | teilnehmen

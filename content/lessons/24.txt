@@ -1,0 +1,70 @@
+@ als-ob | als ob: as if
+= Als ob compares with something that is not true. Use hätte, wäre or würde at the end: Er tut so, als ob er schliefe or schlafen würde.
++ After so tun, aussehen, klingen, sich fühlen.
+- Without ob the verb comes right after als: Er tut, als wäre er krank.
+* Sie tut so, als ob sie nichts wüsste.
+* Es sieht aus, als ob es regnen würde.
+* als wäre, als hätte
+> Er spricht, als ob er Professor wäre. | He talks as if he were a professor.
+> Es klingt, als hättest du Angst. | It sounds as if you were afraid.
+> Sie tut so, als ob sie lesen würde. | She is pretending to read.
+? Er tut so, als ob er krank ___. (sein) | He is pretending to be ill. | wäre || Sie singt, als ob sie ein Star ___. (sein) | She sings as if she were a star. | wäre
+? Du tust so, als ob du keine Zeit ___. (haben) | You act as if you had no time. | hättest || Er spielt, als ob er viel geübt ___. (haben) | He plays as if he had practised a lot. | hätte
+? Sie tut so, als ___ sie schlafen würde. | She is pretending to be asleep. | ob || Es sieht aus, als ___ es schneien würde. | It looks as if it were going to snow. | ob
+? Er tut, als ___ er der Chef. (sein, ohne ob) | He acts as if he were the boss. | wäre || Er tut, als ___ er kein Geld. (haben, ohne ob) | He acts as if he had no money. | hätte
+@ so-dass | so … dass, sodass: results
+= So + adjective, dass gives a result: Der Film war so gut, dass ich ihn zweimal sah. Sodass means so that as a result.
++ The verb goes to the end after dass.
+- Damit gives an aim, sodass gives a result.
+* so laut, dass ich nichts hörte
+* Es regnete, sodass das Konzert ausfiel.
+* solch / so viel: so viele Leute, dass …
+> Sie ist so begabt, dass sie jeden Preis gewinnt. | She is so gifted that she wins every prize.
+> Er lernte viel, sodass er bestand. | He studied a lot, so he passed.
+> Es war so voll, dass wir gingen. | It was so full that we left.
+? Das Buch war so spannend, ___ ich nicht schlief. | The book was so exciting that I did not sleep. | dass || Er war so müde, ___ er im Theater schlief. | He was so tired that he slept in the theatre. | dass
+? Der Chor sang ___ schön, dass alle weinten. | The choir sang so beautifully that everyone cried. | so || Die Prüfung war ___ schwer, dass viele durchfielen. | The exam was so hard that many failed. | so
+? Es regnete, ___ das Spiel ausfiel. (Ergebnis: sodass / damit) | It rained, so the match was cancelled. | sodass || Ich lerne, ___ ich die Prüfung bestehe. (Ziel: sodass / damit) | I am studying so that I pass the exam. | damit
+? Es war so laut, dass ich nichts ___. (hören, Vergangenheit) | It was so loud that I heard nothing. | hörte || Er war so schnell, dass er ___. (gewinnen, Vergangenheit) | He was so fast that he won. | gewann
+@ noun-endings | -ung, -heit, -keit: endings show the article
+= Nouns in -ung, -heit, -keit, -schaft, -tion, -tät and -ik are always die. Nouns in -chen and -lein are always das.
++ Hundreds of words. You never have to learn their article alone.
+- Nouns in -er for people and machines are der: der Maler, der Drucker.
+* die Bildung, die Freiheit, die Möglichkeit
+* das Mädchen, das Brötchen
+* der Lehrling, der Schmetterling: -ling is der
+> Die Ausstellung ist kostenlos. | The exhibition is free.
+> Die Wissenschaft braucht Geld. | Science needs money.
+> Das Kätzchen schläft. | The kitten is asleep.
+? ___ Prüfung (der, die, das) | the exam | die || ___ Freiheit (der, die, das) | the freedom | die
+? ___ Brötchen (der, die, das) | the bread roll | das || ___ Häuschen (der, die, das) | the little house | das
+? ___ Tradition (der, die, das) | the tradition | die || ___ Universität (der, die, das) | the university | die
+? ___ Schmetterling (der, die, das) | the butterfly | der || ___ Lehrling (der, die, das) | the apprentice | der
+@ adjective-building | -bar, -los, -voll, un-
+= Endings change the meaning: -bar = can be done, -los = without, -voll = full of. Un- makes the opposite.
++ Guessing new words when you read.
+- Not every un- word exists. The opposite of gut is schlecht.
+* essen → essbar: you can eat it
+* Arbeit → arbeitslos: without work
+* möglich → unmöglich
+> Der Text ist nicht lesbar. | The text is not legible.
+> Das Konzert ist kostenlos. | The concert is free.
+> Er ist sehr unzufrieden. | He is very dissatisfied.
+? Man kann es essen: Es ist ___. | You can eat it: it is edible. | essbar || Man kann es lesen: Es ist ___. | You can read it: it is legible. | lesbar
+? ohne Arbeit = ___ | without work | arbeitslos || ohne Kosten = ___ | without cost | kostenlos
+? nicht möglich = ___ | not possible | unmöglich || nicht zufrieden = ___ | not satisfied | unzufrieden
+? voller Wert = wert___ | full of value | voll || voller Sinn = sinn___ | full of meaning | voll
+@ nicht-nur | nicht nur … sondern auch
+= Sondern corrects a negative: nicht heute, sondern morgen. Nicht nur … sondern auch means not only … but also.
++ After nicht or kein.
+- Use aber if both parts are true: Er ist klein, aber stark.
+* nicht A, sondern B
+* nicht nur A, sondern auch B
+* A comma always stands before sondern.
+> Sie singt nicht nur, sondern tanzt auch. | She not only sings but also dances.
+> Das ist keine Oper, sondern ein Musical. | That is not an opera but a musical.
+> Er ist jung, aber sehr erfahren. | He is young but very experienced.
+? Das ist kein Roman, ___ ein Gedicht. (aber / sondern) | That is not a novel but a poem. | sondern || Der Kurs ist nicht heute, ___ morgen. (aber / sondern) | The course is not today but tomorrow. | sondern
+? Das Buch ist lang, ___ gut. (aber / sondern) | The book is long but good. | aber || Er ist klein, ___ sehr schnell. (aber / sondern) | He is small but very fast. | aber
+? Sie spielt nicht ___ Geige, sondern auch Klavier. | She plays not only the violin but also the piano. | nur || Der Film ist nicht ___ lang, sondern auch langweilig. | The film is not only long but also boring. | nur
+? Er malt nicht nur, sondern schreibt ___. | He not only paints but also writes. | auch || Es war nicht nur teuer, sondern ___ schlecht. | It was not only expensive but also bad. | auch

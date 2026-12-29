@@ -9,5 +9,6 @@
 - [X] T107 Clearer wording on every screen
 - [X] T108 Security rules for levels in `firestore.rules`
 - [X] T109 Unit, rules and browser tests
-- [ ] T110 BLOCKED German-language review of 300 new words and 20 lessons
-- [ ] T111 Write stages 2–6, 8–13, 15–25 and 27–40 (3,600 words), after the review of the first stages
+- [X] T110 Owner decided (2026-12-29): no German teacher; the owner reports mistakes while studying
+- [X] T111 Stages 2–6, 8–13 and 15–25: 2,200 words in `content/words/`, 110 lessons in `content/lessons/`
+- [ ] T112 Stages 27–40 of B2 (1,400 words)

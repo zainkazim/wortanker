@@ -1,0 +1,70 @@
+@ pronouns-accusative | mich, dich, ihn: who you see or love
+= After most verbs use mich, dich, ihn, sie, es, uns, euch, sie/Sie: Ich liebe dich.
++ Verbs such as sehen, kennen, lieben, anrufen, fragen, and the preposition für.
+- Only er changes a lot: er → ihn. Sie and es stay the same.
+* ich → mich, du → dich, er → ihn
+* wir → uns, ihr → euch
+* Things too: der Ball → Ich sehe ihn.
+> Ich kenne ihn gut. | I know him well.
+> Siehst du mich? | Do you see me?
+> Das Geschenk ist für euch. | The present is for you.
+? Ich liebe ___. (du) | I love you. | dich || Hörst du ___? (ich) | Can you hear me? | mich
+? Das ist Tom. Kennst du ___? | That is Tom. Do you know him? | ihn || Wo ist der Ball? Ich sehe ___ nicht. | Where is the ball? I do not see it. | ihn
+? Das ist Anna. Ich kenne ___ gut. | That is Anna. I know her well. | sie || Das Lied ist schön. Ich höre ___ oft. | The song is nice. I often hear it. | es
+? Besucht ihr ___ am Sonntag? (wir) | Are you visiting us on Sunday? | uns || Die Blumen sind für ___, Frau Klein. | The flowers are for you, Mrs Klein. | Sie
+@ pronouns-dative | mir, dir, ihm: who you help or thank
+= With some verbs and after mit, bei, von, zu use mir, dir, ihm, ihr, uns, euch, ihnen/Ihnen.
++ helfen, danken, gefallen, schmecken, wehtun, gehören.
+- Most other verbs take mich, dich, ihn.
+* ich → mir, du → dir
+* er → ihm, sie → ihr
+* Wie geht es Ihnen? – Mir geht es gut.
+> Kannst du mir helfen? | Can you help me?
+> Der Film gefällt ihr. | She likes the film.
+> Kommst du mit uns? | Are you coming with us?
+? Hilfst du ___? (ich) | Will you help me? | mir || Ich danke ___. (du) | I thank you. | dir
+? Wie geht es ___, Herr Klein? (Sie) | How are you, Mr Klein? | Ihnen || Mein Kopf tut ___ weh. (ich) | My head hurts. | mir
+? Tom ist krank. Wir helfen ___. | Tom is ill. We are helping him. | ihm || Das ist Anna. Das Buch gefällt ___. | That is Anna. She likes the book. | ihr
+? Möchtest du mit ___ spielen? (wir) | Would you like to play with us? | uns || Ich komme mit ___, Kinder. (ihr) | I am coming with you, children. | euch
+@ gern-lieber | gern, lieber, am liebsten
+= Gern = like doing, lieber = prefer, am liebsten = like most of all.
++ Activities, food and drink. The word follows the verb.
+- For people and things you can also use mögen: Ich mag Tiere.
+* Ich schwimme gern.
+* Ich wandere lieber als du.
+* Am liebsten tanze ich.
+> Ich spiele gern Fußball. | I like playing football.
+> Er liest lieber. | He prefers reading.
+> Am liebsten höre ich Musik. | Most of all I like listening to music.
+? Ich höre ___ Musik. Das ist mein Hobby. | I like listening to music. That is my hobby. | gern || Tanzt du ___? – Ja, sehr! | Do you like dancing? – Yes, very much! | gern
+? Ich schwimme gern, aber ich wandere noch ___. | I like swimming, but I like hiking even more. | lieber || Trinkst du ___ Tee oder Kaffee? | Do you prefer tea or coffee? | lieber
+? ___ liebsten spiele ich Klavier. | Most of all I like playing the piano. | Am || Was machst du am ___? | What do you like doing most? | liebsten
+? Ich fahre lieber Rad ___ Auto. | I prefer cycling to driving. | als || Er kocht lieber ___ sie. | He likes cooking more than she does. | als
+@ compound-nouns | Long words are easy: das Schlafzimmer
+= Put two nouns together to make one word. The last part decides the article: der Schlaf + das Zimmer = das Schlafzimmer.
++ Very common in German.
+- Sometimes -s- or -n- comes in between: der Geburtstag, das Straßenfest.
+* das Haus + die Tür = die Haustür
+* die Hand + der Schuh = der Handschuh
+* The last part also gives the main meaning.
+> Die Haustür ist offen. | The front door is open.
+> Der Handschuh ist nass. | The glove is wet.
+> Das Kinderbuch ist lustig. | The children's book is funny.
+? ___ Haustür (das Haus + die Tür) | the front door | die || ___ Handtasche (die Hand + die Tasche) | the handbag | die
+? ___ Fußball (der Fuß + der Ball) | the football | der || ___ Apfelsaft (der Apfel + der Saft) | the apple juice | der
+? ___ Wörterbuch (die Wörter + das Buch) | the dictionary | das || ___ Schlafzimmer (der Schlaf + das Zimmer) | the bedroom | das
+? die Kinder + das Zimmer = das ___ | the children's room | Kinderzimmer || die Tomaten + die Suppe = die ___ | the tomato soup | Tomatensuppe
+@ jobs-in | der Lehrer, die Lehrerin
+= Add -in for a woman: der Lehrer, die Lehrerin. In the plural -innen.
++ Jobs, nationalities and roles.
+- Some add an umlaut: der Arzt, die Ärztin; der Koch, die Köchin.
+* No article for your own job: Ich bin Lehrerin.
+* der Freund, die Freundin, die Freundinnen
+* Some jobs use Frau: der Kaufmann, die Kauffrau
+> Meine Mutter ist Verkäuferin. | My mother is a shop assistant.
+> Die Ärztin ist sehr nett. | The doctor is very nice.
+> Er ist Student. | He is a student.
+? Sie ist ___. (der Lehrer) | She is a teacher. | Lehrerin || Anna ist ___. (der Student) | Anna is a student. | Studentin
+? Frau Klein ist ___. (der Arzt) | Mrs Klein is a doctor. | Ärztin || Meine Tante ist ___. (der Koch) | My aunt is a cook. | Köchin
+? die Freundin, zwei ___ | the friend, two friends (female) | Freundinnen || die Lehrerin, drei ___ | the teacher, three teachers (female) | Lehrerinnen
+? Ich bin ___ von Beruf. (Lehrer / ein Lehrer) | I am a teacher by profession. | Lehrer || Er ist ___. (Kellner / ein Kellner) | He is a waiter. | Kellner

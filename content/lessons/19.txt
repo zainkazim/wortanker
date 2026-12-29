@@ -1,0 +1,70 @@
+@ da-words | darauf, damit, darüber
+= For a thing, do not say auf es. Use da- + preposition: Ich warte darauf. For a person use the pronoun: auf ihn.
++ Verbs with a fixed preposition.
+- If the preposition starts with a vowel, add r: darauf, daran, darüber.
+* mit dem Auto → damit
+* auf den Brief → darauf
+* mit dem Freund → mit ihm
+> Ich freue mich darauf. | I am looking forward to it.
+> Er denkt nie daran. | He never thinks of it.
+> Wir haben darüber gesprochen. | We have talked about it.
+? Der Urlaub beginnt bald. Ich freue mich ___. (sich freuen auf) | The holiday begins soon. I am looking forward to it. | darauf || Das war der Streit. Wir sprechen nicht ___. (sprechen über) | That was the argument. We do not talk about it. | darüber
+? Hier ist der Schlüssel. ___ öffnest du die Tür. (öffnen mit) | Here is the key. You open the door with it. | Damit || Das Geschenk ist schön. Ich danke dir ___. (danken für) | The present is nice. I thank you for it. | dafür
+? Das ist mein Freund. Ich warte ___. (auf ihn / darauf) | That is my friend. I am waiting for him. | auf ihn || Das ist meine Frau. Ich denke oft ___. (an sie / daran) | That is my wife. I often think of her. | an sie
+? Der Termin ist wichtig. Denk bitte ___! (denken an) | The appointment is important. Please think of it! | daran || Die Hochzeit war schön. Sie erzählt oft ___. (erzählen von) | The wedding was lovely. She often talks about it. | davon
+@ wo-words | Worauf wartest du? Auf wen?
+= To ask about a thing use wo- + preposition: Worauf wartest du? About a person: Auf wen wartest du?
++ Questions with a fixed preposition.
+- In conversation you will also hear Auf was? It is informal.
+* mit → womit, für → wofür, von → wovon
+* With a vowel add r: worauf, woran, worüber
+* The preposition stays the same as with the verb.
+> Worüber sprecht ihr? | What are you talking about?
+> An wen denkst du? | Who are you thinking of?
+> Wofür interessierst du dich? | What are you interested in?
+? ___ wartest du? – Auf den Bus. | What are you waiting for? – For the bus. | Worauf || ___ denkst du? – An den Urlaub. | What are you thinking of? – Of the holiday. | Woran
+? ___ sprecht ihr? – Über das Wetter. | What are you talking about? – About the weather. | Worüber || ___ fährst du? – Mit dem Zug. | How are you travelling? – By train. | Womit
+? Auf ___ wartest du? – Auf meinen Bruder. | Who are you waiting for? – For my brother. | wen || Mit ___ sprichst du? – Mit meiner Mutter. | Who are you talking to? – To my mother. | wem
+? ___ interessierst du dich? – Für Musik. | What are you interested in? – In music. | Wofür || ___ träumst du? – Von einem Haus. | What are you dreaming of? – Of a house. | Wovon
+@ reflexive-dative | Ich wasche mir die Hände
+= If the sentence also has an object, the reflexive word is dative: Ich wasche mich, but Ich wasche mir die Hände.
++ Body, clothes, wishes, and verbs like sich merken, sich vorstellen.
+- Only ich and du show the difference: mir, dir. All others stay the same.
+* mich / dich: no other object
+* mir / dir: with another object
+* er wäscht sich, er wäscht sich die Hände
+> Ich putze mir die Zähne. | I am brushing my teeth.
+> Was wünschst du dir? | What do you wish for?
+> Ich kann mir das nicht vorstellen. | I cannot imagine that.
+? Ich wasche ___ die Haare. (mich / mir) | I am washing my hair. | mir || Ich ziehe ___ einen Mantel an. (mich / mir) | I am putting on a coat. | mir
+? Ich wasche ___ jeden Morgen. (mich / mir) | I wash every morning. | mich || Ich ziehe ___ schnell an. (mich / mir) | I get dressed quickly. | mich
+? Putzt du ___ die Zähne? (dich / dir) | Are you brushing your teeth? | dir || Was wünschst du ___ zum Geburtstag? (dich / dir) | What would you like for your birthday? | dir
+? Ich kann ___ das nicht vorstellen. | I cannot imagine that. | mir || Kannst du ___ die Nummer merken? | Can you remember the number? | dir
+@ adjective-nouns | der Bekannte, ein Bekannter
+= Some words for people are adjectives used as nouns. They get a capital letter but keep adjective endings.
++ bekannt, verwandt, deutsch, erwachsen, jugendlich, krank, arbeitslos.
+- Other nationalities are normal nouns: der Italiener, der Pole.
+* der Bekannte, ein Bekannter
+* die Bekannte, eine Bekannte
+* plural: die Bekannten, but Bekannte without an article
+> Ein Verwandter von mir wohnt in Bonn. | A relative of mine lives in Bonn.
+> Die Deutschen trinken viel Kaffee. | Germans drink a lot of coffee.
+> Sie ist eine alte Bekannte. | She is an old acquaintance.
+? Er ist ein ___ von mir. (bekannt) | He is an acquaintance of mine. | Bekannter || Mein Mann ist ___. (deutsch) | My husband is a German. | Deutscher
+? Der ___ wohnt in Köln. (verwandt) | The relative lives in Cologne. | Verwandte || Der ___ schläft. (krank) | The sick man is asleep. | Kranke
+? Sie ist eine ___. (deutsch) | She is a German. | Deutsche || Das ist eine ___ von mir. (verwandt) | That is a relative of mine. | Verwandte
+? Die ___ zahlen zehn Euro. (erwachsen) | The adults pay ten euros. | Erwachsenen || Die ___ treffen sich im Park. (jugendlich) | The young people meet in the park. | Jugendlichen
+@ einander | einander: each other
+= With a preposition, join it to einander: miteinander, füreinander, voneinander. Without a preposition use sich or uns.
++ When two or more people do the same to each other.
+- Do not separate it: miteinander is one word.
+* Wir lieben uns. = we love each other
+* Wir sprechen miteinander.
+* Sie denken aneinander.
+> Sie reden nicht mehr miteinander. | They no longer talk to each other.
+> Wir sind füreinander da. | We are there for each other.
+> Sie haben viel voneinander gelernt. | They have learned a lot from each other.
+? Wir sprechen oft ___. (sprechen mit) | We often talk to each other. | miteinander || Sie warten ___. (warten auf) | They wait for each other. | aufeinander
+? Sie sorgen ___. (sorgen für) | They look after each other. | füreinander || Wir denken oft ___. (denken an) | We often think of each other. | aneinander
+? Wir lieben ___. (sich) | We love each other. | uns || Kennt ihr ___ schon? (sich) | Do you know each other already? | euch
+? Sie lernen viel ___. (lernen von) | They learn a lot from each other. | voneinander || Die Kinder sitzen ___. (sitzen neben) | The children sit next to each other. | nebeneinander

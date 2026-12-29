@@ -1,0 +1,70 @@
+@ sein-perfekt | Ich bin gefahren: Perfekt with sein
+= Verbs of movement from A to B and verbs of change use sein: Ich bin nach Rom geflogen.
++ fahren, fliegen, gehen, kommen, reisen, aufstehen, einschlafen, werden.
+- Bleiben and sein also use sein: Ich bin geblieben. Ich bin gewesen.
+* Ich bin gefahren, du bist gefahren, er ist gefahren
+* With an object the verb takes haben: Ich habe das Auto gefahren.
+* The participle goes to the end.
+> Wir sind ans Meer gefahren. | We went to the sea.
+> Der Zug ist schon abgefahren. | The train has already left.
+> Wie lange bist du geblieben? | How long did you stay?
+? Wir ___ nach Wien gefahren. | We went to Vienna. | sind || Ich ___ mit dem Zug gekommen. | I came by train. | bin
+? Wir ___ ein Hotel gebucht. | We booked a hotel. | haben || Er ___ viele Fotos gemacht. | He took many photos. | hat
+? Das Flugzeug ist pünktlich ___. (landen) | The plane landed on time. | gelandet || Wann bist du ___? (losfahren) | When did you set off? | losgefahren
+? Wir ___ eine Woche in Rom geblieben. | We stayed in Rome for a week. | sind || Ich ___ noch nie in Paris gewesen. | I have never been to Paris. | bin
+@ holiday-places | ans Meer, in die Berge, auf die Insel
+= To the edge of water: an (ans Meer). Into an area: in (in die Berge, in den Wald). Onto an island: auf (auf die Insel).
++ Wohin with the accusative, wo with the dative.
+- Cities and most countries keep nach: nach Berlin, nach Spanien.
+* ans Meer / am Meer
+* in die Berge / in den Bergen
+* auf die Insel / auf der Insel
+> Wir fahren ans Meer. | We are going to the sea.
+> Im Sommer sind wir am See. | In summer we are at the lake.
+> Er wandert in den Bergen. | He is hiking in the mountains.
+? Wir fahren ___ Meer. (an + das) | We are going to the sea. | ans || Wir gehen ___ Strand. (an + den) | We are going to the beach. | an den
+? Sie fährt in ___ Berge. (wohin? plural) | She is going to the mountains. | die || Sie wandert in ___ Bergen. (wo? plural) | She is hiking in the mountains. | den
+? Wir sind ___ Meer. (an + dem) | We are at the sea. | am || Das Hotel liegt ___ See. (an + dem) | The hotel is by the lake. | am
+? Wir fahren ___ eine Insel. (auf / in) | We are going to an island. | auf || Wir gehen ___ den Wald. (auf / in) | We are going into the forest. | in
+@ superlative-noun | der höchste Berg
+= Before a noun the superlative is -st- or -est- plus the normal ending: der höchste Berg, die schönste Insel.
++ With der, die, das and mein.
+- Irregular: der beste, der nächste, der höchste, der größte.
+* schön → der schönste Strand
+* alt → die älteste Kirche
+* Without a noun after it: Dieser Berg ist am höchsten.
+> Das ist der längste Fluss in Europa. | That is the longest river in Europe.
+> Wo ist die nächste Tankstelle? | Where is the nearest petrol station?
+> Das war mein bester Urlaub. | That was my best holiday.
+? der ___ Strand (schön) | the most beautiful beach | schönste || das ___ Hotel (billig) | the cheapest hotel | billigste
+? die ___ Kirche (alt) | the oldest church | älteste || das ___ Zimmer (groß) | the largest room | größte
+? der ___ Berg (hoch) | the highest mountain | höchste || das ___ Restaurant (gut) | the best restaurant | beste
+? Dieser Fluss ist ___ längsten. | This river is the longest. | am || Im Juli ist es am ___. (warm) | It is warmest in July. | wärmsten
+@ weather-es | Es regnet, es gibt, es ist
+= Weather, time and existence use es as the subject: es regnet, es ist kalt, es gibt viel Schnee.
++ Weather, time of day and es gibt.
+- After es gibt always use the accusative: Es gibt einen Strand.
+* Es regnet. Es schneit. Es ist windig.
+* If another word comes first, es follows the verb: Heute regnet es.
+* es gibt = there is and there are
+> Es ist heute sehr neblig. | It is very foggy today.
+> Morgen schneit es. | It will snow tomorrow.
+> Es gibt hier keinen Parkplatz. | There is no parking space here.
+? ___ regnet den ganzen Tag. | It is raining all day. | Es || Heute ist ___ sehr warm. | It is very warm today. | es
+? Es ___ hier viele Seen. | There are many lakes here. | gibt || In der Altstadt ___ es viele Cafés. | There are many cafés in the old town. | gibt
+? Es gibt ___ Strand. (ein, der Strand) | There is a beach. | einen || Es gibt ___ Bahnhof. (kein, der Bahnhof) | There is no station. | keinen
+? Morgen ___. (regnen) | It will rain tomorrow. | regnet es || Im Januar ___ oft. (schneien) | It often snows in January. | schneit es
+@ participle-irregular | Irregular participles: gesehen, geschrieben
+= Many common verbs have a participle in -en, often with a new vowel: schreiben → geschrieben.
++ Learn them in groups with the same vowel.
+- A small mixed group has a new vowel and -t: gebracht, gedacht, gekannt.
+* ei → ie: schreiben, geschrieben; bleiben, geblieben
+* e → o: helfen, geholfen; sprechen, gesprochen
+* i → u: finden, gefunden; trinken, getrunken
+> Ich habe eine Postkarte geschrieben. | I have written a postcard.
+> Wir haben viel gesehen. | We saw a lot.
+> Hast du den Ausweis gefunden? | Have you found the ID card?
+? Ich habe eine E-Mail ___. (schreiben) | I have written an email. | geschrieben || Wir sind drei Tage ___. (bleiben) | We stayed for three days. | geblieben
+? Hast du den Pass ___? (finden) | Have you found the passport? | gefunden || Wir haben Wein ___. (trinken) | We drank wine. | getrunken
+? Er hat uns ___. (helfen) | He helped us. | geholfen || Hast du mit ihr ___? (sprechen) | Have you spoken to her? | gesprochen
+? Ich habe dir etwas ___. (mitbringen) | I have brought you something. | mitgebracht || Daran habe ich nicht ___. (denken) | I did not think of that. | gedacht

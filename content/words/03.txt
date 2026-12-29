@@ -1,0 +1,105 @@
+# Home, clothes and things
+[nouns]
+das Bett|+en|bed|Das Kind liegt im ___.|The child is lying in bed.
+der Stuhl|Stühle|chair|Der ___ ist kaputt.|The chair is broken.
+der Schrank|Schränke|cupboard,wardrobe|Die Jacke ist im ___.|The jacket is in the wardrobe.
+das Sofa|+s|sofa,couch|Wir sitzen auf dem ___.|We are sitting on the sofa.
+die Lampe|+n|lamp|Die ___ ist an.|The lamp is on.
+das Regal|+e|shelf|Die Bücher stehen im ___.|The books are on the shelf.
+der Teppich|+e|carpet,rug|Der ___ ist blau.|The carpet is blue.
+das Fenster|=|window|Bitte mach das ___ zu!|Please close the window!
+die Wand|Wände|wall|Das Bild hängt an der ___.|The picture is hanging on the wall.|inside a room
+das Bild|+er|picture,painting|Das ___ ist sehr schön.|The picture is very beautiful.
+das Bad|Bäder|bathroom,bath|Das ___ ist klein.|The bathroom is small.|room
+die Dusche|+n|shower|Die ___ ist kalt.|The shower is cold.
+die Toilette|+n|toilet|Wo ist die ___, bitte?|Where is the toilet, please?
+das Wohnzimmer|=|living room|Der Fernseher steht im ___.|The TV is in the living room.
+das Schlafzimmer|=|bedroom|Mein Bett steht im ___.|My bed is in the bedroom.
+der Balkon|+s|balcony|Im Sommer sitzen wir auf dem ___.|In summer we sit on the balcony.
+der Garten|Gärten|garden|Die Kinder spielen im ___.|The children are playing in the garden.
+der Keller|=|cellar,basement|Mein Fahrrad steht im ___.|My bicycle is in the cellar.
+das Dach|Dächer|roof|Die Katze sitzt auf dem ___.|The cat is sitting on the roof.
+der Boden|Böden|floor,ground|Das Buch liegt auf dem ___.|The book is lying on the floor.
+die Treppe|+n|stairs,staircase|Die ___ ist sehr alt.|The stairs are very old.
+der Aufzug|Aufzüge|lift,elevator|Der ___ ist leider kaputt.|Unfortunately the lift is broken.
+der Fernseher|=|television,TV,TV set|Der ___ ist zu laut.|The TV is too loud.
+das Radio|+s|radio|Ich höre gern ___.|I like listening to the radio.
+der Computer|=|computer|Mein ___ ist langsam.|My computer is slow.
+das Handy|+s|mobile phone,mobile,cell phone|Wo ist mein ___?|Where is my mobile phone?
+die Maschine|+n|machine|Die ___ ist neu.|The machine is new.
+die Waschmaschine|+n|washing machine|Die ___ steht im Keller.|The washing machine is in the cellar.
+der Herd|+e|cooker,stove|Der Topf steht auf dem ___.|The pot is on the stove.
+der Topf|Töpfe|pot,saucepan|Die Suppe ist im ___.|The soup is in the pot.
+die Seife|+n|soap|Hier ist die ___ für die Hände.|Here is the soap for your hands.
+das Handtuch|Handtücher|towel|Ich brauche ein ___.|I need a towel.
+der Spiegel|=|mirror|Sie sieht in den ___.|She is looking in the mirror.
+die Tasche|+n|bag,pocket|Meine ___ ist schwer.|My bag is heavy.
+der Koffer|=|suitcase|Der ___ ist zu schwer.|The suitcase is too heavy.
+die Brille|+n|glasses,pair of glasses|Ohne ___ sehe ich nichts.|Without glasses I cannot see anything.
+der Stift|+e|pen,pencil|Hast du einen ___ für mich?|Do you have a pen for me?
+das Papier|+e|paper|Ich brauche ein Blatt ___.|I need a sheet of paper.
+das Heft|+e|exercise book,notebook|Schreib das bitte in dein ___.|Please write that in your exercise book.
+das Ding|+e|thing,object|Was ist das für ein ___?|What kind of thing is that?
+die Hose|+n|trousers,pair of trousers,pants|Die ___ ist zu lang.|The trousers are too long.
+das Hemd|+en|shirt|Er trägt ein weißes ___.|He is wearing a white shirt.
+das Kleid|+er|dress|Das ___ ist sehr schön.|The dress is very beautiful.
+der Rock|Röcke|skirt|Der ___ ist kurz.|The skirt is short.
+die Jacke|+n|jacket|Nimm deine ___ mit!|Take your jacket with you!
+der Mantel|Mäntel|coat|Im Winter trage ich einen ___.|In winter I wear a coat.
+der Pullover|=|pullover,sweater,jumper|Der ___ ist warm.|The pullover is warm.
+der Schuh|+e|shoe|Der ___ ist zu klein.|The shoe is too small.
+die Socke|+n|sock|Hier liegt nur eine ___.|There is only one sock here.
+der Hut|Hüte|hat|Mein Opa trägt einen ___.|My grandpa wears a hat.
+[verbs]
+stehen|steht|hat gestanden|stand|stand,be standing|Im Bus muss ich oft ___.|I often have to stand on the bus.
+liegen|liegt|hat gelegen|lag|lie,be lying|Du musst im Bett ___.|You have to lie in bed.|position
+legen|~|lay,put down flat|Du kannst das Buch auf den Tisch ___.|You can lay the book on the table.|movement
+hängen|hängt|hat gehangen|hing|hang,be hanging|Das Bild soll hier ___.|The picture should hang here.
+putzen|~|clean|Ich muss das Bad ___.|I have to clean the bathroom.
+waschen|wäscht|hat gewaschen|wusch|wash|Ich muss die Hose ___.|I have to wash the trousers.
+auf+räumen|~|tidy up,tidy,clear up|Du musst dein Zimmer ___.|You have to tidy up your room.
+tragen|trägt|hat getragen|trug|wear,carry|Kannst du die Tasche ___?|Can you carry the bag?
+anziehen|zieht an|hat angezogen|zog an|put on,dress|Du musst eine Jacke ___.|You have to put on a jacket.
+ausziehen|zieht aus|hat ausgezogen|zog aus|take off,undress|Bitte die Schuhe ___!|Please take off your shoes!|clothes
+auf+machen|~|open,open up|Kannst du das Fenster ___?|Can you open the window?|everyday word
+zu+machen|~|close,shut|Kannst du bitte die Tür ___?|Can you close the door, please?|everyday word
+an+machen|~|turn on,switch on|Kannst du die Lampe ___?|Can you turn on the lamp?
+aus+machen|~|turn off,switch off|Bitte das Radio ___!|Please turn off the radio!
+duschen|~|shower,have a shower,take a shower|Ich will noch schnell ___.|I just want to have a quick shower.
+baden|~|have a bath,bathe|Das Kind möchte ___.|The child would like to have a bath.
+schlafen|schläft|hat geschlafen|schlief|sleep|Ich kann nicht ___.|I cannot sleep.
+bauen|~|build|Sie wollen ein Haus ___.|They want to build a house.
+benutzen|~|use|Darf ich dein Handy ___?|May I use your phone?
+funktionieren|~|work,function|Der Computer muss heute ___.|The computer has to work today.|a machine works
+zeigen|~|show|Kannst du mir das Bild ___?|Can you show me the picture?
+kaputtgehen|geht kaputt|ist kaputtgegangen|ging kaputt|break,get broken|Das Glas kann leicht ___.|The glass can easily break.|by itself
+[adjectives]
+kaputt|broken,not working|Mein Handy ist ___.|My phone is broken.
+sauber|clean|Die Küche ist ___.|The kitchen is clean.
+schmutzig|dirty|Meine Schuhe sind ___.|My shoes are dirty.
+hell|bright,light|Das Zimmer ist sehr ___.|The room is very bright.
+dunkel|dark|Im Keller ist es ___.|It is dark in the cellar.
+rot|red|Die Tomate ist ___.|The tomato is red.
+blau|blue|Der Teppich ist ___.|The carpet is blue.
+grün|green|Der Stuhl ist ___.|The chair is green.
+gelb|yellow|Die Banane ist ___.|The banana is yellow.
+schwarz|black|Mein Mantel ist ___.|My coat is black.
+weiß|white|Die Wand ist ___.|The wall is white.
+braun|brown|Der Tisch ist ___.|The table is brown.
+grau|grey,gray|Der Hut ist ___.|The hat is grey.
+bunt|colourful,colorful|Das Kleid ist sehr ___.|The dress is very colourful.
+lang|long|Die Hose ist zu ___.|The trousers are too long.
+kurz|short|Der Rock ist ___.|The skirt is short.|not long
+breit|wide,broad|Das Bett ist zwei Meter ___.|The bed is two metres wide.
+schwer|heavy|Der Koffer ist sehr ___.|The suitcase is very heavy.
+leicht|light,easy|Die Tasche ist ganz ___.|The bag is quite light.|not heavy
+[others]
+hier:adverb|here|Mein Zimmer ist ___.|My room is here.||adverb_first|Hier ___ in der Küche. (wir essen)~Here in the kitchen is where we eat.~essen wir|Hier ___ keine Lampe. (es gibt)~There is no lamp here.~gibt es
+dort:adverb|there,over there|Die Toilette ist ___.|The toilet is over there.||adverb_first|Dort ___ mein Auto. (es steht: mein Auto)~My car is over there.~steht|Dort ___ ein Sofa. (wir haben)~We have a sofa there.~haben wir
+oben:adverb|upstairs,above,at the top|Das Schlafzimmer ist ___.|The bedroom is upstairs.||adverb_fixed|Das Dach ist ___. (oben / unten)~The roof is at the top.~oben|Er wohnt im 5. Stock, ganz ___. (unten / oben)~He lives on the fifth floor, right at the top.~oben
+unten:adverb|downstairs,below,at the bottom|Der Keller ist ___.|The cellar is downstairs.||adverb_fixed|Der Keller ist ___ im Haus. (oben / unten)~The cellar is at the bottom of the house.~unten|Ich warte ___ an der Tür, nicht im 3. Stock. (oben / unten)~I am waiting downstairs at the door, not on the third floor.~unten
+links:adverb|left,on the left|Das Bad ist ___.|The bathroom is on the left.||adverb_fixed|Nicht rechts, sondern ___! (links / oben)~Not right, but left!~links|Das Herz ist ___. (rechts / links)~The heart is on the left.~links
+rechts:adverb|right,on the right|Die Küche ist ___.|The kitchen is on the right.||adverb_fixed|Nicht links, sondern ___! (rechts / unten)~Not left, but right!~rechts|In Deutschland fährt man ___. (links / rechts)~In Germany people drive on the right.~rechts
+auf:preposition|on,on top of|Das Buch liegt ___ dem Tisch.|The book is on the table.||prep_two_way|Die Tasse steht auf ___ Tisch. (der Tisch, wo?)~The cup is on the table.~dem|Ich stelle die Tasse auf ___ Tisch. (der Tisch, wohin?)~I put the cup on the table.~den
+unter:preposition|under,below|Die Katze liegt ___ dem Bett.|The cat is lying under the bed.||prep_two_way|Der Schuh ist unter ___ Bett. (das Bett, wo?)~The shoe is under the bed.~dem|Die Katze geht unter ___ Tisch. (der Tisch, wohin?)~The cat goes under the table.~den
+neben:preposition|next to,beside|Die Lampe steht ___ dem Sofa.|The lamp is next to the sofa.||prep_two_way|Der Stuhl steht neben ___ Schrank. (der Schrank, wo?)~The chair is next to the cupboard.~dem|Stell den Stuhl neben ___ Schrank! (der Schrank, wohin?)~Put the chair next to the cupboard!~den

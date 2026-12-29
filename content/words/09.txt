@@ -1,0 +1,105 @@
+# Body, health and looks
+[nouns]
+die Erkältung|+en|cold|Ich habe eine starke ___.|I have a bad cold.|illness
+die Grippe|+n|flu,influenza|Sie liegt mit ___ im Bett.|She is in bed with flu.
+der Husten|-|cough|Ich habe ___ und Fieber.|I have a cough and a fever.
+der Schnupfen|-|cold in the nose,runny nose,cold|Das Kind hat ___.|The child has a runny nose.|only the nose
+die Tablette|+n|tablet,pill|Nehmen Sie jeden Morgen eine ___!|Take one tablet every morning!
+die Salbe|+n|ointment,cream|Die ___ ist für die Haut.|The ointment is for the skin.
+das Pflaster|=|plaster,band-aid|Ich brauche ein ___ für den Finger.|I need a plaster for my finger.
+die Praxis|Praxen|doctor's practice,doctor's surgery,practice|Die ___ ist bis zwölf geöffnet.|The doctor's practice is open until twelve.
+die Ärztin|+nen|doctor|Die ___ ist sehr nett.|The doctor is very nice.|female
+der Zahnarzt|Zahnärzte|dentist|Ich habe Angst vor dem ___.|I am afraid of the dentist.
+der Patient|+en|patient|Der ___ wartet schon.|The patient is already waiting.
+die Krankenschwester|+n|nurse|Die ___ bringt die Tabletten.|The nurse brings the tablets.|female
+das Wartezimmer|=|waiting room|Bitte warten Sie im ___!|Please wait in the waiting room!
+die Sprechstunde|+n|surgery hours,consultation hours,office hours|Heute ist keine ___.|There are no consultation hours today.
+die Krankenkasse|+n|health insurance company,health insurance|Die ___ bezahlt die Brille nicht.|The health insurance company does not pay for the glasses.
+der Notfall|Notfälle|emergency|Im ___ rufen Sie 112!|In an emergency call 112!
+der Krankenwagen|=|ambulance|Der ___ kommt sofort.|The ambulance is coming immediately.
+das Blut|-|blood|Auf dem Hemd ist ___.|There is blood on the shirt.
+die Haut|Häute|skin|Meine ___ ist sehr trocken.|My skin is very dry.
+der Knochen|=|bone|Der ___ ist gebrochen.|The bone is broken.
+das Knie|=|knee|Mein ___ tut weh.|My knee hurts.
+die Schulter|+n|shoulder|Meine linke ___ tut weh.|My left shoulder hurts.
+die Brust|Brüste|chest,breast|Er hat Schmerzen in der ___.|He has pain in his chest.
+der Magen|Mägen|stomach|Mein ___ ist leer.|My stomach is empty.|the organ inside
+die Zunge|+n|tongue|Zeigen Sie bitte die ___!|Please show me your tongue!
+die Lippe|+n|lip|Meine ___ ist trocken.|My lip is dry.
+der Zeh|+en|toe|Mein großer ___ tut weh.|My big toe hurts.
+die Stirn|+en|forehead|Deine ___ ist heiß.|Your forehead is hot.
+der Bart|Bärte|beard|Mein Vater trägt einen ___.|My father has a beard.
+die Frisur|+en|hairstyle,haircut|Deine neue ___ ist toll!|Your new hairstyle is great!
+der Friseur|+e|hairdresser,barber|Ich gehe morgen zum ___.|I am going to the hairdresser tomorrow.|male
+die Zahnbürste|+n|toothbrush|Ich habe meine ___ vergessen.|I have forgotten my toothbrush.
+die Zahnpasta|Zahnpasten|toothpaste|Die ___ ist fast leer.|The toothpaste is almost empty.
+die Bürste|+n|brush|Die ___ ist für die Schuhe.|The brush is for the shoes.
+das Shampoo|+s|shampoo|Dieses ___ riecht gut.|This shampoo smells good.
+der Kamm|Kämme|comb|Hast du einen ___ für mich?|Do you have a comb for me?
+die Diät|+en|diet|Ich mache eine ___.|I am on a diet.
+das Gewicht|+e|weight|Das ___ des Koffers ist zu hoch.|The weight of the suitcase is too high.
+der Stress|-|stress|Ich habe gerade viel ___.|I have a lot of stress at the moment.
+die Ruhe|-|quiet,peace,rest|Der Patient braucht ___.|The patient needs rest.
+die Energie|+n|energy|Heute habe ich keine ___.|Today I have no energy.
+das Training|+s|training,workout|Das ___ beginnt um sechs.|The training begins at six.
+das Fitnessstudio|+s|gym,fitness centre,fitness studio|Ich gehe zweimal pro Woche ins ___.|I go to the gym twice a week.
+die Mode|+n|fashion|Sie interessiert sich für ___.|She is interested in fashion.
+der Anzug|Anzüge|suit|Zur Hochzeit trägt er einen ___.|He is wearing a suit to the wedding.|men's clothes
+die Bluse|+n|blouse|Sie trägt eine weiße ___.|She is wearing a white blouse.
+das T-Shirt|+s|T-shirt|Im Sommer trage ich ein ___.|In summer I wear a T-shirt.
+der Stiefel|=|boot|Der linke ___ ist nass.|The left boot is wet.
+der Handschuh|+e|glove|Hier liegt ein ___.|There is a glove here.
+der Schal|+s|scarf|Es ist kalt, nimm einen ___ mit!|It is cold, take a scarf with you!
+die Mütze|+n|cap,woolly hat|Im Winter trage ich eine ___.|In winter I wear a woolly hat.
+der Gürtel|=|belt|Der ___ ist zu lang.|The belt is too long.
+der Ring|+e|ring|Der ___ ist aus Gold.|The ring is made of gold.
+der Schmuck|-|jewellery,jewelry|Sie trägt gern ___.|She likes wearing jewellery.
+die Operation|+en|operation,surgery|Die ___ dauert zwei Stunden.|The operation takes two hours.
+der Unterarm|+e|forearm|Mein rechter ___ tut weh.|My right forearm hurts.
+[verbs]
+husten|~|cough|Ich muss die ganze Nacht ___.|I have to cough all night.
+untersuchen|~|examine,investigate|Die Ärztin muss Sie ___.|The doctor has to examine you.
+verschreiben|verschreibt|hat verschrieben|verschrieb|prescribe|Ich kann Ihnen Tabletten ___.|I can prescribe you tablets.
+bluten|~|bleed|Die Nase kann leicht ___.|The nose can easily bleed.
+fallen|fällt|ist gefallen|fiel|fall|Vorsicht, du kannst ___!|Careful, you can fall!
+brechen|bricht|hat gebrochen|brach|break|Man kann sich leicht den Arm ___.|You can easily break your arm.|a bone or a promise
+sich verletzen|~|hurt oneself,injure oneself,get hurt|Du kannst dich mit dem Messer ___.|You can hurt yourself with the knife.|with sich
+sich fühlen|~|feel|Bald werden Sie sich besser ___.|You will soon feel better.|with sich
+sich aus+ruhen|~|rest,have a rest|Du musst dich jetzt ___.|You have to rest now.|with sich
+sich erholen|~|recover,relax|Im Urlaub will ich mich ___.|I want to relax on holiday.|with sich
+sich bewegen|~|move,exercise|Sie müssen sich mehr ___.|You have to move more.|with sich
+sich kämmen|~|comb one's hair|Ich muss mich noch ___.|I still have to comb my hair.|with sich
+sich rasieren|~|shave|Er muss sich jeden Tag ___.|He has to shave every day.|with sich
+sich umziehen|zieht sich um|hat umgezogen|zog sich um|get changed,change clothes|Ich will mich schnell ___.|I just want to get changed quickly.|with sich
+passen|~|fit,suit|Die Hose muss gut ___.|The trousers have to fit well.
+atmen|~|breathe|Bitte tief ___!|Please breathe deeply!
+trainieren|~|train,work out,practise|Ich will dreimal pro Woche ___.|I want to train three times a week.
+achten|~|pay attention,watch|Du musst auf deine Gesundheit ___.|You have to pay attention to your health.|with auf
+auf+passen|~|take care,look after,watch out|Kannst du auf das Baby ___?|Can you look after the baby?|with auf
+springen|springt|ist gesprungen|sprang|jump|Er kann sehr hoch ___.|He can jump very high.
+rennen|rennt|ist gerannt|rannte|run,race|Im Flur darf man nicht ___.|You are not allowed to run in the corridor.|very fast
+sterben|stirbt|ist gestorben|starb|die|Ohne Wasser muss die Pflanze ___.|Without water the plant must die.
+[adjectives]
+erkältet|having a cold,with a cold|Ich bin seit Montag ___.|I have had a cold since Monday.
+schwach|weak|Nach der Grippe war ich noch ___.|After the flu I was still weak.
+fit|fit|Mein Opa ist noch sehr ___.|My grandpa is still very fit.
+schwanger|pregnant|Meine Schwester ist ___.|My sister is pregnant.
+blass|pale|Du bist ja ganz ___!|You are very pale!
+schlimm|bad,terrible,serious|Der Unfall war sehr ___.|The accident was very bad.
+hübsch|pretty|Das Kleid ist sehr ___.|The dress is very pretty.
+hässlich|ugly|Ich finde den Hut ___.|I find the hat ugly.
+attraktiv|attractive|Er ist jung und ___.|He is young and attractive.
+elegant|elegant|Der Anzug ist sehr ___.|The suit is very elegant.
+bequem|comfortable|Die Schuhe sind sehr ___.|The shoes are very comfortable.|chair or clothes
+gefährlich|dangerous|Das ist mir zu ___.|That is too dangerous for me.
+tot|dead|Die Pflanze ist ___.|The plant is dead.
+blind|blind|Der Hund ist auf einem Auge ___.|The dog is blind in one eye.
+sportlich|sporty,athletic|Meine Tochter ist sehr ___.|My daughter is very sporty.
+[others]
+deswegen:adverb|therefore,that is why,because of that|Ich habe Fieber, ___ bleibe ich im Bett.|I have a fever, that is why I am staying in bed.|spoken German|adverb_first|Mein Zahn tut weh. Deswegen ___ zum Zahnarzt. (ich gehe)~My tooth hurts. That is why I am going to the dentist.~gehe ich|Sie ist krank. Deswegen ___ nicht. (sie arbeitet)~She is ill. That is why she is not working.~arbeitet sie
+seit:preposition|since,for|Ich habe ___ gestern Fieber.|I have had a fever since yesterday.||prep_dative|seit ___ Unfall (der Unfall)~since the accident~dem|seit ___ Woche (ein-, die Woche)~for a week~einer
+sofort:adverb|immediately,at once,right away|Kommen Sie bitte ___!|Please come immediately!||adverb_fixed|Das ist ein Notfall, Sie müssen ___ kommen! (sofort / später)~This is an emergency, you must come immediately!~sofort|Warte nicht, ruf ___ an! (sofort / manchmal)~Do not wait, call right away!~sofort
+wieder:adverb|again|Ich bin ___ gesund.|I am healthy again.||adverb_fixed|Er war krank, jetzt arbeitet er ___. (wieder / nie)~He was ill, now he is working again.~wieder|Der Film war toll, ich sehe ihn morgen ___. (wieder / kaum)~The film was great, I am watching it again tomorrow.~wieder
+gerade:adverb|just now,right now,at the moment|Der Arzt hat ___ keine Zeit.|The doctor has no time right now.||adverb_fixed|Stör mich nicht, ich arbeite ___! (gerade / gestern)~Do not disturb me, I am working right now!~gerade|Wo ist Tom? – Er duscht ___. (gerade / nie)~Where is Tom? – He is having a shower right now.~gerade
+kaum:adverb|hardly,barely,scarcely|Ich kann ___ schlafen.|I can hardly sleep.||adverb_fixed|Mein Hals tut so weh, ich kann ___ sprechen. (kaum / gern)~My throat hurts so much, I can hardly speak.~kaum|Es war zu laut, ich habe ___ etwas gehört. (kaum / immer)~It was too loud, I hardly heard anything.~kaum
+ziemlich:adverb|quite,rather,pretty|Die Schuhe sind ___ teuer.|The shoes are quite expensive.||adverb_fixed|Zehn Kilometer sind ___ weit. (ziemlich / genug)~Ten kilometres is quite far.~ziemlich|Ich bin nicht sehr, aber ___ müde. (ziemlich / nie)~I am not very, but quite tired.~ziemlich

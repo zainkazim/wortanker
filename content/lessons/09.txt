@@ -1,0 +1,70 @@
+@ reflexive | sich freuen: ich freue mich
+= Some verbs need a second small word that matches the person: ich … mich, du … dich, er … sich.
++ sich freuen, sich fühlen, sich ausruhen, sich waschen, sich beeilen.
+- Many of these verbs have no reflexive word in English.
+* ich mich, du dich, er/sie sich
+* wir uns, ihr euch, sie/Sie sich
+* It stands right after the verb: Ich fühle mich gut.
+> Ich fühle mich nicht gut. | I do not feel well.
+> Er rasiert sich jeden Tag. | He shaves every day.
+> Wir ruhen uns aus. | We are having a rest.
+? Ich fühle ___ schlecht. | I feel ill. | mich || Ich freue ___ auf das Wochenende. | I am looking forward to the weekend. | mich
+? Fühlst du ___ besser? | Do you feel better? | dich || Beeil ___! (du) | Hurry up! | dich
+? Er zieht ___ um. | He is getting changed. | sich || Sie kämmt ___. | She is combing her hair. | sich
+? Wir ruhen ___ aus. | We are resting. | uns || Habt ihr ___ verletzt? | Have you hurt yourselves? | euch
+@ sollen-sollte | Advice: Du solltest zum Arzt gehen
+= Sollte gives friendly advice. Sollen passes on what someone else said: Ich soll im Bett bleiben.
++ Health, study and everyday tips.
+- Müssen is stronger than sollte.
+* du solltest, Sie sollten
+* The doctor says: → Ich soll viel trinken.
+* The second verb goes to the end.
+> Du solltest mehr schlafen. | You should sleep more.
+> Der Arzt sagt, ich soll nicht rauchen. | The doctor says I should not smoke.
+> Sie sollten das Bein nicht bewegen. | You should not move your leg.
+? Du ___ mehr Wasser trinken. (Rat) | You should drink more water. | solltest || Sie ___ zum Arzt gehen, Herr Klein. (Rat) | You should go to the doctor, Mr Klein. | sollten
+? Die Ärztin sagt, ich ___ im Bett bleiben. (sollen) | The doctor says I should stay in bed. | soll || Mama sagt, du ___ die Hände waschen. (sollen) | Mum says you should wash your hands. | sollst
+? Du solltest nicht so viel ___. (rauchen / rauchst) | You should not smoke so much. | rauchen || Er sollte mehr Sport ___. (macht / machen) | He should do more sport. | machen
+? Ihr ___ früher schlafen gehen. (Rat) | You (plural) should go to bed earlier. | solltet || Man ___ jeden Tag Obst essen. (Rat) | You should eat fruit every day. | sollte
+@ seit-vor | seit zwei Tagen, vor zwei Tagen
+= Seit = it started then and is still true (present tense). Vor = ago, it is finished (past tense). Both take the dative.
++ Time expressions with Tag, Woche, Monat, Jahr.
+- English uses the present perfect for seit; German uses the present: Ich wohne seit Mai hier.
+* seit einem Tag, seit einer Woche, seit zwei Jahren
+* vor einem Monat, vor drei Tagen
+* Plural nouns add -n: Tagen, Monaten, Jahren
+> Ich bin seit drei Tagen krank. | I have been ill for three days.
+> Vor einer Woche war ich beim Arzt. | A week ago I was at the doctor's.
+> Seit wann haben Sie Schmerzen? | Since when have you had pain?
+? Ich habe ___ gestern Fieber und es geht nicht weg. | I have had a fever since yesterday and it will not go away. | seit || Er war ___ zwei Tagen beim Zahnarzt. | He was at the dentist's two days ago. | vor
+? seit ___ Woche (ein-, die Woche) | for a week | einer || vor ___ Monat (ein-, der Monat) | a month ago | einem
+? seit zwei ___ (das Jahr) | for two years | Jahren || vor drei ___ (der Tag) | three days ago | Tagen
+? Ich ___ seit 2020 hier. (wohnen) | I have lived here since 2020. | wohne || Sie ___ seit einem Jahr Deutsch. (lernen; eine Frau) | She has been learning German for a year. | lernt
+@ als-wenn | als or wenn in the past?
+= Als is for one event or one period in the past. Wenn is for things that happen again and again.
++ Past stories; wenn is also for the present and future.
+- After immer, jedes Mal and oft, use wenn even in the past.
+* Als ich klein war, hatte ich lange Haare.
+* Immer wenn ich krank war, kochte Oma Suppe.
+* The verb goes to the end.
+> Als ich zehn war, hatte ich einen Hund. | When I was ten, I had a dog.
+> Wenn ich krank bin, trinke ich Tee. | When I am ill, I drink tea.
+> Als er kam, schlief ich. | When he came, I was asleep.
+? ___ ich fünf war, war ich im Krankenhaus. | When I was five, I was in hospital. | Als || ___ der Unfall passierte, war es dunkel. | When the accident happened, it was dark. | Als
+? Immer ___ ich Schnupfen habe, trinke ich Tee. | Whenever I have a cold, I drink tea. | wenn || Jedes Mal, ___ er lief, tat das Knie weh. | Every time he ran, his knee hurt. | wenn
+? Als ich jung ___, war ich sehr sportlich. (sein) | When I was young, I was very sporty. | war || Als sie Fieber ___, blieb sie im Bett. (haben) | When she had a fever, she stayed in bed. | hatte
+? ___ du morgen krank bist, ruf mich an! | If you are ill tomorrow, call me! | Wenn || Gestern, ___ ich nach Hause kam, war niemand da. | Yesterday when I came home, nobody was there. | als
+@ zu-too | zu groß, sehr groß, nicht groß genug
+= Zu before an adjective means too much. Genug comes after the adjective: groß genug.
++ Clothes, prices and sizes.
+- Sehr means very, without a problem: Die Hose ist sehr schön.
+* Der Mantel ist zu lang.
+* Der Mantel ist nicht lang genug.
+* viel zu groß = much too big
+> Die Schuhe sind mir zu klein. | The shoes are too small for me.
+> Ist die Jacke warm genug? | Is the jacket warm enough?
+> Das ist viel zu teuer. | That is much too expensive.
+? Die Stiefel sind ___ klein, ich kann sie nicht anziehen. (zu / sehr) | The boots are too small, I cannot put them on. | zu || Der Ring ist ___ schön, ich kaufe ihn. (zu / sehr) | The ring is very beautiful, I am buying it. | sehr
+? Der Schal ist nicht warm ___. | The scarf is not warm enough. | genug || Bist du schon alt ___? | Are you old enough yet? | genug
+? Der Anzug ist ___ zu groß. (viel / sehr) | The suit is much too big. | viel || Die Mütze ist ___ zu klein. (viel / sehr) | The cap is much too small. | viel
+? Die Bluse ist ___ zu eng. (die Person: ich) | The blouse is too tight for me. | mir || Ist der Gürtel ___ zu lang? (die Person: du) | Is the belt too long for you? | dir

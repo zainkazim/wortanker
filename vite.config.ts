@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
       includeAssets: ['logo.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Wortanker', short_name: 'Wortanker', description: 'German words that stay.',
-        theme_color: '#0B6B63', background_color: '#F7F5EF', display: 'standalone', start_url: `${base}journey`, scope: base, lang: 'en',
+        theme_color: '#0060DF', background_color: '#F2F2F7', display: 'standalone', start_url: `${base}journey`, scope: base, lang: 'en',
         icons: [
           { src: `${base}icon-192.png`, sizes: '192x192', type: 'image/png' },
           { src: `${base}icon-512.png`, sizes: '512x512', type: 'image/png', purpose: 'any maskable' },

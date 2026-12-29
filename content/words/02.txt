@@ -1,0 +1,105 @@
+# Food and drink
+[nouns]
+das Essen|-|food,meal|Das ___ ist fertig.|The food is ready.
+das Frühstück|+e|breakfast|Das ___ ist um acht Uhr.|Breakfast is at eight o'clock.
+das Mittagessen|=|lunch|Zum ___ gibt es Suppe.|There is soup for lunch.
+das Abendessen|=|dinner,evening meal,supper|Das ___ ist um sieben.|Dinner is at seven.
+das Brot|+e|bread,loaf of bread|Ich kaufe ein ___.|I am buying a loaf of bread.
+das Brötchen|=|bread roll,roll|Ich esse ein ___ mit Käse.|I am eating a bread roll with cheese.
+die Butter|-|butter|Die ___ ist im Kühlschrank.|The butter is in the fridge.
+der Käse|-|cheese|Magst du ___?|Do you like cheese?
+die Wurst|Würste|sausage|Die ___ schmeckt gut.|The sausage tastes good.
+das Ei|+er|egg|Zum Frühstück esse ich ein ___.|I eat an egg for breakfast.
+die Milch|-|milk|Ich trinke Kaffee mit ___.|I drink coffee with milk.
+der Kaffee|+s|coffee|Der ___ ist heiß.|The coffee is hot.
+der Tee|+s|tea|Ich trinke ___ mit Zitrone.|I drink tea with lemon.
+das Wasser|-|water|Ein Glas ___, bitte.|A glass of water, please.
+der Saft|Säfte|juice|Das Kind trinkt einen ___.|The child is drinking a juice.
+das Bier|+e|beer|Mein Vater trinkt ein ___.|My father is drinking a beer.
+der Wein|+e|wine|Der ___ kommt aus Italien.|The wine comes from Italy.
+das Obst|-|fruit|Ich esse jeden Tag ___.|I eat fruit every day.
+das Gemüse|-|vegetables|Wir kaufen ___ auf dem Markt.|We buy vegetables at the market.
+der Apfel|Äpfel|apple|Der ___ ist rot.|The apple is red.
+die Banane|+n|banana|Die ___ ist gelb.|The banana is yellow.
+die Orange|+n|orange|Ich möchte eine ___.|I would like an orange.|fruit
+die Zitrone|+n|lemon|Die ___ ist sauer.|The lemon is sour.
+die Tomate|+n|tomato|Ich brauche noch eine ___.|I still need a tomato.
+die Kartoffel|+n|potato|Die ___ ist noch hart.|The potato is still hard.
+die Zwiebel|+n|onion|Ich schneide eine ___.|I am cutting an onion.
+der Salat|+e|salad,lettuce|Ich nehme einen ___.|I will have a salad.
+die Suppe|+n|soup|Die ___ ist zu heiß.|The soup is too hot.
+das Fleisch|-|meat|Ich esse kein ___.|I do not eat meat.
+der Fisch|+e|fish|Heute gibt es ___.|Today there is fish.
+das Hähnchen|=|chicken|Ich nehme das ___ mit Reis.|I will have the chicken with rice.|to eat
+der Reis|-|rice|Der ___ ist fertig.|The rice is ready.
+die Nudel|+n|noodle,piece of pasta|Da liegt noch eine ___ auf dem Teller.|There is still a noodle on the plate.
+der Kuchen|=|cake|Der ___ ist sehr süß.|The cake is very sweet.
+das Eis|-|ice cream,ice|Im Sommer esse ich gern ___.|I like eating ice cream in summer.
+die Schokolade|+n|chocolate|Kinder mögen ___.|Children like chocolate.
+der Zucker|-|sugar|Nimmst du ___ in den Kaffee?|Do you take sugar in your coffee?
+das Salz|+e|salt|Kannst du mir das ___ geben?|Can you give me the salt?
+der Pfeffer|-|pepper|Hier sind Salz und ___.|Here are salt and pepper.|spice
+das Öl|+e|oil|Wir brauchen ___ für den Salat.|We need oil for the salad.
+die Küche|+n|kitchen|Meine Mutter ist in der ___.|My mother is in the kitchen.
+der Kühlschrank|Kühlschränke|fridge,refrigerator|Die Milch steht im ___.|The milk is in the fridge.
+der Teller|=|plate|Der ___ ist leer.|The plate is empty.
+die Tasse|+n|cup|Ich möchte eine ___ Tee.|I would like a cup of tea.
+das Glas|Gläser|glass|Das ___ ist kaputt.|The glass is broken.
+die Flasche|+n|bottle|Eine ___ Wasser, bitte.|A bottle of water, please.
+das Messer|=|knife|Das ___ ist scharf.|The knife is sharp.
+die Gabel|+n|fork|Ich brauche eine ___.|I need a fork.
+der Löffel|=|spoon|Für die Suppe brauche ich einen ___.|I need a spoon for the soup.
+das Restaurant|+s|restaurant|Das ___ ist heute geschlossen.|The restaurant is closed today.
+das Café|+s|café,coffee shop|Wir sitzen im ___.|We are sitting in the café.
+der Kellner|=|waiter|Der ___ bringt die Karte.|The waiter brings the menu.
+die Speisekarte|+n|menu|Kann ich bitte die ___ haben?|Can I have the menu, please?
+der Hunger|-|hunger|Ich habe großen ___.|I am very hungry.
+der Durst|-|thirst|Hast du ___?|Are you thirsty?
+[verbs]
+essen|isst|hat gegessen|aß|eat|Ich möchte jetzt ___.|I would like to eat now.
+trinken|trinkt|hat getrunken|trank|drink|Was möchten Sie ___?|What would you like to drink?
+kochen|~|cook,boil|Meine Oma kann gut ___.|My grandma can cook well.
+backen|backt|hat gebacken|backte|bake|Wir wollen einen Kuchen ___.|We want to bake a cake.
+schneiden|schneidet|hat geschnitten|schnitt|cut|Kannst du bitte das Brot ___?|Can you cut the bread, please?
+kaufen|~|buy|Ich muss noch Milch ___.|I still have to buy milk.
+schmecken|~|taste,taste good|Der Kuchen wird dir ___.|The cake will taste good to you.
+frühstücken|~|have breakfast,eat breakfast|Wir wollen zusammen ___.|We want to have breakfast together.
+öffnen|~|open|Kannst du die Flasche ___?|Can you open the bottle?|formal word
+wünschen|~|wish|Was darf ich dir ___?|What may I wish you?
+kosten|~|cost|Was soll das ___?|What is that supposed to cost?
+zahlen|~|pay|Wir möchten bitte ___.|We would like to pay, please.|the bill; short word
+bringen|bringt|hat gebracht|brachte|bring|Können Sie mir ein Glas ___?|Can you bring me a glass?
+holen|~|get,fetch|Ich kann das Salz ___.|I can get the salt.|go and bring it
+probieren|~|try,taste a little|Möchtest du die Suppe ___?|Would you like to try the soup?|food
+grillen|~|barbecue,grill|Am Samstag wollen wir ___.|On Saturday we want to have a barbecue.
+sitzen|sitzt|hat gesessen|saß|sit,be sitting|Wo möchten Sie ___?|Where would you like to sit?
+stellen|~|put,place|Du kannst die Tasse auf den Tisch ___.|You can put the cup on the table.|upright
+warten|~|wait|Ich kann nicht lange ___.|I cannot wait long.
+teilen|~|share,divide|Wir können die Pizza ___.|We can share the pizza.
+[adjectives]
+süß|sweet,cute|Der Tee ist zu ___.|The tea is too sweet.
+sauer|sour,angry|Die Zitrone ist ___.|The lemon is sour.
+salzig|salty|Die Suppe ist zu ___.|The soup is too salty.
+scharf|hot and spicy,spicy,sharp|Das Essen ist sehr ___.|The food is very spicy.
+lecker|delicious,tasty|Der Kuchen ist ___!|The cake is delicious!
+heiß|hot|Vorsicht, der Tee ist ___!|Careful, the tea is hot!|temperature
+kalt|cold|Das Wasser ist ___.|The water is cold.
+warm|warm|Heute ist es ___.|It is warm today.
+frisch|fresh|Das Brot ist ganz ___.|The bread is very fresh.
+hungrig|hungry|Die Kinder sind ___.|The children are hungry.
+durstig|thirsty|Bist du ___?|Are you thirsty?
+fertig|ready,finished,done|Das Essen ist ___.|The food is ready.
+leer|empty|Mein Glas ist ___.|My glass is empty.
+voll|full|Die Flasche ist noch ___.|The bottle is still full.
+[others]
+und:conjunction|and|Ich nehme Brot ___ Käse.|I will have bread and cheese.||conj_zero|Ich koche und ___ Musik. (ich höre)~I cook and listen to music.~höre|Er trinkt Tee und sie ___ Kaffee. (sie trinkt)~He drinks tea and she drinks coffee.~trinkt
+oder:conjunction|or|Möchten Sie Tee ___ Kaffee?|Would you like tea or coffee?||conj_zero|Kommst du oder ___ du zu Hause? (du bleibst)~Are you coming or are you staying at home?~bleibst|Kochst du oder ___ ich? (ich koche)~Are you cooking or am I cooking?~koche
+aber:conjunction|but|Ich mag Tee, ___ keinen Kaffee.|I like tea, but not coffee.||conj_zero|Er hat Hunger, aber er ___ nicht. (er isst)~He is hungry, but he is not eating.~isst|Ich bin müde, aber ich ___ noch. (ich arbeite)~I am tired, but I am still working.~arbeite
+ohne:preposition|without|Ich trinke Kaffee ___ Zucker.|I drink coffee without sugar.||prep_accusative|Ich gehe ohne ___ Bruder. (mein, der Bruder)~I am going without my brother.~meinen|ohne ___ Salat (der Salat)~without the salad~den
+sehr:adverb|very|Die Suppe ist ___ gut.|The soup is very good.||adverb_fixed|Der Tee ist ___ heiß. (sehr / viel)~The tea is very hot.~sehr|Sie kocht ___ gut. (viel / sehr)~She cooks very well.~sehr
+auch:adverb|also,too|Ich möchte ___ ein Eis.|I would also like an ice cream.||adverb_fixed|Ich habe Hunger. Hast du ___ Hunger? (auch / nur)~I am hungry. Are you hungry too?~auch|Tom trinkt Tee. Ich trinke ___ Tee. (auch / kein)~Tom is drinking tea. I am drinking tea too.~auch
+nur:adverb|only,just|Ich möchte ___ Wasser.|I only want water.||adverb_fixed|Ich habe ___ fünf Euro, das ist nicht viel. (nur / auch)~I only have five euros, that is not much.~nur|Er isst kein Fleisch, ___ Gemüse. (nur / sehr)~He does not eat meat, only vegetables.~nur
+noch:adverb|still,yet|Hast du ___ Hunger?|Are you still hungry?||adverb_fixed|Die Suppe ist ___ heiß, warte bitte. (noch / schon)~The soup is still hot, please wait.~noch|Ich bin ___ nicht fertig. (noch / schon)~I am not finished yet.~noch
+etwas:pronoun|something,anything|Möchtest du ___ trinken?|Would you like something to drink?||pronoun_fixed|Ich habe Hunger, ich möchte ___ essen. (etwas / nichts)~I am hungry, I would like to eat something.~etwas|Hast du ___ gehört? – Ja, die Tür. (etwas / nichts)~Did you hear something? – Yes, the door.~etwas
+nichts:pronoun|nothing,not anything|Ich möchte ___ essen, ich bin satt.|I do not want to eat anything, I am full.||pronoun_fixed|Der Kühlschrank ist leer, da ist ___. (etwas / nichts)~The fridge is empty, there is nothing in it.~nichts|Danke, ich brauche ___. (etwas / nichts)~Thank you, I do not need anything.~nichts
+bitte:adverb|please|Einen Kaffee, ___!|A coffee, please!||adverb_fixed|Kommen Sie ___ herein! (bitte / danke)~Please come in!~bitte|Ich möchte ___ zahlen. (bitte / danke)~I would like to pay, please.~bitte

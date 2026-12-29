@@ -1,0 +1,105 @@
+# Health, body and daily habits
+[nouns]
+die Behandlung|+en|treatment|Die ___ dauert sechs Wochen.|The treatment takes six weeks.
+die Therapie|+n|therapy|Nach dem Unfall machte sie eine ___.|After the accident she had therapy.
+die Verletzung|+en|injury|Seine ___ ist nicht schlimm.|His injury is not serious.
+die Wunde|+n|wound|Die ___ muss sauber bleiben.|The wound has to stay clean.
+der Verband|Verbände|bandage,association|Der ___ muss morgen gewechselt werden.|The bandage has to be changed tomorrow.
+die Spritze|+n|injection,syringe|Die ___ tut nicht weh.|The injection does not hurt.
+die Impfung|+en|vaccination|Vor der Reise brauchst du eine ___.|You need a vaccination before the trip.
+das Virus|Viren|virus|Das ___ ist sehr ansteckend.|The virus is very contagious.
+die Entzündung|+en|inflammation,infection|Er hat eine ___ am Ohr.|He has an inflammation in his ear.
+die Allergie|+n|allergy|Sie hat eine ___ gegen Nüsse.|She has an allergy to nuts.
+der Krebs|+e|cancer,crab|Rauchen kann ___ verursachen.|Smoking can cause cancer.
+der Durchfall|Durchfälle|diarrhoea,diarrhea|Von dem Wasser bekam er ___.|He got diarrhoea from the water.
+die Übelkeit|-|nausea,sickness|Gegen ___ hilft Ingwer.|Ginger helps against nausea.
+die Kopfschmerzen|ONLY|headache|Ich habe starke ___.|I have a bad headache.
+die Nebenwirkung|+en|side effect|Eine häufige ___ ist Müdigkeit.|A common side effect is tiredness.
+die Müdigkeit|-|tiredness,fatigue|Gegen ___ hilft frische Luft.|Fresh air helps against tiredness.
+der Facharzt|Fachärzte|specialist,medical specialist|Mein Hausarzt schickt mich zum ___.|My GP is sending me to a specialist.
+der Hausarzt|Hausärzte|family doctor,GP,general practitioner|Mein ___ kennt mich seit Jahren.|My family doctor has known me for years.
+die Klinik|+en|clinic,hospital|Sie liegt in einer ___ in Bonn.|She is in a clinic in Bonn.
+die Station|+en|ward,station,stop|Auf dieser ___ liegen nur Kinder.|There are only children on this ward.
+der Rollstuhl|Rollstühle|wheelchair|Nach dem Unfall saß er im ___.|After the accident he was in a wheelchair.
+die Behinderung|+en|disability,obstruction|Das Hotel ist für Menschen mit ___ geeignet.|The hotel is suitable for people with a disability.
+die Pflege|-|care,nursing|Die ___ von alten Menschen ist teuer.|Care for old people is expensive.
+das Gehirn|+e|brain|Das ___ braucht viel Energie.|The brain needs a lot of energy.
+die Lunge|+n|lung,lungs|Rauchen schadet der ___.|Smoking damages the lungs.
+die Leber|+n|liver|Alkohol schadet der ___.|Alcohol damages the liver.
+der Muskel|+n|muscle|Dieser ___ tut mir weh.|This muscle hurts.
+der Nerv|+en|nerve|Der Zahnarzt traf einen ___.|The dentist hit a nerve.
+der Atem|-|breath|Halten Sie bitte den ___ an!|Please hold your breath!
+der Schweiß|-|sweat|Ihm lief der ___ über das Gesicht.|Sweat was running down his face.
+die Träne|+n|tear|Eine ___ lief über ihr Gesicht.|A tear ran down her face.
+der Schlaf|-|sleep|Kinder brauchen viel ___.|Children need a lot of sleep.
+die Ernährung|-|diet,nutrition|Eine gesunde ___ ist wichtig.|A healthy diet is important.|what you eat in general
+das Vitamin|+e|vitamin|Dieses ___ ist gut für die Augen.|This vitamin is good for the eyes.
+das Lebensmittel|=|food,food item|Milch ist ein wichtiges ___.|Milk is an important food.
+der Alkohol|+e|alcohol|Er trinkt keinen ___.|He does not drink alcohol.
+die Droge|+n|drug|Alkohol ist auch eine ___.|Alcohol is also a drug.|illegal or addictive
+die Zigarette|+n|cigarette|Das ist meine letzte ___.|This is my last cigarette.
+der Raucher|=|smoker|Mein Vater war lange ___.|My father was a smoker for a long time.
+die Sucht|Süchte|addiction|Spielen kann eine ___ werden.|Gambling can become an addiction.
+die Entspannung|-|relaxation|Yoga dient der ___.|Yoga is for relaxation.
+der Spaziergang|Spaziergänge|walk,stroll|Nach dem Essen machen wir einen ___.|After the meal we go for a walk.
+der Alltag|-|everyday life,daily routine|Im ___ habe ich wenig Zeit.|In everyday life I have little time.
+die Bewegung|+en|movement,exercise|Sie brauchen mehr ___.|You need more exercise.
+der Zustand|Zustände|condition,state|Sein ___ ist stabil.|His condition is stable.
+die Besserung|-|recovery,improvement|Gute ___!|Get well soon!|said to ill people
+der Hinweis|+e|note,tip,hint|Lesen Sie den ___ auf der Packung.|Read the note on the packet.
+die Vorsicht|-|caution,care|Bei Medikamenten ist ___ nötig.|Caution is necessary with medicines.
+das Gift|+e|poison|In dieser Pflanze ist ___.|There is poison in this plant.
+das Krankenzimmer|=|sickroom,hospital room|Im ___ stehen zwei Betten.|There are two beds in the hospital room.
+die Gewichtszunahme|+n|weight gain|Eine Nebenwirkung ist die ___.|One side effect is weight gain.
+[verbs]
+behandeln|~|treat|Die Ärztin kann die Krankheit gut ___.|The doctor can treat the illness well.
+heilen|~|heal,cure|Die Wunde muss erst ___.|The wound has to heal first.
+impfen|~|vaccinate|Der Arzt will die Kinder ___.|The doctor wants to vaccinate the children.
+operieren|~|operate on,operate|Die Ärzte müssen ihn sofort ___.|The doctors have to operate on him immediately.
+pflegen|~|care for,look after,nurse|Sie muss ihre Mutter ___.|She has to care for her mother.
+retten|~|save,rescue|Der Arzt konnte ihr Leben ___.|The doctor was able to save her life.|from danger
+leiden|leidet|hat gelitten|litt|suffer|Niemand sollte ___.|Nobody should suffer.
+schwitzen|~|sweat|Beim Sport muss ich viel ___.|I sweat a lot when doing sport.
+niesen|~|sneeze|Von den Blumen muss ich ___.|The flowers make me sneeze.
+stürzen|~ist|fall,crash|Alte Leute können leicht ___.|Old people can easily fall.|a bad fall
+sich erkälten|~|catch a cold|Ohne Mantel wirst du dich ___.|You will catch a cold without a coat.|with sich
+sich an+stecken|~|catch,get infected|Im Bus kann man sich leicht ___.|You can easily get infected on the bus.|with sich
+sich ernähren|~|eat,live on|Ich möchte mich gesünder ___.|I would like to eat more healthily.|with sich
+sich entspannen|~|relax|Am Abend will ich mich ___.|I want to relax in the evening.|with sich
+sich hin+legen|~|lie down|Ich muss mich kurz ___.|I have to lie down for a moment.|with sich
+sich ab+trocknen|~|dry oneself|Du musst dich gut ___.|You have to dry yourself well.|with sich
+sich übergeben|übergibt sich|hat übergeben|übergab sich|vomit,be sick,throw up|Ihm ist schlecht, er muss sich ___.|He feels ill, he has to be sick.|with sich
+schaden|~|harm,damage|Zu viel Sonne kann der Haut ___.|Too much sun can harm the skin.|takes the dative
+aufgeben|gibt auf|hat aufgegeben|gab auf|give up|Ich will das Rauchen ___.|I want to give up smoking.
+vertragen|verträgt|hat vertragen|vertrug|tolerate,cope with|Ich kann keine Milch ___.|I cannot tolerate milk.|food or medicine
+schlucken|~|swallow|Sie müssen die Tablette ganz ___.|You have to swallow the tablet whole.
+beißen|beißt|hat gebissen|biss|bite|Vorsicht, der Hund kann ___!|Careful, the dog can bite!
+kauen|~|chew|Du musst das Fleisch gut ___.|You have to chew the meat well.
+messen|misst|hat gemessen|maß|measure|Die Schwester muss das Fieber ___.|The nurse has to measure the temperature.
+zittern|~|tremble,shiver,shake|Vor Kälte musste ich ___.|I had to shiver with cold.
+[adjectives]
+ansteckend|contagious,infectious|Die Grippe ist sehr ___.|Flu is very contagious.
+allergisch|allergic|Ich bin gegen Katzen ___.|I am allergic to cats.
+schmerzhaft|painful|Die Behandlung ist nicht ___.|The treatment is not painful.
+harmlos|harmless|Die Krankheit ist ___.|The illness is harmless.
+bewusstlos|unconscious|Nach dem Sturz war er ___.|After the fall he was unconscious.
+behindert|disabled|Seit dem Unfall ist er ___.|He has been disabled since the accident.
+süchtig|addicted|Sie ist nach Schokolade ___.|She is addicted to chocolate.
+nüchtern|sober,on an empty stomach|Kommen Sie bitte ___ zur Untersuchung.|Please come to the examination on an empty stomach.
+seelisch|mental,emotional,psychological|Er ist körperlich und ___ gesund.|He is physically and mentally healthy.
+körperlich|physical,physically|Die Arbeit ist ___ schwer.|The work is physically hard.
+entspannt|relaxed|Nach dem Bad bin ich ganz ___.|After the bath I am completely relaxed.
+gestresst|stressed|Meine Chefin ist immer ___.|My boss is always stressed.
+schwindelig|dizzy|Mir ist ein bisschen ___.|I am a little dizzy.
+steif|stiff|Mein Nacken ist ganz ___.|My neck is very stiff.
+regelmäßig|regular,regularly|Sie müssen ___ essen.|You have to eat regularly.
+übergewichtig|overweight|Viele Kinder sind heute ___.|Many children are overweight today.
+[others]
+meistens:adverb|mostly,usually|Ich frühstücke ___ um sieben.|I usually have breakfast at seven.||adverb_fixed|An fünf von sieben Tagen koche ich, also ___. (meistens / selten)~I cook on five out of seven days, so mostly.~meistens|Im Winter bin ich ___ erkältet, im Sommer nie. (meistens / niemals)~In winter I mostly have a cold, in summer never.~meistens
+selten:adverb|rarely,seldom|Ich bin zum Glück ___ krank.|Fortunately I am rarely ill.||adverb_fixed|Ich esse nur einmal im Jahr Fisch, also ___. (selten / meistens)~I eat fish only once a year, so rarely.~selten|Er lacht ___, er ist sehr ernst. (selten / oft)~He rarely laughs, he is very serious.~selten
+unbedingt:adverb|absolutely,definitely,at all costs|Du musst ___ zum Arzt gehen!|You absolutely must go to the doctor!||adverb_fixed|Das ist sehr wichtig, du musst ___ kommen! (unbedingt / kaum)~That is very important, you absolutely must come!~unbedingt|Nimm die Tabletten ___ jeden Tag, sonst helfen sie nicht! (unbedingt / selten)~Definitely take the tablets every day, otherwise they do not help!~unbedingt
+allmählich:adverb|gradually|Es geht mir ___ besser.|I am gradually getting better.||adverb_fixed|Nicht plötzlich, sondern ganz ___. (allmählich / sofort)~Not suddenly but very gradually.~allmählich|Die Schmerzen werden ___ schwächer, jeden Tag ein bisschen. (allmählich / nie)~The pain is gradually getting weaker, a little every day.~allmählich
+mehrmals:adverb|several times|Nehmen Sie das ___ am Tag.|Take this several times a day.||adverb_fixed|Nicht nur einmal, sondern ___! (mehrmals / nie)~Not just once but several times!~mehrmals|Ich habe schon ___ angerufen, dreimal heute! (mehrmals / kaum)~I have already called several times, three times today!~mehrmals
+teilweise:adverb|partly,partially|Die Kasse bezahlt die Brille nur ___.|The insurance pays only partly for the glasses.||adverb_fixed|Nicht ganz, sondern nur ___. (teilweise / völlig)~Not completely, only partly.~teilweise|Der Text ist ___ richtig, aber drei Sätze sind falsch. (teilweise / völlig)~The text is partly right, but three sentences are wrong.~teilweise
+völlig:adverb|completely,totally|Sie ist wieder ___ gesund.|She is completely healthy again.||adverb_fixed|Er ist zu 100 Prozent gesund, also ___. (völlig / teilweise)~He is 100 percent healthy, so completely.~völlig|Das habe ich ___ vergessen, tut mir leid! (völlig / kaum)~I completely forgot that, I am sorry!~völlig
+möglichst:adverb|as possible,if possible|Kommen Sie ___ früh.|Come as early as possible.|before an adjective|adverb_fixed|Es ist eilig, antworte bitte ___ schnell. (möglichst / kaum)~It is urgent, please answer as quickly as possible.~möglichst|Trinken Sie ___ viel Wasser, das ist gesund. (möglichst / nie)~Drink as much water as possible, that is healthy.~möglichst

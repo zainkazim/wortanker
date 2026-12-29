@@ -1,0 +1,105 @@
+# Relationships and character
+[nouns]
+die Freundschaft|+en|friendship|Unsere ___ ist mir wichtig.|Our friendship is important to me.
+die Ehe|+n|marriage|Ihre ___ war sehr glücklich.|Their marriage was very happy.
+das Ehepaar|+e|married couple|Das ___ hat drei Kinder.|The married couple has three children.
+das Paar|+e|couple,pair|Die beiden sind ein schönes ___.|The two are a lovely couple.
+die Scheidung|+en|divorce|Die ___ war für die Kinder schwer.|The divorce was hard for the children.
+die Trennung|+en|separation,break-up|Nach der ___ zog er nach Bremen.|After the separation he moved to Bremen.
+die Geburt|+en|birth|Bei der ___ war der Vater dabei.|The father was present at the birth.
+die Kindheit|-|childhood|In meiner ___ gab es kein Internet.|There was no internet in my childhood.
+die Erziehung|-|upbringing,education|Die ___ von Kindern ist nicht leicht.|Bringing up children is not easy.
+die Generation|+en|generation|Meine ___ denkt anders darüber.|My generation thinks differently about it.
+die Verwandtschaft|+en|relatives,relations|Zur Hochzeit kam die ganze ___.|All the relatives came to the wedding.
+der Neffe|+n|nephew|Mein ___ geht schon zur Schule.|My nephew already goes to school.
+die Nichte|+n|niece|Meine ___ wird morgen drei.|My niece turns three tomorrow.
+die Schwägerin|+nen|sister-in-law|Meine ___ ist Ärztin.|My sister-in-law is a doctor.
+der Schwager|Schwäger|brother-in-law|Mein ___ kommt aus der Schweiz.|My brother-in-law comes from Switzerland.
+der Zwilling|+e|twin|Mein Bruder ist mein ___.|My brother is my twin.
+der Charakter|+e|character,personality|Sie hat einen starken ___.|She has a strong character.
+die Eigenschaft|+en|quality,characteristic,property|Geduld ist eine gute ___.|Patience is a good quality.|of a person or thing
+die Geduld|-|patience|Mit Kindern braucht man viel ___.|You need a lot of patience with children.
+die Ehrlichkeit|-|honesty|Ich schätze seine ___.|I value his honesty.
+der Mut|-|courage|Ihm fehlt der ___, sie anzusprechen.|He lacks the courage to speak to her.
+der Humor|-|humour,humor,sense of humour|Er hat viel ___.|He has a good sense of humour.
+die Laune|+n|mood|Heute hat sie schlechte ___.|She is in a bad mood today.|good or bad for a day
+die Stimmung|+en|atmosphere,mood|Auf der Feier war die ___ toll.|The atmosphere at the party was great.
+die Wut|-|rage,anger,fury|Er wurde rot vor ___.|He went red with rage.
+der Ärger|-|trouble,anger,annoyance|Wenn du zu spät kommst, gibt es ___.|If you are late, there will be trouble.
+die Trauer|-|grief,mourning,sorrow|Nach dem Tod der Oma war die ___ groß.|After Grandma's death the grief was great.
+der Tod|+e|death|Der ___ seines Vaters kam plötzlich.|His father's death came suddenly.
+die Sorge|+n|worry,concern|Mach dir keine ___, alles wird gut.|Don't worry, everything will be fine.
+die Eifersucht|-|jealousy|Seine ___ machte alles kaputt.|His jealousy ruined everything.
+der Neid|-|envy|Aus ___ sagte sie nichts Nettes.|Out of envy she said nothing nice.
+die Hoffnung|+en|hope|Gib die ___ nicht auf!|Don't give up hope!
+die Enttäuschung|+en|disappointment|Das Geschenk war eine ___.|The present was a disappointment.
+die Begeisterung|-|enthusiasm|Sie erzählte mit ___ von der Reise.|She talked about the trip with enthusiasm.
+das Mitleid|-|pity,compassion,sympathy|Ich habe ___ mit dem Hund.|I feel pity for the dog.
+die Unterstützung|+en|support|Danke für deine ___!|Thank you for your support!
+das Kompliment|+e|compliment|Danke für das nette ___!|Thank you for the nice compliment!
+die Entschuldigung|+en|apology,excuse|Ich erwarte eine ___ von dir.|I expect an apology from you.
+die Ausrede|+n|excuse|Das ist doch nur eine ___!|That is just an excuse!|not a real reason
+das Versprechen|=|promise|Er hat sein ___ gehalten.|He kept his promise.
+der Kuss|Küsse|kiss|Gib mir einen ___!|Give me a kiss!
+das Gewissen|-|conscience|Ich habe ein schlechtes ___.|I have a guilty conscience.
+das Missverständnis|+se|misunderstanding|Das war nur ein ___.|That was only a misunderstanding.
+der Konflikt|+e|conflict|Der ___ dauert schon Jahre.|The conflict has already lasted for years.
+der Respekt|-|respect|Ich habe großen ___ vor ihr.|I have great respect for her.
+der Einzelgänger|=|loner|Mein Bruder ist ein ___.|My brother is a loner.
+der Typ|+en|guy,type|Er ist ein netter ___.|He is a nice guy.
+der Feind|+e|enemy|Er ist nicht mein ___.|He is not my enemy.
+das Treffen|=|meeting,get-together|Das ___ mit den alten Freunden war schön.|The get-together with the old friends was nice.
+die Gewalt|-|violence,force|Gegen ___ muss man etwas tun.|Something has to be done about violence.
+[verbs]
+vertrauen|~|trust|Du kannst mir ___.|You can trust me.
+verzeihen|verzeiht|hat verziehen|verzieh|forgive|Kannst du mir ___?|Can you forgive me?
+versprechen|verspricht|hat versprochen|versprach|promise|Das kann ich dir nicht ___.|I cannot promise you that.
+enttäuschen|~|disappoint|Ich will dich nicht ___.|I do not want to disappoint you.
+überraschen|~|surprise|Wir wollen Mama ___.|We want to surprise Mum.
+trösten|~|comfort,console|Ich wollte das Kind ___.|I wanted to comfort the child.
+loben|~|praise|Man sollte Kinder oft ___.|You should praise children often.
+schimpfen|~|tell off,scold,grumble|Papa wird bestimmt ___.|Dad will certainly tell us off.
+schreien|schreit|hat geschrien|schrie|shout,scream|Du musst nicht so ___!|You do not have to shout like that!
+beleidigen|~|insult,offend|Ich wollte dich nicht ___.|I did not want to offend you.
+verletzen|~|hurt,injure|Deine Worte können andere ___.|Your words can hurt others.
+hassen|~|hate|Man soll niemanden ___.|You should not hate anyone.
+schätzen|~|appreciate,value,estimate|Ich weiß deine Hilfe zu ___.|I know how to appreciate your help.
+respektieren|~|respect|Du musst meine Meinung ___.|You have to respect my opinion.
+erziehen|erzieht|hat erzogen|erzog|bring up,raise,educate|Sie muss die Kinder allein ___.|She has to bring up the children alone.
+sich trennen|~|separate,split up|Sie wollen sich ___.|They want to split up.|a couple; with sich
+sich verloben|~|get engaged|Sie wollen sich an Silvester ___.|They want to get engaged on New Year's Eve.|with sich
+sich verstehen|versteht sich|hat verstanden|verstand sich|get on,get along|Die Nachbarn sollten sich gut ___.|Neighbours should get on well.|with sich
+sich streiten|streitet sich|hat gestritten|stritt sich|quarrel,argue|Ihr müsst euch nicht immer ___!|You do not always have to quarrel!|with sich
+sich versöhnen|~|make up,reconcile|Nach dem Streit wollen sie sich ___.|After the argument they want to make up.|with sich
+sich schämen|~|be ashamed|Du musst dich nicht ___.|You do not have to be ashamed.|with sich
+sich wundern|~|be surprised,wonder|Du wirst dich ___!|You will be surprised!|with sich
+sich fürchten|~|be afraid|Kinder können sich im Dunkeln ___.|Children can be afraid in the dark.|with sich
+sich benehmen|benimmt sich|hat benommen|benahm sich|behave|Kannst du dich bitte ___?|Can you please behave?|with sich
+sich verlassen|verlässt sich|hat verlassen|verließ sich|rely,depend,count on|Auf ihn kann man sich ___.|You can rely on him.|with sich and auf
+verlassen|verlässt|hat verlassen|verließ|leave,abandon|Sie will ihren Mann ___.|She wants to leave her husband.|a person or place
+[adjectives]
+eifersüchtig|jealous|Er ist sehr ___.|He is very jealous.
+geduldig|patient|Die Lehrerin ist sehr ___.|The teacher is very patient.
+ungeduldig|impatient|Sei nicht so ___!|Don't be so impatient!
+mutig|brave,courageous|Das war sehr ___ von dir.|That was very brave of you.
+ängstlich|anxious,timid,fearful|Der kleine Hund ist sehr ___.|The little dog is very timid.
+stolz|proud|Wir sind ___ auf dich.|We are proud of you.
+wütend|furious,angry|Sie war ___ und schlug die Tür zu.|She was furious and slammed the door.
+treu|faithful,loyal|Ein Hund ist ___.|A dog is loyal.
+zärtlich|tender,affectionate|Er ist sehr ___ zu seiner Tochter.|He is very affectionate towards his daughter.
+hilfsbereit|helpful|Unsere Nachbarn sind sehr ___.|Our neighbours are very helpful.
+egoistisch|selfish,egoistic|Sei nicht so ___!|Don't be so selfish!
+humorvoll|humorous|Mein Opa ist sehr ___.|My grandpa is very humorous.
+selbstbewusst|confident,self-confident|Sie ist jung und ___.|She is young and self-confident.
+vertraut|familiar|Seine Stimme ist mir ___.|His voice is familiar to me.
+begeistert|enthusiastic,thrilled|Alle waren von der Idee ___.|Everyone was thrilled by the idea.
+[others]
+einander:pronoun|each other,one another|Sie helfen ___.|They help each other.||pronoun_fixed|Tom liebt Anna und Anna liebt Tom. Sie lieben ___. (einander / niemand)~Tom loves Anna and Anna loves Tom. They love each other.~einander|Wir kennen ___ seit der Schule. (einander / selbst)~We have known each other since school.~einander
+seitdem:conjunction|since,ever since|Er ist glücklicher, ___ er sie kennt.|He has been happier since he has known her.|joins two clauses|verb_last_any|Seitdem sie weg ___, ist es ruhig. (sie ist)~Since she has been away, it has been quiet.~ist|Seitdem ich hier wohne, ___ besser. (ich schlafe)~Since I have lived here, I have slept better.~schlafe ich
+damals:adverb|then,at that time,back then|Wir waren ___ sehr jung.|We were very young at that time.||adverb_first|Damals ___ kein Handy. (wir hatten)~Back then we had no mobile phone.~hatten wir|Damals ___ alles anders. (sein, Vergangenheit)~Back then everything was different.~war
+früher:adverb|in the past,formerly,earlier|Wir haben uns ___ oft gesehen.|We used to see each other often in the past.||adverb_first|Früher ___ in Bonn. (sie wohnte)~She used to live in Bonn.~wohnte sie|Früher ___ mehr Briefe. (man schrieb)~In the past people wrote more letters.~schrieb man
+neulich:adverb|the other day,recently|Ich habe ___ deinen Bruder getroffen.|I met your brother the other day.||adverb_first|Neulich ___ meine alte Lehrerin. (ich traf)~The other day I met my old teacher.~traf ich|Neulich ___ ein Paket für dich. (kommen, Vergangenheit)~The other day a parcel came for you.~kam
+füreinander:adverb|for each other|Gute Freunde sind immer ___ da.|Good friends are always there for each other.||adverb_fixed|Wir helfen uns immer, wir sind ___ da. (füreinander / damals)~We always help each other, we are there for each other.~füreinander|Sie kochen ___: er für sie und sie für ihn. (füreinander / neulich)~They cook for each other: he for her and she for him.~füreinander
+zwar:adverb|admittedly,it is true that|Er ist ___ nett, aber sehr laut.|Admittedly he is nice, but very loud.|followed by aber|conj_pair|Sie ist ___ streng, aber fair. (zwar / weder)~She is strict, admittedly, but fair.~zwar|Ich mag ihn ___, aber heiraten will ich ihn nicht. (zwar / weder)~I do like him, but I do not want to marry him.~zwar
+ebenfalls:adverb|also,likewise,as well|Meine Schwester ist ___ verlobt.|My sister is engaged as well.|formal word for auch|adverb_fixed|Schönes Wochenende! – Danke, ___! (ebenfalls / neulich)~Have a nice weekend! – Thanks, you too!~ebenfalls|Tom ist geschieden, sein Bruder ist ___ geschieden. (ebenfalls / niemals)~Tom is divorced, his brother is divorced as well.~ebenfalls
+nachher:adverb|later,afterwards|Wir können ___ darüber reden.|We can talk about it later.||adverb_fixed|Jetzt habe ich keine Zeit, wir reden ___. (nachher / vorher)~I have no time now, we will talk later.~nachher|Erst essen wir, ___ gehen wir tanzen. (nachher / vorher)~First we eat, afterwards we go dancing.~nachher

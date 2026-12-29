@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Wortanker">
-  <rect width="64" height="64" rx="14" fill="#0B6B63"/>
+  <rect width="64" height="64" rx="14" fill="#0060DF"/>
   <g fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
     <path d="M32 18c-5-4-12-5-19-4v26c4-.6 8-.3 11 1"/>
     <path d="M32 18c5-4 12-5 19-4v26c-4-.6-8-.3-11 1"/>

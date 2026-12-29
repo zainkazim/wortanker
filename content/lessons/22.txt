@@ -1,0 +1,70 @@
+@ passive-agent | von or durch: who did it?
+= In the passive, name the person with von + dative and the cause or means with durch + accusative.
++ Only when it matters who or what did it.
+- Mit names a tool: Das Fenster wurde mit einem Stein zerstört.
+* von der Polizei verhaftet
+* durch einen Sturm zerstört
+* Active: Die Polizei verhaftet ihn.
+> Er wurde von der Polizei verhaftet. | He was arrested by the police.
+> Die Brücke wurde durch das Feuer zerstört. | The bridge was destroyed by the fire.
+> Der Präsident wird vom Volk gewählt. | The president is elected by the people.
+? Der Dieb wurde ___ der Polizei verhaftet. | The thief was arrested by the police. | von || Das Gesetz wurde ___ den Politikern beschlossen. | The law was passed by the politicians. | von
+? Das Haus wurde ___ ein Feuer zerstört. | The house was destroyed by a fire. | durch || Die Stadt wurde ___ den Krieg zerstört. | The city was destroyed by the war. | durch
+? Er wurde von ___ Richter gefragt. (der Richter) | He was asked by the judge. | dem || Sie wurde von ___ Partei gewählt. (die Partei) | She was elected by the party. | der
+? Das Dach wurde durch ___ Sturm zerstört. (der Sturm) | The roof was destroyed by the storm. | den || Das Tor wurde ___ einem Schlüssel geöffnet. (Werkzeug) | The gate was opened with a key. | mit
+@ verb-nouns | das Wählen: verbs as nouns
+= Any infinitive can become a noun with das and a capital letter: das Rauchen, das Lernen.
++ Activities in general, rules and signs.
+- Beim + verb noun means while doing: beim Essen.
+* rauchen → das Rauchen
+* beim Lesen = while reading
+* zum Schreiben = for writing
+> Das Rauchen ist hier verboten. | Smoking is forbidden here.
+> Beim Fahren darf man nicht telefonieren. | You must not make calls while driving.
+> Ich brauche Ruhe zum Lernen. | I need quiet for studying.
+? ___ Rauchen ist verboten. (Artikel) | Smoking is forbidden. | Das || ___ Demonstrieren ist ein Recht. (Artikel) | Demonstrating is a right. | Das
+? Das ___ fällt mir schwer. (warten) | Waiting is hard for me. | Warten || Das ___ im Park ist erlaubt. (spielen) | Playing in the park is allowed. | Spielen
+? ___ Essen spricht man nicht. (während) | You do not talk while eating. | Beim || Er hört ___ Kochen Radio. (während) | He listens to the radio while cooking. | beim
+? Ich brauche eine Brille ___ Lesen. (Zweck) | I need glasses for reading. | zum || Hast du etwas ___ Schreiben? (Zweck) | Do you have something to write with? | zum
+@ falls-sonst | falls, sonst, außer wenn
+= Falls means in case or if, with the verb at the end. Sonst means otherwise, with the verb right after it.
++ Conditions, warnings and rules.
+- Falls is less certain than wenn. Do not use it for things that always happen.
+* Falls es regnet, bleiben wir hier.
+* Beeil dich, sonst kommst du zu spät!
+* außer wenn = except when
+> Falls Sie Fragen haben, rufen Sie an! | If you have questions, call!
+> Zahl die Strafe, sonst wird es teurer. | Pay the fine, otherwise it will cost more.
+> Ich komme, außer wenn ich krank bin. | I will come unless I am ill.
+? ___ Sie Fragen haben, schreiben Sie mir! (falls / sonst) | If you have questions, write to me! | Falls || Nimm den Ausweis mit, ___ jemand fragt! (falls / sonst) | Take your ID with you in case someone asks! | falls
+? Sei pünktlich, ___ fährt der Zug ohne dich! (falls / sonst) | Be on time, otherwise the train will leave without you! | sonst || Sprich lauter, ___ hört dich niemand! (falls / sonst) | Speak up, otherwise nobody will hear you! | sonst
+? Falls er morgen ___, sag es ihm! (kommen) | If he comes tomorrow, tell him! | kommt || Falls du Hilfe ___, ruf mich an! (brauchen) | If you need help, call me! | brauchst
+? Beeil dich, sonst ___ zu spät! (wir kommen) | Hurry up, otherwise we will be late! | kommen wir || Iss etwas, sonst ___ Hunger! (du hast) | Eat something, otherwise you will be hungry! | hast du
+@ genitive-relative | der Mann, dessen Auto …
+= Dessen (der, das) and deren (die, plural) mean whose. The next noun has no article.
++ Mostly written language and news.
+- The form follows the owner, not the thing owned.
+* der Politiker, dessen Rede …
+* die Frau, deren Sohn …
+* die Leute, deren Häuser …
+> Das ist der Mann, dessen Auto gestohlen wurde. | That is the man whose car was stolen.
+> Die Partei, deren Plan gewann, freut sich. | The party whose plan won is happy.
+> Kinder, deren Eltern arbeiten, essen in der Schule. | Children whose parents work eat at school.
+? der Mann, ___ Tochter Politikerin ist | the man whose daughter is a politician | dessen || der Staat, ___ Bürger protestieren | the state whose citizens are protesting | dessen
+? die Frau, ___ Mann im Gefängnis ist | the woman whose husband is in prison | deren || die Stadt, ___ Rathaus alt ist | the town whose town hall is old | deren
+? das Land, ___ Hauptstadt Wien ist | the country whose capital is Vienna | dessen || das Kind, ___ Eltern arbeiten | the child whose parents work | dessen
+? die Leute, ___ Rechte wir verteidigen | the people whose rights we defend | deren || die Bürger, ___ Stimme zählt | the citizens whose vote counts | deren
+@ countries-people | Countries, people and languages
+= Most countries have no article. The adjective is written small, the language and the people with a capital letter.
++ polnisch, Polnisch, der Pole, die Polin.
+- Some countries have an article: die Schweiz, die Türkei, der Iran, die USA.
+* das Land: Frankreich; die Leute: der Franzose, die Französin
+* the adjective: französischer Käse
+* the language: Ich lerne Französisch.
+> Er kommt aus der Türkei. | He comes from Turkey.
+> Meine Nachbarin ist Polin. | My neighbour is Polish.
+> Ich mag italienisches Essen. | I like Italian food.
+? Sie kommt aus ___ Türkei. | She comes from Turkey. | der || Er wohnt in ___ Schweiz. | He lives in Switzerland. | der
+? Er ist ___. (Spanien, ein Mann) | He is Spanish. | Spanier || Sie ist ___. (Italien, eine Frau) | She is Italian. | Italienerin
+? Ich lerne ___. (die Sprache in Spanien) | I am learning Spanish. | Spanisch || In Österreich spricht man ___. | In Austria they speak German. | Deutsch
+? Ich trinke gern ___ Wein. (italienisch, der Wein) | I like drinking Italian wine. | italienischen || Das ist eine ___ Tradition. (deutsch, die Tradition) | That is a German tradition. | deutsche

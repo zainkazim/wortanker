@@ -1,0 +1,105 @@
+# Cooking, eating out and shopping
+[nouns]
+die Vorspeise|+n|starter,appetizer|Als ___ nehme ich eine Suppe.|I will have a soup as a starter.
+die Hauptspeise|+n|main course|Als ___ nehme ich Fisch.|I will have fish as a main course.
+der Nachtisch|+e|dessert|Zum ___ gibt es Eis.|There is ice cream for dessert.
+das Getränk|+e|drink,beverage|Welches ___ möchten Sie?|Which drink would you like?
+das Gericht|+e|dish,meal|Mein liebstes ___ ist Lasagne.|My favourite dish is lasagne.|food
+die Zutat|+en|ingredient|Eine ___ fehlt noch.|One ingredient is still missing.
+das Mehl|-|flour|Für den Kuchen brauche ich ___.|I need flour for the cake.
+die Sahne|-|cream|Möchten Sie ___ zum Kuchen?|Would you like cream with the cake?
+der Joghurt|+s|yoghurt,yogurt|Ich esse ___ mit Obst.|I eat yoghurt with fruit.
+die Marmelade|+n|jam|Ich esse Brot mit ___.|I eat bread with jam.
+der Honig|-|honey|Ich trinke Tee mit ___.|I drink tea with honey.
+der Knoblauch|-|garlic|In der Soße ist viel ___.|There is a lot of garlic in the sauce.
+die Soße|+n|sauce|Die ___ ist sehr scharf.|The sauce is very spicy.
+der Schinken|=|ham|Ich möchte ein Brot mit ___.|I would like a sandwich with ham.
+das Rindfleisch|-|beef|Die Suppe ist mit ___.|The soup is with beef.
+die Karotte|+n|carrot|Der Hase frisst eine ___.|The rabbit is eating a carrot.
+die Gurke|+n|cucumber|Für den Salat brauche ich eine ___.|I need a cucumber for the salad.
+der Pilz|+e|mushroom,fungus|Dieser ___ ist giftig.|This mushroom is poisonous.
+die Bohne|+n|bean|Die ___ ist noch hart.|The bean is still hard.
+die Birne|+n|pear|Die ___ ist sehr süß.|The pear is very sweet.
+die Erdbeere|+n|strawberry|Auf dem Kuchen liegt eine ___.|There is a strawberry on the cake.
+die Kirsche|+n|cherry|Die ___ ist rot und süß.|The cherry is red and sweet.
+die Traube|+n|grape|Möchtest du eine ___?|Would you like a grape?
+die Nuss|Nüsse|nut|Er kann keine ___ essen.|He cannot eat any nut.
+der Keks|+e|biscuit,cookie|Möchtest du einen ___?|Would you like a biscuit?
+die Süßigkeit|+en|sweet,candy|Das Kind bekommt eine ___.|The child gets a sweet.
+der Geschmack|Geschmäcker|taste,flavour,flavor|Der ___ ist sehr gut.|The taste is very good.
+das Trinkgeld|+er|tip|Wir geben dem Kellner ___.|We give the waiter a tip.|money
+die Bestellung|+en|order|Ihre ___ kommt gleich.|Your order is coming soon.|food or goods
+die Bedienung|+en|service,waiter or waitress|Die ___ war sehr freundlich.|The service was very friendly.|in a restaurant
+die Pfanne|+n|frying pan,pan|Das Ei ist in der ___.|The egg is in the frying pan.
+die Schüssel|+n|bowl|Der Salat ist in der ___.|The salad is in the bowl.
+der Deckel|=|lid,cover|Wo ist der ___ für den Topf?|Where is the lid for the pot?
+der Backofen|Backöfen|oven|Der Kuchen ist im ___.|The cake is in the oven.
+das Geschirr|-|dishes,crockery|Ich muss noch das ___ spülen.|I still have to wash the dishes.
+die Spülmaschine|+n|dishwasher|Die Teller sind in der ___.|The plates are in the dishwasher.
+die Kaffeemaschine|+n|coffee machine,coffee maker|Die ___ ist kaputt.|The coffee machine is broken.
+das Kaufhaus|Kaufhäuser|department store|Im ___ gibt es auch Kleidung.|There are clothes in the department store too.
+die Metzgerei|+en|butcher's,butcher's shop|Fleisch kaufe ich in der ___.|I buy meat at the butcher's.
+die Abteilung|+en|department|Die ___ für Schuhe ist unten.|The shoe department is downstairs.
+das Schaufenster|=|shop window|Das Kleid im ___ gefällt mir.|I like the dress in the shop window.
+die Ware|+n|goods,merchandise|Die ___ kommt morgen.|The goods are coming tomorrow.
+die Qualität|+en|quality|Die ___ ist sehr gut.|The quality is very good.
+die Auswahl|-|selection,choice,range|Hier gibt es eine große ___.|There is a large selection here.
+der Einkauf|Einkäufe|shopping,purchase|Der ___ war heute teuer.|The shopping was expensive today.
+der Automat|+en|vending machine,machine|Am ___ gibt es Getränke.|There are drinks at the vending machine.
+der Geldautomat|+en|cash machine,ATM,cashpoint|Wo ist hier ein ___?|Where is there a cash machine here?
+die Schlange|+n|queue,line,snake|Vor der Kasse ist eine lange ___.|There is a long queue at the checkout.
+der Bauer|+n|farmer|Der ___ verkauft Eier.|The farmer sells eggs.
+das Kochbuch|Kochbücher|cookbook,cookery book|Das steht in meinem ___.|It is in my cookbook.
+der Teig|+e|dough,batter|Der ___ muss eine Stunde ruhen.|The dough has to rest for an hour.
+der Koch|Köche|cook,chef|Mein Bruder ist ___ in einem Hotel.|My brother is a cook in a hotel.|male
+[verbs]
+braten|brät|hat gebraten|briet|fry,roast|Ich will den Fisch ___.|I want to fry the fish.
+schälen|~|peel|Kannst du die Kartoffeln ___?|Can you peel the potatoes?
+mischen|~|mix|Du musst alles gut ___.|You have to mix everything well.
+rühren|~|stir|Du musst die Soße ___.|You have to stir the sauce.
+spülen|~|wash up,rinse,do the dishes|Heute muss Tom ___.|Today Tom has to do the dishes.
+ab+trocknen|~|dry|Kannst du die Teller ___?|Can you dry the plates?|with a towel
+decken|~|cover,set the table,lay the table|Kannst du bitte den Tisch ___?|Can you set the table, please?|a table
+servieren|~|serve|Er wird gleich die Suppe ___.|He is about to serve the soup.
+riechen|riecht|hat gerochen|roch|smell|Ich kann nichts ___.|I cannot smell anything.
+wiegen|wiegt|hat gewogen|wog|weigh|Können Sie die Äpfel bitte ___?|Can you weigh the apples, please?
+an+probieren|~|try on|Ich möchte die Hose ___.|I would like to try on the trousers.
+aus+suchen|~|choose,pick out,pick|Du darfst dir ein Eis ___.|You may choose an ice cream.|everyday word
+aus+wählen|~|select|Bitte ein Produkt ___!|Please select a product!|formal word
+kontrollieren|~|check,inspect|Sie müssen die Rechnung ___.|You have to check the bill.
+umtauschen|tauscht um|hat umgetauscht|tauschte um|exchange|Kann ich die Hose ___?|Can I exchange the trousers?|goods in a shop
+liefern|~|deliver|Wir können morgen ___.|We can deliver tomorrow.
+reservieren|~|reserve,book|Ich möchte einen Tisch ___.|I would like to reserve a table.
+füllen|~|fill|Du musst die Flasche mit Wasser ___.|You have to fill the bottle with water.
+schließen|schließt|hat geschlossen|schloss|close,shut|Wir müssen um acht Uhr ___.|We have to close at eight o'clock.|formal word
+stehlen|stiehlt|hat gestohlen|stahl|steal|Man darf nichts ___.|You must not steal anything.
+packen|~|pack|Ich muss noch den Koffer ___.|I still have to pack the suitcase.
+ein+packen|~|wrap up,wrap|Können Sie das als Geschenk ___?|Can you wrap this as a present?
+aus+packen|~|unpack,unwrap|Darf ich das Geschenk ___?|May I unwrap the present?
+mitbringen|bringt mit|hat mitgebracht|brachte mit|bring along,bring with you|Soll ich etwas zu essen ___?|Shall I bring something to eat along?
+aufessen|isst auf|hat aufgegessen|aß auf|eat up,finish eating|Du musst nicht alles ___.|You do not have to eat everything up.
+[adjectives]
+satt|full,not hungry any more|Danke, ich bin ___.|Thank you, I am full.|after eating
+roh|raw|Der Fisch ist noch ___.|The fish is still raw.
+reif|ripe,mature|Die Banane ist noch nicht ___.|The banana is not ripe yet.
+fett|fatty,greasy,fat|Die Wurst ist mir zu ___.|The sausage is too fatty for me.|food
+vegetarisch|vegetarian|Ist die Suppe ___?|Is the soup vegetarian?
+bitter|bitter|Der Kaffee ist sehr ___.|The coffee is very bitter.
+hart|hard|Das Brot ist schon ___.|The bread is already hard.|not soft
+weich|soft|Das Ei ist noch ___.|The egg is still soft.
+giftig|poisonous,toxic|Vorsicht, die Pflanze ist ___!|Careful, the plant is poisonous!
+typisch|typical|Das Gericht ist ___ für Bayern.|The dish is typical of Bavaria.
+ausgezeichnet|excellent|Das Essen war ___.|The food was excellent.
+geöffnet|open|Der Laden ist bis acht ___.|The shop is open until eight.|on a shop door
+reduziert|reduced,on sale|Die Jacke ist heute ___.|The jacket is reduced today.
+fein|fine,delicate|Das Mehl ist sehr ___.|The flour is very fine.
+flüssig|liquid,runny,fluent|Die Butter ist schon ___.|The butter is already liquid.
+[others]
+genug:adverb|enough|Haben wir ___ Brot?|Do we have enough bread?||adverb_fixed|Danke, ich habe ___ gegessen, ich bin satt. (genug / wenig)~Thanks, I have eaten enough, I am full.~genug|Zehn Eier? Nein, sechs sind ___. (genug / fast)~Ten eggs? No, six are enough.~genug
+fast:adverb|almost,nearly|Die Flasche ist ___ leer.|The bottle is almost empty.||adverb_fixed|Es ist 11.58 Uhr, also ___ zwölf. (fast / genau)~It is 11.58, so almost twelve.~fast|Das Essen ist ___ fertig, nur noch eine Minute. (fast / schon)~The food is almost ready, just one more minute.~fast
+lieber:adverb|rather,preferably|Ich trinke ___ Tee als Kaffee.|I would rather drink tea than coffee.||adverb_fixed|Ich mag Fleisch, aber Fisch esse ich ___. (lieber / nie)~I like meat, but I prefer fish.~lieber|Möchtest du Saft oder ___ Wasser? (lieber / mehr)~Would you like juice or would you rather have water?~lieber
+zuerst:adverb|first,at first|Ich schneide ___ die Zwiebeln.|First I cut the onions.||adverb_first|Zuerst ___ die Kartoffeln. (wir kochen)~First we boil the potatoes.~kochen wir|Zuerst ___ einen Salat. (ich nehme)~First I will have a salad.~nehme ich
+danach:adverb|afterwards,after that|Wir essen und ___ gehen wir spazieren.|We eat and afterwards we go for a walk.||adverb_first|Danach ___ einen Kaffee. (wir trinken)~Afterwards we drink a coffee.~trinken wir|Danach ___ nach Hause. (ich fahre)~After that I am going home.~fahre ich
+zuletzt:adverb|last,finally,at the end|Das Salz kommt ___ in die Suppe.|The salt goes into the soup last.||adverb_first|Zuletzt ___ den Käse dazu. (man gibt)~Last, you add the cheese.~gibt man|Zuletzt ___ alles in den Ofen. (es kommt: verb only)~Finally everything goes into the oven.~kommt
+besonders:adverb|especially,particularly|Die Suppe schmeckt ___ gut.|The soup tastes especially good.||adverb_fixed|Ich mag Obst, ___ Äpfel. (besonders / aber)~I like fruit, especially apples.~besonders|Heute ist es ___ kalt, minus 15 Grad. (besonders / kaum)~Today it is particularly cold, minus 15 degrees.~besonders
+wenn:conjunction|if,when,whenever|Ich koche, ___ ich Zeit habe.|I cook when I have time.||verb_last_any|Wenn du Hunger ___, essen wir. (du hast)~If you are hungry, we will eat.~hast|Wenn es regnet, ___ zu Hause. (wir bleiben)~If it rains, we stay at home.~bleiben wir

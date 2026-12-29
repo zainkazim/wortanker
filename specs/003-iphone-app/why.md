@@ -43,5 +43,5 @@ The app records 1 to 3. Only the learner can report 4.
 
 - This rests on one learner's own experience, not on interviews or a study.
 - It has not been used on a real iPhone yet. T206 and T207 are there to find out.
-- The German has not been checked by a teacher. Until it is, the app says so.
+- The German has not been checked by a teacher. The owner chose to spot mistakes while studying; the app says it is a draft.
 - If study days do not go up after a week on the phone, the place was not the main problem, and the next step should be reminders or shorter rounds, not more features.

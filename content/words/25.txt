@@ -1,0 +1,105 @@
+# Opinions, plans and discussion
+[nouns]
+die Diskussion|+en|discussion,debate|Die ___ war sehr interessant.|The discussion was very interesting.
+das Argument|+e|argument,point|Das ist ein gutes ___.|That is a good argument.
+die Ansicht|+en|view,opinion|Ich bin anderer ___.|I am of a different view.|what you think
+der Standpunkt|+e|point of view,standpoint|Ich verstehe Ihren ___.|I understand your point of view.
+der Vorschlag|Vorschläge|suggestion,proposal|Ich habe einen ___.|I have a suggestion.
+die Bitte|+n|request|Ich habe eine ___ an Sie.|I have a request for you.
+die Forderung|+en|demand|Diese ___ ist nicht realistisch.|This demand is not realistic.
+die Kritik|+en|criticism,review|Deine ___ hat mir geholfen.|Your criticism helped me.
+der Zweifel|=|doubt|Ich habe keinen ___ daran.|I have no doubt about it.
+die Behauptung|+en|claim,assertion|Diese ___ ist falsch.|This claim is false.
+die Aussage|+n|statement|Seine ___ ist nicht klar.|His statement is not clear.
+die Erklärung|+en|explanation|Dafür gibt es eine einfache ___.|There is a simple explanation for that.
+die Bedeutung|+en|meaning,importance|Was ist die ___ von diesem Wort?|What is the meaning of this word?
+der Begriff|+e|term,concept|Dieser ___ kommt aus dem Englischen.|This term comes from English.
+der Ausdruck|Ausdrücke|expression|Diesen ___ kenne ich nicht.|I do not know this expression.
+die Tatsache|+n|fact|Das ist eine ___, keine Meinung.|That is a fact, not an opinion.
+der Fall|Fälle|case|In diesem ___ haben Sie recht.|In this case you are right.
+die Situation|+en|situation|Die ___ ist schwierig.|The situation is difficult.
+der Umstand|Umstände|circumstance|Dieser ___ macht alles schwerer.|This circumstance makes everything harder.
+das Ergebnis|+se|result,outcome|Das ___ überrascht mich nicht.|The result does not surprise me.
+die Reihe|+n|row,series,turn|Wir sitzen in der ersten ___.|We are sitting in the first row.
+die Reihenfolge|+n|order,sequence|Die ___ ist nicht wichtig.|The order is not important.
+der Vergleich|+e|comparison|Der ___ ist nicht fair.|The comparison is not fair.
+die Alternative|+n|alternative|Gibt es eine ___?|Is there an alternative?
+die Bemerkung|+en|remark,comment|Das war eine dumme ___.|That was a stupid remark.
+der Kontakt|+e|contact|Ich habe keinen ___ mehr zu ihm.|I have no more contact with him.
+die Rede|+n|speech|Die ___ dauerte eine Stunde.|The speech lasted an hour.
+die Absicht|+en|intention,purpose|Das war nicht meine ___.|That was not my intention.
+die Zukunft|-|future|In ___ will ich mehr lesen.|In future I want to read more.
+die Vergangenheit|-|past|Das liegt in der ___.|That is in the past.
+die Gegenwart|-|present|Wir leben in der ___.|We live in the present.|now
+das Jahrhundert|+e|century|Die Kirche ist aus dem 12. ___.|The church is from the 12th century.
+der Zeitpunkt|+e|moment,point in time|Das ist kein guter ___ dafür.|This is not a good moment for that.
+der Zufall|Zufälle|coincidence,chance|So ein ___!|What a coincidence!
+die Chance|+n|chance,opportunity|Gib ihm noch eine ___!|Give him another chance!
+das Pech|-|bad luck|Wir hatten ___ mit dem Wetter.|We had bad luck with the weather.
+der Sinn|+e|sense,meaning|Das hat keinen ___.|That makes no sense.
+der Zweck|+e|purpose|Welchen ___ hat dieser Knopf?|What purpose does this button have?
+die Art|+en|kind,way,type|Diese ___ von Musik mag ich.|I like this kind of music.
+die Form|+en|form,shape|Der Kuchen hat die ___ eines Herzens.|The cake has the shape of a heart.
+der Teil|+e|part|Der erste ___ war besser.|The first part was better.
+die Menge|+n|amount,quantity,crowd|Das ist eine große ___ Geld.|That is a large amount of money.
+die Zahl|+en|number,figure|Die ___ ist zu hoch.|The number is too high.
+die Anzahl|-|number|Die ___ der Teilnehmer ist begrenzt.|The number of participants is limited.|how many
+die Liste|+n|list|Dein Name steht nicht auf der ___.|Your name is not on the list.
+die Gruppe|+n|group|Unsere ___ hat acht Personen.|Our group has eight people.
+die Person|+en|person|Pro ___ kostet es zehn Euro.|It costs ten euros per person.
+die Sache|+n|thing,matter|Das ist eine wichtige ___.|That is an important matter.
+der Gegenstand|Gegenstände|object,item|Welcher ___ liegt auf dem Tisch?|Which object is on the table?
+der Gedanke|+n|thought,idea|Das ist ein schöner ___.|That is a nice thought.
+der Wille|+n|will|Das war nicht mein freier ___.|That was not of my own free will.
+der Versuch|+e|attempt,try,experiment|Das war ein guter ___.|That was a good attempt.
+[verbs]
+vermuten|~|suspect,assume,presume|Das kann ich nur ___.|I can only suspect that.
+zweifeln|~|doubt|Daran darf man ___.|One may doubt that.
+kritisieren|~|criticise,criticize|Du musst mich nicht immer ___.|You do not always have to criticise me.
+fest+legen|~|set,fix,determine|Wir müssen das Datum ___.|We have to set the date.
+sich einigen|~|agree,come to an agreement|Können wir uns auf einen Preis ___?|Can we agree on a price?|with sich and auf
+übertreiben|übertreibt|hat übertrieben|übertrieb|exaggerate|Du musst nicht immer ___.|You do not always have to exaggerate.
+erwidern|~|reply,return|Darauf konnte er nichts ___.|He could not reply anything to that.
+unterbrechen|unterbricht|hat unterbrochen|unterbrach|interrupt|Darf ich Sie kurz ___?|May I interrupt you for a moment?
+aus+drücken|~|express,squeeze out|Ich kann das nicht gut ___.|I cannot express that well.
+reden|~|talk,speak|Wir müssen ___.|We have to talk.
+flüstern|~|whisper|In der Bibliothek muss man ___.|You have to whisper in the library.
+verraten|verrät|hat verraten|verriet|give away,betray,reveal|Du darfst das Geheimnis nicht ___.|You must not give away the secret.
+aus+probieren|~|try out|Das möchte ich einmal ___.|I would like to try that out some time.
+beruhigen|~|calm down,calm,reassure|Ich konnte ihn nicht ___.|I could not calm him down.
+sich beruhigen|~|calm down|Du musst dich jetzt ___.|You have to calm down now.|with sich
+weiter+machen|~|carry on,continue,go on|Wir können nicht so ___.|We cannot carry on like this.
+fortsetzen|setzt fort|hat fortgesetzt|setzte fort|continue,resume|Wir wollen das Gespräch morgen ___.|We want to continue the conversation tomorrow.|formal; with an object
+geschehen|geschieht|ist geschehen|geschah|happen,occur|Es muss bald etwas ___.|Something has to happen soon.|formal word
+entstehen|entsteht|ist entstanden|entstand|arise,develop,come into being|So können Probleme ___.|That is how problems can arise.
+führen|~|lead,run,guide|Das kann zu Problemen ___.|That can lead to problems.
+nach+geben|gibt nach|hat nachgegeben|gab nach|give in,yield|Einer muss immer ___.|One person always has to give in.
+klingen|klingt|hat geklungen|klang|sound|Das soll nicht böse ___.|That is not meant to sound nasty.
+lassen|lässt|hat gelassen|ließ|let,leave,have something done|Du sollst mich in Ruhe ___.|You should leave me in peace.
+stimmen|~|be right,be correct,vote|Das kann nicht ___.|That cannot be right.
+hindern|~|stop,prevent,hinder|Niemand kann mich daran ___.|Nobody can stop me from that.
+meinen|~|mean,think|Was könnte sie damit ___?|What could she mean by that?|a person means or thinks
+[adjectives]
+einverstanden|in agreement,agreed|Damit bin ich ___.|I am in agreement with that.
+überzeugt|convinced|Ich bin davon ___.|I am convinced of it.
+wahrscheinlich|probable,likely,probably|Das ist nicht sehr ___.|That is not very likely.
+unmöglich|impossible|Das ist ___!|That is impossible!
+realistisch|realistic|Der Plan ist nicht ___.|The plan is not realistic.
+logisch|logical|Das ist doch ___.|That is logical.
+ernst|serious|Meinst du das ___?|Do you mean that seriously?
+peinlich|embarrassing|Das war mir sehr ___.|That was very embarrassing for me.
+seltsam|strange,odd,weird|Das klingt ___.|That sounds strange.|another word for komisch
+entscheidend|decisive,crucial|Der erste Eindruck ist ___.|The first impression is decisive.
+hilfreich|helpful,useful|Dein Tipp war sehr ___.|Your tip was very helpful.|a thing, not a person
+nützlich|useful|Das Buch ist sehr ___.|The book is very useful.
+egal|all the same,unimportant|Das ist mir ___.|It is all the same to me.
+deutlich|clear,clearly,distinct|Bitte sprechen Sie ___!|Please speak clearly!
+ähnlich|similar|Die beiden Ideen sind ___.|The two ideas are similar.
+häufig|frequent,common,frequently|Dieser Fehler ist sehr ___.|This mistake is very common.
+[others]
+stattdessen:adverb|instead|Er kam nicht, ___ rief er an.|He did not come; instead he called.||adverb_first|Ich gehe nicht ins Kino. Stattdessen ___ ein Buch. (ich lese)~I am not going to the cinema. Instead I am reading a book.~lese ich|Wir streiten nicht. Stattdessen ___ eine Lösung. (wir suchen)~We are not arguing. Instead we are looking for a solution.~suchen wir
+schließlich:adverb|finally,after all,in the end|Sie diskutierten lange und einigten sich ___.|They discussed for a long time and finally agreed.||adverb_first|Schließlich ___ einverstanden. (alle waren: verb only)~In the end everyone agreed.~waren|Schließlich ___ eine Lösung. (wir fanden)~Finally we found a solution.~fanden wir
+tatsächlich:adverb|actually,indeed,in fact|Er hat ___ recht gehabt.|He was actually right.||adverb_fixed|Ich glaubte es nicht, aber es ist ___ wahr. (tatsächlich / angeblich)~I did not believe it, but it is actually true.~tatsächlich|Sie ist ___ gekommen, ich habe sie selbst gesehen! (tatsächlich / angeblich)~She did indeed come, I saw her myself!~tatsächlich
+angeblich:adverb|supposedly,allegedly|Er ist ___ krank, aber ich habe ihn im Kino gesehen.|He is supposedly ill, but I saw him at the cinema.||adverb_fixed|Er hat ___ keine Zeit, aber ich glaube ihm nicht. (angeblich / tatsächlich)~He supposedly has no time, but I do not believe him.~angeblich|Das Haus ist ___ 500 Jahre alt, aber niemand hat Beweise. (angeblich / bestimmt)~The house is supposedly 500 years old, but nobody has proof.~angeblich
+bestimmt:adverb|certainly,definitely,surely|Das klappt ___!|That will definitely work out!||adverb_fixed|Keine Sorge, er kommt ___, er hat es versprochen! (bestimmt / kaum)~Don't worry, he will definitely come, he promised!~bestimmt|Du bist ___ müde nach der langen Reise. (bestimmt / angeblich)~You must surely be tired after the long journey.~bestimmt
+jedenfalls:adverb|in any case,anyway|Ich komme ___ mit.|I am coming along in any case.||adverb_fixed|Vielleicht regnet es. Ich nehme ___ einen Schirm mit. (jedenfalls / keineswegs)~Maybe it will rain. I am taking an umbrella in any case.~jedenfalls|Ich weiß nicht, wer recht hat. Ich war es ___ nicht! (jedenfalls / schließlich)~I do not know who is right. It was not me, anyway!~jedenfalls

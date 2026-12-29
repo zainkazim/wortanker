@@ -1,0 +1,70 @@
+@ am-im-um | am Montag, im Mai, um acht Uhr
+= Days use am, months and seasons use im, clock times use um.
++ Answers to wann?
+- Years stand alone: Ich bin 1990 geboren. It is in der Nacht and am Wochenende.
+* am: am Montag, am Abend, am 3. Mai
+* im: im Juli, im Winter
+* um: um neun Uhr, um halb zehn
+> Am Freitag habe ich Zeit. | On Friday I have time.
+> Im August ist es heiß. | It is hot in August.
+> Der Film beginnt um acht. | The film begins at eight.
+? Der Kurs ist ___ Dienstag. | The course is on Tuesday. | am || ___ Abend lese ich. | In the evening I read. | Am
+? ___ Winter ist es kalt. | It is cold in winter. | Im || Mein Geburtstag ist ___ Juni. | My birthday is in June. | im
+? Ich komme ___ zehn Uhr. | I am coming at ten o'clock. | um || ___ sieben stehe ich auf. | I get up at seven. | Um
+? Er arbeitet in ___ Nacht. | He works at night. | der || Was machst du ___ Wochenende? | What are you doing at the weekend? | am
+@ war-hatte | ich war, ich hatte: the simple past
+= For sein and haben in the past use war and hatte.
++ Everyday past, spoken and written.
+- Other verbs usually use the Perfekt when you speak; you learn it in A2.
+* ich war, du warst, er war, wir waren
+* ich hatte, du hattest, er hatte, wir hatten
+* ich and er have the same form
+> Gestern war ich krank. | Yesterday I was ill.
+> Wir hatten viel Spaß. | We had a lot of fun.
+> Wo warst du? | Where were you?
+? Gestern ___ ich im Kino. (sein) | Yesterday I was at the cinema. | war || Das Wetter ___ schön. (sein) | The weather was nice. | war
+? Ich ___ keine Zeit. (haben) | I had no time. | hatte || Er ___ Geburtstag. (haben) | It was his birthday. | hatte
+? Wo ___ du am Montag? (sein) | Where were you on Monday? | warst || Wir ___ im Garten. (sein) | We were in the garden. | waren
+? ___ du gestern Deutsch? (haben) | Did you have German yesterday? | Hattest || Wir ___ Glück. (haben) | We were lucky. | hatten
+@ clock | Telling the time: halb acht is 7.30
+= Halb acht means half an hour before eight: 7.30. Viertel nach = quarter past, Viertel vor = quarter to.
++ Everyday conversation.
+- Timetables use the 24-hour clock: 19.30 Uhr = neunzehn Uhr dreißig.
+* 7.15 = Viertel nach sieben
+* 7.30 = halb acht
+* 7.45 = Viertel vor acht
+> Es ist halb neun. | It is half past eight.
+> Ich komme um Viertel vor sechs. | I am coming at quarter to six.
+> Es ist zehn nach drei. | It is ten past three.
+? 8.30 = halb ___ | half past eight | neun || 5.30 = halb ___ | half past five | sechs
+? 9.15 = Viertel ___ neun | quarter past nine | nach || 4.10 = zehn ___ vier | ten past four | nach
+? 10.45 = Viertel ___ elf | quarter to eleven | vor || 2.55 = fünf ___ drei | five to three | vor
+? 19.30 Uhr = ___ acht | half past seven in the evening | halb || 12.30 Uhr = ___ eins | half past twelve | halb
+@ dates | Dates: am dritten Mai
+= For the date use am and add -ten (1 to 19) or -sten (from 20): am vierten, am zwanzigsten.
++ Birthdays, appointments, letters.
+- Irregular: ersten, dritten, siebten.
+* am 4. Mai = am vierten Mai
+* am 25. Juli = am fünfundzwanzigsten Juli
+* Heute ist der vierte Mai.
+> Ich habe am ersten April Geburtstag. | My birthday is on the first of April.
+> Heute ist der zehnte Juni. | Today is the tenth of June.
+> Am dreißigsten fahren wir nach Hause. | On the thirtieth we are going home.
+? am ___ Mai (2.) | on the second of May | zweiten || am ___ Juli (4.) | on the fourth of July | vierten
+? am ___ Januar (1.) | on the first of January | ersten || am ___ Oktober (3.) | on the third of October | dritten
+? am ___ Juni (20.) | on the twentieth of June | zwanzigsten || am ___ März (30.) | on the thirtieth of March | dreißigsten
+? Heute ist der ___ August. (5.) | Today is the fifth of August. | fünfte || Morgen ist der ___ Mai. (7.) | Tomorrow is the seventh of May. | siebte
+@ yes-no-doch | Questions with ja, nein and doch
+= In a yes/no question the verb comes first. Answer a negative question with doch, if you disagree.
++ Short everyday questions.
+- To agree with a negative question, say nein: Kommst du nicht? – Nein.
+* Kommst du morgen? – Ja. / Nein.
+* Kommst du nicht? – Doch!
+* The subject follows the verb: Hast du Zeit?
+> Regnet es? – Nein. | Is it raining? – No.
+> Hast du keine Zeit? – Doch! | Do you not have time? – Yes, I do!
+> Arbeiten Sie am Samstag? | Do you work on Saturday?
+? ___ du am Sonntag Zeit? (haben) | Do you have time on Sunday? | Hast || ___ es heute kalt? (sein) | Is it cold today? | Ist
+? Kommst du nicht mit? – ___, ich komme! | Are you not coming along? – Yes, I am! | Doch || Hast du kein Geld? – ___, hier sind zehn Euro! | Do you have no money? – Yes, I do, here are ten euros! | Doch
+? Schneit es im Juli? – ___! | Does it snow in July? – No! | Nein || Hat die Woche sieben Tage? – ___! | Does a week have seven days? – Yes! | Ja
+? Beginnt ___ um neun? (der Kurs / um neun der Kurs) | Does the course begin at nine? | der Kurs || Scheint heute ___? (Sonne / die Sonne) | Is the sun shining today? | die Sonne

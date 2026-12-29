@@ -1,0 +1,105 @@
+# Jobs, applications and office
+[nouns]
+der Arbeitgeber|=|employer|Mein ___ bezahlt den Kurs.|My employer pays for the course.
+der Arbeitnehmer|=|employee,worker|Jeder ___ hat Anspruch auf Urlaub.|Every employee is entitled to holiday.
+der Mitarbeiter|=|employee,member of staff,colleague|Der neue ___ kommt aus Polen.|The new member of staff comes from Poland.
+der Betrieb|+e|company,business,operation|Unser ___ hat 40 Mitarbeiter.|Our company has 40 employees.
+der Lebenslauf|Lebensläufe|CV,curriculum vitae,résumé|Schicken Sie uns bitte Ihren ___.|Please send us your CV.
+das Anschreiben|=|cover letter,covering letter|Das ___ sollte nur eine Seite lang sein.|The cover letter should be only one page long.
+die Unterlage|+n|document,paper|Eine ___ fehlt noch in Ihrer Mappe.|One document is still missing in your folder.
+die Stellenanzeige|+n|job advert,job advertisement|Ich habe Ihre ___ im Internet gesehen.|I saw your job advert on the internet.
+der Bewerber|=|applicant,candidate|Der ___ macht einen guten Eindruck.|The applicant makes a good impression.
+die Qualifikation|+en|qualification|Welche ___ haben Sie?|What qualification do you have?
+der Abschluss|Abschlüsse|degree,qualification,conclusion|Sie hat einen ___ in Biologie.|She has a degree in biology.|school or university
+die Karriere|+n|career|Er denkt nur an seine ___.|He only thinks about his career.
+die Beförderung|+en|promotion|Sie freut sich über die ___.|She is pleased about the promotion.|at work
+die Teilzeit|-|part-time,part-time work|Seit der Geburt arbeite ich in ___.|I have been working part-time since the birth.
+die Vollzeit|-|full-time,full-time work|Die Stelle ist in ___.|The job is full-time.
+die Schicht|+en|shift,layer|Meine ___ beginnt um sechs Uhr.|My shift starts at six o'clock.
+die Überstunde|+n|hour of overtime,overtime|Jede ___ wird bezahlt.|Every hour of overtime is paid.
+die Arbeitszeit|+en|working hours,working time|Meine ___ ist flexibel.|My working hours are flexible.
+die Arbeitslosigkeit|-|unemployment|Die ___ ist gesunken.|Unemployment has gone down.
+die Agentur|+en|agency|Eine ___ hat mir die Stelle vermittelt.|An agency found me the job.
+die Rente|+n|pension,retirement|Mit 67 geht man in ___.|People go into retirement at 67.
+die Gewerkschaft|+en|trade union,union,labor union|Die ___ fordert mehr Lohn.|The trade union is demanding higher wages.
+der Betriebsrat|Betriebsräte|works council|Der ___ hilft den Mitarbeitern.|The works council helps the employees.
+die Konferenz|+en|conference|Die ___ findet in Berlin statt.|The conference is taking place in Berlin.
+die Sitzung|+en|meeting,session|Die ___ dauert schon zwei Stunden.|The meeting has already lasted two hours.|formal
+das Protokoll|+e|minutes,record|Wer schreibt heute das ___?|Who is writing the minutes today?
+der Bericht|+e|report|Der ___ muss morgen fertig sein.|The report has to be ready tomorrow.
+die Präsentation|+en|presentation|Meine ___ dauert zehn Minuten.|My presentation takes ten minutes.
+das Projekt|+e|project|Das ___ läuft bis Dezember.|The project runs until December.
+die Frist|+en|deadline,time limit|Die ___ endet am Freitag.|The deadline is on Friday.
+der Auftrag|Aufträge|order,job,assignment|Wir haben einen großen ___ bekommen.|We got a big order.|business
+der Ansprechpartner|=|contact person,contact|Ihr ___ ist Herr Weber.|Your contact person is Mr Weber.
+der Leiter|=|head,manager,leader|Der ___ der Abteilung ist krank.|The head of the department is ill.
+das Team|+s|team|Wir sind ein gutes ___.|We are a good team.
+die Zusammenarbeit|-|cooperation,collaboration|Vielen Dank für die gute ___.|Thank you for the good cooperation.
+der Praktikant|+en|intern,trainee|Der ___ lernt schnell.|The intern learns quickly.
+der Lehrling|+e|apprentice|Der ___ arbeitet in der Werkstatt.|The apprentice works in the workshop.
+der Meister|=|master craftsman,master,champion|Der ___ erklärt dem Lehrling die Arbeit.|The master craftsman explains the work to the apprentice.
+der Bäcker|=|baker|Der ___ steht um drei Uhr auf.|The baker gets up at three o'clock.
+der Elektriker|=|electrician|Der ___ repariert die Lampe.|The electrician is repairing the lamp.
+der Architekt|+en|architect|Der ___ plant ein neues Haus.|The architect is planning a new house.
+der Journalist|+en|journalist|Der ___ schreibt einen Artikel.|The journalist is writing an article.
+der Rechtsanwalt|Rechtsanwälte|lawyer,solicitor,attorney|Mein ___ hat mir geholfen.|My lawyer helped me.
+der Pfleger|=|male nurse,carer|Der ___ hilft den Patienten.|The nurse helps the patients.|male nurse
+der Hersteller|=|manufacturer,producer|Der ___ sitzt in Japan.|The manufacturer is based in Japan.
+die Fabrik|+en|factory|In der ___ werden Autos gebaut.|Cars are built in the factory.
+die Industrie|+n|industry|Die ___ braucht viel Energie.|Industry needs a lot of energy.
+das Handwerk|+e|craft,trade|Das ___ sucht junge Leute.|The trades are looking for young people.
+die Dienstreise|+n|business trip|Er ist auf ___ in London.|He is on a business trip in London.
+der Streik|+s|strike|Der ___ dauert schon drei Tage.|The strike has already lasted three days.
+die Aufgabenliste|+n|to-do list,task list|Meine ___ wird immer länger.|My to-do list is getting longer and longer.
+das Vorbild|+er|role model,example|Meine Chefin ist mein ___.|My boss is my role model.
+die Kantine|+n|canteen,cafeteria|Mittags essen wir in der ___.|At noon we eat in the canteen.
+[verbs]
+ein+stellen|~|hire,employ,adjust|Die Firma will zehn Leute ___.|The company wants to hire ten people.
+entlassen|entlässt|hat entlassen|entließ|dismiss,fire,lay off|Die Firma muss Mitarbeiter ___.|The company has to lay off employees.
+befördern|~|promote,transport|Der Chef will sie ___.|The boss wants to promote her.
+beschäftigen|~|employ,occupy|Der Betrieb kann nur wenige Leute ___.|The business can only employ a few people.
+übernehmen|übernimmt|hat übernommen|übernahm|take over,take on|Kannst du diese Aufgabe ___?|Can you take on this task?
+sich vor+stellen|~|introduce oneself,imagine|Darf ich mich kurz ___?|May I briefly introduce myself?|with sich
+ein+reichen|~|submit,hand in|Sie müssen die Unterlagen bis Freitag ___.|You have to submit the documents by Friday.
+hinzu+fügen|~|add|Möchten Sie noch etwas ___?|Would you like to add something?
+zusammen+fassen|~|summarise,summarize,sum up|Kannst du den Bericht kurz ___?|Can you briefly summarise the report?
+besprechen|bespricht|hat besprochen|besprach|discuss,talk about|Das müssen wir morgen ___.|We have to discuss that tomorrow.
+diskutieren|~|discuss,debate|Darüber kann man lange ___.|You can discuss that for a long time.|different opinions; with über
+klären|~|clarify,clear up,sort out|Diese Frage müssen wir noch ___.|We still have to clarify this question.
+bestätigen|~|confirm|Bitte ___ Sie den Termin per E-Mail.|Please confirm the appointment by email.
+benachrichtigen|~|notify,inform|Wir werden Sie rechtzeitig ___.|We will notify you in good time.
+informieren|~|inform|Ich muss meinen Chef ___.|I have to inform my boss.
+sich kümmern|~|take care of,look after,deal with|Ich werde mich darum ___.|I will take care of it.|with sich and um
+sich konzentrieren|~|concentrate,focus|Bei dem Lärm kann ich mich nicht ___.|I cannot concentrate with this noise.|with sich
+sich weiter+bilden|~|do further training,continue one's education|Im Beruf muss man sich ständig ___.|In your job you have to keep doing further training.|with sich
+sich verabschieden|~|say goodbye|Ich möchte mich von Ihnen ___.|I would like to say goodbye to you.|with sich
+leisten|~|achieve,perform,afford|In diesem Job muss man viel ___.|You have to achieve a lot in this job.
+her+stellen|~|produce,manufacture,make|Die Firma will neue Produkte ___.|The company wants to manufacture new products.
+produzieren|~|produce|Die Fabrik kann 100 Autos am Tag ___.|The factory can produce 100 cars a day.
+pendeln|~ist|commute|Viele Menschen müssen jeden Tag ___.|Many people have to commute every day.
+streiken|~|be on strike,go on strike|Die Fahrer wollen morgen ___.|The drivers want to go on strike tomorrow.
+wirken|~|seem,have an effect|Im Gespräch sollte man ruhig ___.|In an interview you should seem calm.
+[adjectives]
+berufstätig|employed,working|Beide Eltern sind ___.|Both parents are working.
+flexibel|flexible|Meine Arbeitszeiten sind ___.|My working hours are flexible.
+teamfähig|able to work in a team|Wir suchen jemanden, der ___ ist.|We are looking for someone who is able to work in a team.
+motiviert|motivated|Das ganze Team ist sehr ___.|The whole team is very motivated.
+kreativ|creative|Für diesen Beruf muss man ___ sein.|You have to be creative for this job.
+erfahren|experienced|Unsere Ingenieurin ist sehr ___.|Our engineer is very experienced.
+geeignet|suitable,suited|Er ist für die Stelle gut ___.|He is well suited for the job.
+belastbar|resilient,able to work under pressure|Ich bin flexibel und ___.|I am flexible and able to work under pressure.
+befristet|temporary,fixed-term|Mein Vertrag ist auf ein Jahr ___.|My contract is limited to one year.|job contract
+unbefristet|permanent,unlimited|Die Stelle ist ___.|The job is permanent.
+anspruchsvoll|demanding,challenging|Die neue Aufgabe ist ziemlich ___.|The new task is quite demanding.
+fachlich|professional,technical|Sie ist ___ sehr gut.|She is technically very good.|about your field
+verantwortlich|responsible|Wer ist für das Projekt ___?|Who is responsible for the project?
+zuständig|in charge,responsible|Dafür bin ich leider nicht ___.|Unfortunately I am not in charge of that.|the right person or office
+erfolgreich|successful|Das Projekt war sehr ___.|The project was very successful.
+qualifiziert|qualified,skilled|Alle Bewerber waren gut ___.|All the applicants were well qualified.
+[others]
+mindestens:adverb|at least|Sie brauchen ___ zwei Jahre Erfahrung.|You need at least two years of experience.|a number|adverb_fixed|Für den Job muss man ___ 18 sein, nicht jünger. (mindestens / höchstens)~For the job you must be at least 18, not younger.~mindestens|Es dauert ___ eine Stunde, vielleicht auch zwei. (mindestens / höchstens)~It takes at least one hour, maybe even two.~mindestens
+höchstens:adverb|at most,no more than|Das Anschreiben sollte ___ eine Seite lang sein.|The cover letter should be at most one page long.||adverb_fixed|Ich habe wenig Zeit, ___ zehn Minuten. (höchstens / mindestens)~I have little time, ten minutes at most.~höchstens|In den Aufzug dürfen ___ sechs Personen, nicht mehr. (höchstens / mindestens)~At most six people are allowed in the lift, no more.~höchstens
+statt:preposition|instead of|Er schickte eine E-Mail ___ eines Briefes.|He sent an email instead of a letter.||prep_genitive|statt ___ Chefs (der Chef)~instead of the boss~des|statt ___ Sitzung (die Sitzung)~instead of the meeting~der
+falls:conjunction|in case,if|Rufen Sie an, ___ Sie Fragen haben.|Call if you have any questions.|maybe it will happen|verb_last_any|Falls du Hilfe ___, ruf mich an. (du brauchst)~In case you need help, call me.~brauchst|Falls der Chef fragt, ___ gleich zurück. (ich bin)~If the boss asks, I will be right back.~bin ich
+nebenbei:adverb|on the side,at the same time|Sie studiert und arbeitet ___ als Kellnerin.|She is a student and works as a waitress on the side.||adverb_fixed|Er hat eine volle Stelle und schreibt ___ Bücher. (nebenbei / höchstens)~He has a full-time job and writes books on the side.~nebenbei|Ich höre ___ Radio, wenn ich koche. (nebenbei / mindestens)~I listen to the radio at the same time when I cook.~nebenbei
+zunächst:adverb|first,at first,initially|Er arbeitet ___ in Teilzeit.|He is working part-time at first.|formal word|adverb_first|Zunächst ___ den Bericht. (wir besprechen)~First we will discuss the report.~besprechen wir|Zunächst ___ alles gut. (laufen, Vergangenheit)~At first everything went well.~lief
