@@ -49,6 +49,13 @@ describe('first and delayed pass', () => {
       expect(reduceFacet(first(), second({ assistance: [a] }), T0 + 24 * H).status).toBe('awaiting_delay')
     }
   })
+  it('the tip is no mistake while learning, but a known word that needed it starts again', () => {
+    expect(reduceFacet(undefined, attempt({ assistance: ['tip'] }), T0)).toMatchObject({ status: 'learning', errorCount: 0 })
+    expect(reduceFacet(first(), second({ assistance: ['tip'] }), T0 + 24 * H)).toMatchObject({ status: 'needs_practice', firstPass: null, errorCount: 1 })
+    const due = reduceFacet(first(), second(), T0 + 24 * H)
+    expect(reduceFacet(due, attempt({ sessionId: 's3', assistance: ['tip'] }), T0 + 25 * H).status).toBe('certified')
+    expect(reduceFacet(due, attempt({ sessionId: 's3', assistance: ['tip'] }), T0 + 5 * DAY).status).toBe('needs_practice')
+  })
   it('AC06/AC07: a wrong or revealed delayed answer clears the chain and keeps history', () => {
     for (const over of [{ outcome: 'wrong' as Outcome }, { assistance: ['reveal'] as Assistance[] }]) {
       const s = reduceFacet(first(), second(over), T0 + 24 * H)
@@ -100,7 +107,7 @@ describe('properties', () => {
   const step = fc.record({
     gapH: fc.integer({ min: 0, max: 60 }), session: fc.integer({ min: 0, max: 3 }), typed: fc.boolean(),
     outcome: fc.constantFrom<Outcome>('correct', 'near_miss', 'wrong'),
-    assistance: fc.constantFrom<Assistance[]>([], ['hint'], ['reveal'], ['dictionary']),
+    assistance: fc.constantFrom<Assistance[]>([], ['hint'], ['tip'], ['reveal'], ['dictionary']),
   })
   it('certification always has two qualifying, unassisted passes behind it', () => {
     fc.assert(fc.property(fc.array(step, { maxLength: 30 }), (steps) => {

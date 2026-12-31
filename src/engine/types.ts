@@ -111,7 +111,8 @@ export interface WordState {
   revision: number
 }
 
-export type Assistance = 'hint' | 'reveal' | 'dictionary' | 'audio'
+/** `tip` shows the answer before the learner writes it. `reveal` is only in results from before the tip existed. */
+export type Assistance = 'hint' | 'tip' | 'reveal' | 'dictionary' | 'audio'
 export type Outcome = 'correct' | 'near_miss' | 'wrong'
 
 export interface AttemptEvent {

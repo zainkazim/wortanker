@@ -35,3 +35,6 @@ export function evaluate(q: Question, response: string): Evaluation {
   if (accepted.some((a) => transliterate(lower(a)) === transliterate(lower(given)))) return result('near_miss', 'umlaut')
   return result('wrong')
 }
+
+/** The answer as the learner should enter it. A shown meaning can be longer than what has to be typed. */
+export const tipFor = (q: Question): string => q.choices || evaluate(q, q.answer).outcome === 'correct' ? q.answer : q.accepted[0]!

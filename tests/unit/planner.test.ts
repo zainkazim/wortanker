@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { countOutstanding, nextCheckpoint, planOptionalPractice, planRound, planTonight, requeue, type RoundItem } from '../../src/engine/planner.ts'
+import { comesBack, countOutstanding, nextCheckpoint, planOptionalPractice, planRound, planTonight, requeue, type RoundItem } from '../../src/engine/planner.ts'
 import { eligibleAt } from '../../src/engine/time.ts'
 import { attempt, bigCorpus, facet, H, snapshotOf, T0 } from './fixtures.ts'
 
@@ -50,6 +50,12 @@ describe('today', () => {
     const q = questions(planRound(snapshotOf([]), corpus, T0))
     const next = requeue(q.slice(1), q[0]!)
     expect(next[3]).toMatchObject({ entryId: q[0]!.entryId, facetId: 'headword', templateId: 'headword.from-meaning' })
+  })
+  it('never blocks a round: a miss comes back once, and not at all after the tip', () => {
+    const q = questions(planRound(snapshotOf([]), corpus, T0))
+    expect(comesBack(q[0]!, [])).toBe(true)
+    expect(comesBack(q[0]!, ['tip'])).toBe(false)
+    expect(comesBack(requeue(q.slice(1), q[0]!)[3]!, [])).toBe(false)
   })
 })
 
