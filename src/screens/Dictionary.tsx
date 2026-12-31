@@ -1,18 +1,17 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { useApp, useNow } from '../app/context.tsx'
-import { isLesson, type Band } from '../engine/levels.ts'
+import { type Band } from '../engine/levels.ts'
 import { wordStatus, type WordDisplay } from '../engine/progress.ts'
 import type { Level, PartOfSpeech } from '../engine/types.ts'
 import { German, Page, Status } from '../ui/components.tsx'
-import { Difficulty } from '../ui/plan.tsx'
 import { plural, POS_LABEL, STATUS } from '../ui/labels.ts'
 
 const PAGE = 50
 const STATUSES: WordDisplay[] = ['not_introduced', 'learning', 'needs_practice', 'awaiting_delay', 'certified', 'review_due']
 
 export function Dictionary() {
-  const { app, corpus, snapshot } = useApp()
+  const { app, snapshot } = useApp()
   const [params, setParams] = useSearchParams() // in the URL, so Back restores it
   const [shown, setShown] = useState(PAGE)
   const now = useNow()
@@ -32,19 +31,19 @@ export function Dictionary() {
   )
   return (
     <Page title="Dictionary">
-      <label>Search in German or English<input type="search" value={q} onChange={(e) => set('q', e.target.value)} autoComplete="off" /></label>
-      <div className="row filters">
+      <label className="search"><span className="hidden">Search in German or English</span><input type="search" placeholder="German or English" value={q} onChange={(e) => set('q', e.target.value)} autoComplete="off" /></label>
+      <details className="filterbox" open={!!(pos || level || band || status) || undefined}><summary>Filter</summary><div className="row filters">
         {select('Type', 'pos', pos, Object.entries(POS_LABEL).filter(([k]) => k !== 'other' && k !== 'grammar'))}
         {select('Level', 'level', level, [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2']])}
         {select('Difficulty', 'band', band, [['easy', 'Easy'], ['medium', 'Medium'], ['hard', 'Hard']])}
         {select('Status', 'status', status, STATUSES.map((s) => [s, STATUS[s].label]))}
-      </div>
-      <p role="status" className="muted">{plural(results.length, 'word')} of {[...corpus!.entries.values()].filter((e) => !isLesson(e)).length} ready ({corpus!.manifest.plannedEntries.toLocaleString('en-GB')} planned)</p>
-      <ul className="plain list">
+      </div></details>
+      <p role="status" className="muted small">{plural(results.length, 'word')}</p>
+      <ul className="plain rows">
         {results.slice(0, shown).map(({ entry: e, status: s }) => (
-          <li key={e.id}><Link to={`/word/${e.id}`} className="card linkcard">
-            <span><German className="listword">{e.forms.article ? `${e.forms.article} ` : ''}{e.headword}</German><br />{e.senses[0]!.meaningEn}<br /><span className="muted small">{e.level}</span> <Difficulty entry={e} /></span>
-            <span className="end">{!snapshot!.user.opened.includes(e.batchId) ? <span className="status">Not open yet</span> : <Status value={s} />}</span>
+          <li key={e.id}><Link to={`/word/${e.id}`} className="linkcard">
+            <span><German className="listword">{e.forms.article ? `${e.forms.article} ` : ''}{e.headword}</German><br /><span className="muted">{e.senses[0]!.meaningEn}</span></span>
+            <span className="end">{s === 'not_introduced' ? <span className="muted small">{e.level}</span> : <Status value={s} />}</span>
           </Link></li>
         ))}
       </ul>

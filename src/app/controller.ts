@@ -9,7 +9,7 @@ import { POLICY } from '../engine/policy.ts'
 import { buildQuestion, type Question } from '../engine/questions.ts'
 import { displayStatus } from '../engine/reducer.ts'
 import { berlinDate } from '../engine/time.ts'
-import type { Assistance, AttemptEvent, ConfirmedAttempt, Corpus, FacetDisplay, FacetId, FacetState, Level, SessionRecord, Settings, Snapshot, TonightSet } from '../engine/types.ts'
+import type { Assistance, AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, FacetDisplay, FacetId, FacetState, Level, SessionRecord, Settings, Snapshot, TonightSet } from '../engine/types.ts'
 
 export type RoundKind = 'today' | 'tonight' | 'extra'
 export interface Feedback extends Evaluation { before: FacetDisplay; after: FacetDisplay; state: FacetState; practiceOnly: boolean }
@@ -40,11 +40,14 @@ export interface AppState {
   sessions: SessionRecord[]
   tonight: TonightSet | null
   corrected: number
+  /** Set when the phone could not save. Nothing on screen may pretend otherwise. */
+  saveFailed: boolean
+  backupAt: number | null
 }
 
 const initial: AppState = {
   phase: 'loading', error: null, account: null, corpus: null, snapshot: null, pending: [], rejected: 0, sync: 'synced', lastSyncAt: null,
-  draft: null, todayAttempts: [], sessions: [], tonight: null, corrected: 0,
+  draft: null, todayAttempts: [], sessions: [], tonight: null, corrected: 0, saveFailed: false, backupAt: null,
 }
 
 /** Connects the pure engine, the outbox and the store. Holds no learning rules itself. */
@@ -93,7 +96,7 @@ export class Controller {
       this.set({ snapshot: cached, sync: 'waiting' })
     }
     await this.restoreDraft()
-    this.set({ phase: 'ready' })
+    this.set({ phase: 'ready', backupAt: await this.outbox.backupAt() })
     void this.syncNow()
   }
 
@@ -159,7 +162,10 @@ export class Controller {
     const usable = draft && draft.corpusVersion === this.state.corpus!.manifest.corpusVersion && berlinDate(draft.session.startedAt) === berlinDate(this.now())
     this.set({ draft: usable ? draft : null })
   }
-  private async setDraft(draft: Draft) { this.set({ draft }); await this.outbox!.saveDraft(draft) }
+  private async setDraft(draft: Draft) {
+    this.set({ draft })
+    try { await this.outbox!.saveDraft(draft) } catch { this.set({ saveFailed: true }) }
+  }
 
   /** For steps: saves first, then shows. A new card on screen is therefore always ready for a tap. */
   private async showSaved(draft: Draft) {
@@ -196,7 +202,9 @@ export class Controller {
   private async step<T>(work: () => Promise<T>): Promise<T | null> {
     if (this.stepping) return null
     this.stepping = true
-    try { return await work() } finally { this.stepping = false }
+    try { return await work() }
+    catch (err) { console.error(err); this.set({ saveFailed: true }); return null } // for example a full disk, or storage that iOS closed in the background
+    finally { this.stepping = false }
   }
 
   /** Returns the session ID, or null when there is nothing to ask. */
@@ -274,7 +282,7 @@ export class Controller {
     if (!d || !this.store) return
     this.unsavedMs = 0
     this.set({ sessions: [...this.state.sessions.filter((s) => s.id !== d.session.id), d.session] })
-    await this.outbox!.saveDraft(d)
+    try { await this.outbox!.saveDraft(d) } catch { this.set({ saveFailed: true }); return }
     void this.store.saveSession(d.session).catch(() => { /* effort time only; never hold up the learner for it */ })
   }
   async endSession() {
@@ -314,6 +322,12 @@ export class Controller {
   async report(entryId: string, facetId: FacetId | null, templateId: string | null, reason: string) {
     await this.store!.report({ id: crypto.randomUUID(), entryId, facetId, templateId, reason: reason.slice(0, 500), contentVersion: this.state.corpus!.manifest.corpusVersion, createdAt: this.now() })
   }
+  reports = async (): Promise<ContentReport[]> => (await this.store!.reports()).sort((a, b) => b.createdAt - a.createdAt)
+  async deleteReport(id: string) { await this.store!.deleteReport!(id) }
+  /** Remembers when the last backup was made, for the reminder. */
+  async backupSaved() { const at = this.now(); this.set({ backupAt: at }); await this.outbox?.setBackupAt(at).catch(() => { /* only the reminder depends on it */ }) }
+  /** iOS can close our storage while the app sleeps. Then a fresh start is the cure, before the next answer is lost. */
+  storageWorks = async (): Promise<boolean> => { try { await this.outbox?.draft(); await this.store?.tonight('check'); return true } catch { return false } }
   async saveSettings(settings: Settings) {
     const s = this.state.snapshot!
     this.set({ snapshot: { ...s, user: { ...s.user, settings } } })

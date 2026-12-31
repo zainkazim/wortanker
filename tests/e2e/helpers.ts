@@ -26,11 +26,12 @@ export async function useSmallList(page: Page, plannedBatches = 2) {
   })
 }
 
-/** First visit: reads the plan, picks a level, then opens Today. */
+/** First visit: reads the idea, picks a level, then opens Today. */
 export async function begin(page: Page, level = 'A1') {
   await page.goto('/')
-  await page.getByRole('button', { name: 'Next' }).click()
-  await page.getByRole('heading', { name: 'How you will learn' }).waitFor()
+  const skip = page.getByRole('button', { name: 'Continue in the browser' }) // iPhones see the install page first
+  await skip.or(page.getByRole('button', { name: 'Next' })).waitFor()
+  if (await skip.isVisible()) await skip.click()
   await page.getByRole('button', { name: 'Next' }).click()
   await page.getByRole('button', { name: `Start at ${level}` }).click()
   await page.getByRole('heading', { name: 'Your roadmap' }).waitFor()

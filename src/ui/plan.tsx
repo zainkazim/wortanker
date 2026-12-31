@@ -2,19 +2,18 @@ import type { Entry } from '../engine/types.ts'
 import { bandOf } from '../engine/levels.ts'
 
 export const LEVEL_TEXT = {
-  A1: { can: 'You are starting out: introduce yourself, shop, ask simple questions.', know: 'little or no German' },
-  A2: { can: 'You manage everyday life: travel, appointments, talking about the past.', know: 'the basics' },
-  B1: { can: 'You hold a conversation: work, opinions, plans, problems.', know: 'everyday German' },
-  B2: { can: 'You argue and explain: economy, society, formal texts.', know: 'enough German to live with it' },
+  A1: { can: 'Introduce yourself, shop, ask simple questions.', know: 'little or no German' },
+  A2: { can: 'Travel, appointments, talking about the past.', know: 'the basics' },
+  B1: { can: 'Work, opinions, plans, problems.', know: 'everyday German' },
+  B2: { can: 'Economy, society, formal texts.', know: 'enough German to live with it' },
 } as const
 
 export function WhyUse() {
   return (
     <ul className="ticks">
-      <li><strong>You type the German yourself.</strong> Many apps let you tap the right answer. Here you mostly have to remember it.</li>
-      <li><strong>One lucky answer is not enough.</strong> A word is finished only when you get it right on two different days.</li>
-      <li><strong>You learn the whole word.</strong> Article, plural and past form come with it, so you can use it in a sentence.</li>
-      <li><strong>Old words come back.</strong> The app asks again after 3, 7, 14 and 30 days, before you forget.</li>
+      <li><strong>You type the German yourself.</strong> No guessing from a list.</li>
+      <li><strong>Right on two different days.</strong> Only then is a word finished.</li>
+      <li><strong>Old words come back.</strong> After 3, 7, 14 and 30 days.</li>
     </ul>
   )
 }

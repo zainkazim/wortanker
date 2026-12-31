@@ -8,6 +8,13 @@
 - [X] T204 Backup through the share sheet, and restore with checks in `src/app/phone.ts`, `src/data/backup.ts`
 - [X] T205 Tests in Safari's engine in `tests/e2e/phone.spec.ts`
 - [X] T208 Colours, dark mode, phone text size, tab icons and 44-point buttons (FR-206) in `src/ui/styles.css`, tested in `tests/e2e/quality.spec.ts`
+- [X] T219 List of reported mistakes (FR-207) in `src/screens/Reports.tsx`, tested in `tests/e2e/safety.spec.ts`
+- [X] T220 Failed saves, crash screen and backup reminder (FR-208) in `src/app/CrashScreen.tsx`, `src/app/controller.ts`
+- [X] T221 Content Security Policy (FR-209) in `vite.config.ts`
+- [X] T222 Smaller word file and search index built at first use in `src/content/pack.ts`, `src/content/repository.ts`
+- [X] T223 Larger type, less text and a practice screen without menus (FR-210) in `src/ui/styles.css`, `src/screens/`
+- [X] T224 Icon without the Share menu (FR-201) in `scripts/profile.ts`, `src/ui/HomeScreen.tsx`
+- [ ] T225 OWNER Try both ways to add the icon on the iPhone
 - [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
 - [ ] T207 OWNER Seven days of phone-only study (SC-202)
 

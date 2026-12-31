@@ -8,6 +8,7 @@ const STATUSES = ['learning', 'needs_practice', 'awaiting_delay', 'certified']
 /** Reads a backup file and refuses anything that could leave broken results behind. */
 export function parseBackup(text: string, corpus: Corpus): ExportData {
   let d: unknown
+  if (text.length > 50_000_000) throw new BackupError('This file is too large to be a Wortanker backup.')
   try { d = JSON.parse(text.replace(/^\ufeff/, '')) } catch { throw new BackupError('This is not a Wortanker backup file.') }
   if (!isObject(d) || d.format !== 'wortanker-export') throw new BackupError('This is not a Wortanker backup file.')
   if (d.formatVersion !== 1) throw new BackupError('This backup was made by a newer version. Update the app first.')
@@ -28,6 +29,7 @@ export function parseBackup(text: string, corpus: Corpus): ExportData {
       if (s.status === 'certified' && typeof s.dueAt !== 'number') throw damaged()
     }
   }
+  if (!(d.reports as Record<string, unknown>[]).every((r) => typeof r.entryId === 'string' && typeof r.reason === 'string' && typeof r.createdAt === 'number' && Number.isFinite(r.createdAt))) throw damaged()
   if (!(d.attempts as Record<string, unknown>[]).every((a) => typeof a.confirmedAt === 'number')) throw damaged()
   return d as unknown as ExportData
 }

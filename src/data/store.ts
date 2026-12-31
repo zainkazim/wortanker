@@ -37,6 +37,9 @@ export interface ProgressStore {
   tonight(dateKey: string): Promise<TonightSet | null>
   saveSettings(s: Settings): Promise<void>
   report(r: ContentReport): Promise<void>
+  reports(): Promise<ContentReport[]>
+  /** Local mode only. */
+  deleteReport?(id: string): Promise<void>
   exportAll(): Promise<ExportData>
   /** Replaces everything on this device, all or nothing. Local mode only: an account syncs instead. */
   restore?(data: ExportData): Promise<void>

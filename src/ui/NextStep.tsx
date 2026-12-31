@@ -28,11 +28,11 @@ export function NextStep() {
   const learn = [fresh.length - lessons > 0 && plural(fresh.length - lessons, 'new word'), lessons > 0 && plural(lessons, 'grammar lesson')].filter(Boolean).join(' and ')
 
   return (
-    <section className="card">
+    <section className="hero">
       <p className="eyebrow">{snapshot!.user.level} · Stage {stageNo(m, batch.id)}</p>
       <h2>{batch.title}</h2>
       <Meter value={finished} max={ids.length} label={`${finished} of ${ids.length} words finished`} />
-      <p className="muted small">{started === 0 ? 'You have not started this stage yet.' : `You have started ${plural(started, 'word')}. A word is finished when you get it right on two different days.`}</p>
+      {started > finished && <p className="small">You have started {plural(started, 'word')}.</p>}
       {draft && draft.queue.length > 0 ? (
         <button className="primary big" onClick={() => navigate(`/practice/${draft.session.id}`)}>Resume round ({draft.queue.length} left)</button>
       ) : plan.length > 0 ? (
@@ -42,7 +42,7 @@ export function NextStep() {
           <p><strong>You are done for now.</strong> {next ? `Your next questions open ${formatDateTime(next)}.` : 'Everything here is up to date.'}</p>
           {planOptionalPractice(view, corpus!, now).length > 0 && (
             <><button onClick={() => void start('extra')}>Extra practice</button>
-              <p className="muted small">Optional. It does not finish a word sooner, and a wrong answer sends that question back to practice.</p></>
+              <p className="small">Optional. It does not finish a word sooner.</p></>
           )}
         </>
       )}

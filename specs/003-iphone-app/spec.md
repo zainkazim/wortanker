@@ -13,12 +13,16 @@ The reasons and the experience behind this are in [why.md](why.md).
 
 ## Requirements
 
-- **FR-201** An iPhone visitor in a browser sees how to add the app to the Home Screen before starting, because the icon has its own storage.
+- **FR-201** An iPhone visitor in a browser sees how to add the app to the Home Screen before starting, because the icon has its own storage. A second way, an Apple Web Clip file, works without the Share menu.
 - **FR-202** The app runs full screen, keeps clear of the notch and the home bar, works offline, and works in Safari's engine.
   The next button is in view without scrolling, does not move, and never loses a tap.
 - **FR-203** A backup file moves all progress to another device. A damaged or foreign file changes nothing.
 - **FR-204** Running costs are zero: no paid API, no server, no account.
 - **FR-206** Colours mean one thing everywhere: blue can be tapped or is where you are, green is right or finished, red is wrong or deletes, orange asks for attention. A word or sign always says the same. Light and dark follow the phone, text passes WCAG AA, and buttons are at least 44 points.
+- **FR-207** Reported mistakes are listed in the app with word, question, text and date. They can be copied, sent and deleted one by one, and they are in the backup.
+- **FR-208** A failed save is always shown. A faulty screen offers a restart and a backup instead of a blank page. A reminder appears when the last backup is over a week old.
+- **FR-209** The published app may only load from and connect to its own address. The word file name contains its checksum.
+- **FR-210** One thing per screen: while practising, only the question is shown. Words are large, explanations open on request, and text follows the size set on the phone.
 - **FR-205** (step 2) The Flutter app reads the same word files and the same backup file, and follows the same learning rules.
 
 ## Success

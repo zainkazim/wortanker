@@ -126,6 +126,8 @@ export class LocalStore implements ProgressStore {
     await tx.done
   }
   async report(r: ContentReport) { await this.db.put('reports', r) }
+  reports() { return this.db.getAll('reports') }
+  async deleteReport(id: string) { await this.db.delete('reports', id) }
 
   async exportAll(): Promise<ExportData> {
     const user = (await this.db.get('user', ME))!

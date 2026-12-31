@@ -44,6 +44,7 @@ export function Settings() {
     try {
       const data = await app.exportData()
       if (await saveFile(`wortanker-export-${data.exportedAt.slice(0, 10)}.json`, JSON.stringify(data, null, 2)) === 'cancelled') { setNote('Backup not saved.'); return }
+      await app.backupSaved()
       setNote(`Exported ${plural(data.attempts.length, 'confirmed answer')}${data.pendingNotConfirmed.length ? ` and ${data.pendingNotConfirmed.length} not yet confirmed` : ''}.`)
     } catch (e) { setNote(`Export failed: ${message(e)}`) }
   }
@@ -83,6 +84,7 @@ export function Settings() {
           <div className="row"><button className={pending.length ? 'danger' : 'primary'} onClick={() => void app.signOut()}>Sign out</button><button onClick={() => setLeaving(false)}>Cancel</button></div>
         </Dialog>
       </section>
+      <section className="card"><h2>Mistakes you reported</h2><p>See them, copy them or send them. They stay on this device until you delete them.</p><p><Link to="/reports">Your reports</Link></p></section>
       <section className="card"><h2>On your iPhone</h2><HomeScreenSteps /><p className="muted small">The icon keeps its own progress. To bring yours along, save a backup here and restore it there.</p></section>
       <p><Link to="/references">References and licences</Link></p>
     </Page>

@@ -21,11 +21,8 @@ for (const colorScheme of ['light', 'dark'] as const) test(`AC26: every screen p
   await page.goto('/')
   await check(page, 'welcome 1')
   await page.getByRole('button', { name: 'Next' }).click()
-  await page.getByRole('heading', { name: 'How you will learn' }).waitFor()
-  await check(page, 'welcome 2')
-  await page.getByRole('button', { name: 'Next' }).click()
   await page.getByRole('heading', { name: 'Where do you want to start?' }).waitFor()
-  await check(page, 'welcome 3')
+  await check(page, 'welcome 2')
   await begin(page)
   await check(page, 'today')
   await page.getByRole('button', { name: 'Learn 5 new words' }).click()
@@ -38,7 +35,7 @@ for (const colorScheme of ['light', 'dark'] as const) test(`AC26: every screen p
   await check(page, 'why dialog')
   await page.keyboard.press('Escape')
   await expect(page.getByRole('button', { name: 'Why?' })).toBeFocused()
-  for (const p of ['/dictionary', '/word/de-strasse-noun', '/word/de-aufstehen-verb', '/journey', '/progress', '/tonight', '/settings', '/references', '/guide', '/word/grammar-accusative']) {
+  for (const p of ['/dictionary', '/word/de-strasse-noun', '/word/de-aufstehen-verb', '/journey', '/progress', '/tonight', '/settings', '/references', '/reports', '/guide', '/word/grammar-accusative']) {
     await page.goto(p)
     await check(page, p)
   }

@@ -6,12 +6,14 @@ import { Journey } from '../screens/Journey.tsx'
 import { Login } from '../screens/Login.tsx'
 import { Practice } from '../screens/Practice.tsx'
 import { Progress } from '../screens/Progress.tsx'
+import { Reports } from '../screens/Reports.tsx'
 import { References } from '../screens/References.tsx'
 import { DeleteButton, Settings } from '../screens/Settings.tsx'
 import { Today } from '../screens/Today.tsx'
 import { Tonight } from '../screens/Tonight.tsx'
 import { Welcome } from '../screens/Welcome.tsx'
 import { Word } from '../screens/Word.tsx'
+import { Icon } from '../ui/components.tsx'
 import { formatDateTime, plural } from '../ui/labels.ts'
 import { useApp } from './context.tsx'
 import { UpdatePrompt } from './UpdatePrompt.tsx'
@@ -19,8 +21,7 @@ import { useStudyTimer } from './useStudyTimer.ts'
 
 function SyncLine() {
   const { app, pending, sync, lastSyncAt } = useApp()
-  if (app.backend.kind === 'local' && pending.length === 0) return <span className="muted small">Saved on this device</span>
-  if (pending.length === 0 && sync !== 'waiting') return <span className="muted small">Synced</span>
+  if (pending.length === 0 && (app.backend.kind === 'local' || sync !== 'waiting')) return null // all is well: nothing to say
   return (
     <span className="small">
       {pending.length ? `${plural(pending.length, 'answer')} saved on this device. They count once they are synced.` : 'Offline.'}
@@ -38,13 +39,14 @@ const TABS = [
 ] as const
 
 function Shell() {
-  const { app, corpus, snapshot } = useApp()
+  const { app, corpus, snapshot, saveFailed } = useApp()
   useStudyTimer()
   // Study needs a starting level; reading and settings do not.
   const { pathname } = useLocation()
+  const practising = pathname.startsWith('/practice')
   const choosing = !snapshot!.user.level && /^\/(today|journey|practice|progress|tonight)/.test(pathname)
   useEffect(() => {
-    const visible = () => { if (document.visibilityState === 'visible') void app.onVisible(); else void app.saveSession() }
+    const visible = () => { if (document.visibilityState === 'visible') void app.storageWorks().then((ok) => (ok ? app.onVisible() : location.reload())); else void app.saveSession() }
     const online = () => void app.syncNow()
     const retry = setInterval(() => { if (app.state.sync === 'waiting') void app.syncNow() }, 30_000)
     document.addEventListener('visibilitychange', visible)
@@ -52,20 +54,21 @@ function Shell() {
     return () => { clearInterval(retry); document.removeEventListener('visibilitychange', visible); window.removeEventListener('online', online) }
   }, [app])
   return (
-    <div className={snapshot!.user.settings.reduceMotion ? 'app still' : 'app'}>
+    <div className={`app${snapshot!.user.settings.reduceMotion ? ' still' : ''}${practising ? ' focus' : ''}${choosing ? ' start' : ''}`}>
       <a href="#main" className="skip">Skip to content</a>
-      <header>
-        <Link to="/journey" className="brand"><img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="28" height="28" /> Wortanker</Link>
-        <SyncLine />
-        <Link to="/settings">Settings</Link>
-      </header>
-      {/* Not while practising: there the question needs the space, and has its own button for mistakes. */}
-      {corpus!.manifest.status === 'draft' && /^\/(journey|dictionary|word)/.test(pathname) && <p className="draft">Draft word list, not checked by a German teacher. Found a mistake? Tap “Report a mistake” on that word.</p>}
+      {/* While practising, only the question is on the screen. */}
+      {!practising && !choosing && <header>
+        <Link to="/journey" className="brand"><img src={`${import.meta.env.BASE_URL}logo.svg`} alt="" width="30" height="30" /> Wortanker</Link>
+        {corpus!.manifest.status === 'draft' && <Link to="/guide" className="drafttag" aria-label="Draft word list: what this means">Draft</Link>}
+        <Link to="/settings" className="gear" aria-label="Settings"><Icon d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5" /></Link>
+      </header>}
+      <SyncLine />
       <UpdatePrompt />
+      {saveFailed && <div className="notice" role="alert"><p><strong>Your last step was not saved.</strong> The answers before it are safe. If this keeps happening, free some space on your phone.</p><button onClick={() => location.reload()}>Open again</button></div>}
       <main id="main">{choosing ? <Welcome /> : <Outlet />}</main>
-      <nav aria-label="Main">
-        {TABS.map(([to, label, d]) => <NavLink key={to} to={to}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>{label}</NavLink>)}
-      </nav>
+      {!practising && !choosing && <nav aria-label="Main">
+        {TABS.map(([to, label, d]) => <NavLink key={to} to={to}><Icon d={d} />{label}</NavLink>)}
+      </nav>}
     </div>
   )
 }
@@ -89,6 +92,7 @@ export function App() {
           <Route path="/tonight" element={<Tonight />} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/guide" element={<Guide />} />
+          <Route path="/reports" element={<Reports />} />
           <Route path="/references" element={<References />} />
           <Route path="*" element={<Navigate to="/journey" replace />} />
         </Route>
