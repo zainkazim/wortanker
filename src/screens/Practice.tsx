@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams } from 'react-router'
 import { useApp } from '../app/context.tsx'
 import type { ActiveQuestion } from '../app/controller.ts'
+import { comesBack } from '../engine/planner.ts'
+import { tipFor } from '../engine/evaluate.ts'
 import { eligibleAt } from '../engine/time.ts'
 import type { Entry } from '../engine/types.ts'
 import { Dialog, Explanation, German, Page, ReportProblem, Sources, Speak } from '../ui/components.tsx'
@@ -43,7 +45,7 @@ export function Practice() {
         <span aria-label={`${left} left in this round`}>{left}</span>
       </div>
       {item.kind === 'introduce' ? <StudyCard key={entry.id} entry={entry} />
-        : draft.active && <QuestionCard key={`${draft.done}-${draft.active.question.templateId}-${entry.id}`} active={draft.active} entry={entry} />}
+        : draft.active && <QuestionCard again={comesBack(item, draft.active.assistance)} key={`${draft.done}-${draft.active.question.templateId}-${entry.id}`} active={draft.active} entry={entry} />}
     </Page>
   )
 }
@@ -82,12 +84,15 @@ function StudyCard({ entry }: { entry: Entry }) {
   )
 }
 
-function QuestionCard({ active, entry }: { active: ActiveQuestion; entry: Entry }) {
+function QuestionCard({ active, entry, again }: { active: ActiveQuestion; entry: Entry; again: boolean }) {
   const { app } = useApp()
   const { question: q, feedback, assistance } = active
   const input = useRef<HTMLInputElement>(null)
   useEffect(() => { window.scrollTo(0, 0) }, [])
   const [hint, setHint] = useState(assistance.includes('hint'))
+  const [tip, setTip] = useState(false)
+  const answer = tipFor(q)
+  const answerLang = q.choiceLang === 'en' || q.match === 'english' ? 'en' : 'de'
   useEffect(() => { if (!feedback) input.current?.focus() }, [feedback])
 
   const insert = (c: string) => {
@@ -125,12 +130,18 @@ function QuestionCard({ active, entry }: { active: ActiveQuestion; entry: Entry 
       {!feedback && (
         <div className="row">
           <button type="button" className="quiet" onClick={() => { setHint(true); void app.assist('hint') }}>Hint</button>
-          <button type="button" className="quiet" onClick={() => void app.assist('reveal')}>Show answer</button>
+          <button type="button" onClick={() => { setTip(true); void app.assist('tip') }}>Tip: see the answer</button>
         </div>
       )}
+      <Dialog title="Tip" open={tip} onClose={() => { setTip(false); input.current?.focus() }}>
+        <p className="word" lang={answerLang}>{answer}</p>
+        <p>{q.choices ? 'Remember it, close this, then tap it yourself.' : 'Look at the spelling, close this, then write it yourself.'}</p>
+        {answerLang === 'de' && <Speak text={answer} label="Listen" quiet />}
+        <button type="button" className="primary big" onClick={() => setTip(false)}>Close</button>
+      </Dialog>
       {!feedback && hint && <p className="notice">{q.hint}</p>}
-      {!feedback && assistance.length > 0 && <p className="muted small">Help used: this answer will count as practice only.</p>}
-      <div role="status">{feedback && <FeedbackText active={active} entry={entry} />}</div>
+      {!feedback && assistance.length > 0 && <p className="muted small">Help used: this answer will count as practice only.{assistance.includes('tip') && ' It comes back in a later round.'}</p>}
+      <div role="status">{feedback && <FeedbackText active={active} entry={entry} again={again} />}</div>
       {feedback && <FeedbackActions active={active} entry={entry} />}
     </section>
   )
@@ -146,13 +157,15 @@ const NOTE = {
   empty: null,
 } as const
 
-function FeedbackText({ active: { question: q, feedback, assistance }, entry }: { active: ActiveQuestion; entry: Entry }) {
+function FeedbackText({ active: { question: q, feedback, assistance }, entry, again }: { active: ActiveQuestion; entry: Entry; again: boolean }) {
   const f = feedback!
   const revealed = assistance.includes('reveal')
   const title = revealed ? 'Answer shown' : f.outcome === 'correct' ? 'Correct' : f.outcome === 'near_miss' ? 'Not yet: spelling' : 'Not yet'
+  const back = again ? 'It comes back in this round.' : 'Move on. It comes back in a later round.'
   let result: string
-  if (f.after === 'needs_practice') result = 'This needs practice. It comes back in this round.'
-  else if (f.practiceOnly) result = 'Practice only. It comes back in this round.'
+  if (assistance.includes('tip') && f.outcome === 'correct') result = `Done with the tip. ${back} Then try without it.`
+  else if (f.after === 'needs_practice') result = `This needs practice. ${back}`
+  else if (f.practiceOnly) result = `Practice only. ${back}`
   else if (f.after === 'certified' && f.before === 'awaiting_delay') result = `Finished: right on two different days. Next review ${formatDate(f.state.dueAt!)}.`
   else if (f.after === 'certified' && f.before === 'review_due') result = `Review passed. Next review ${formatDate(f.state.dueAt!)}.`
   else if (f.after === 'certified') result = 'Already finished. The review date stays the same.'

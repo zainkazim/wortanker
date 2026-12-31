@@ -33,6 +33,13 @@ export function reduceFacet(prev: FacetState | undefined, e: AttemptEvent, confi
     return { ...s, status: 'needs_practice', firstPass: null, certifiedAt: null, reviewStep: 0, dueAt: null }
   }
 
+  // Needing the answer for something once known means it was forgotten. For a word still being learnt it is no mistake.
+  if (e.assistance.includes('tip') && (display === 'awaiting_delay' || display === 'review_due')) {
+    s.lastError = { at: confirmedAt, answer: e.answer, kind: 'revealed' }
+    s.errorCount += 1
+    return { ...s, status: 'needs_practice', firstPass: null, certifiedAt: null, reviewStep: 0, dueAt: null }
+  }
+
   if (e.assistance.length > 0 || e.outcome === 'near_miss') return s // practice only
 
   s.lastSuccessAt = confirmedAt

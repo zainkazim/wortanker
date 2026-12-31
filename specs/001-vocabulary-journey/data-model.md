@@ -35,7 +35,8 @@
 | certified and due | unassisted correct | certified, next interval |
 | certified and due | wrong or revealed | needs_practice, stage zero |
 | certified, not due | any | status unchanged; mistakes logged |
-| any | assisted correct, near miss | unchanged |
+| waiting for delay, or certified and due | correct with the tip | needs_practice, chain cleared |
+| any other | assisted correct, near miss | unchanged |
 
 ## Firestore paths
 

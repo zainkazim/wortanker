@@ -4,12 +4,12 @@ import { POLICY } from './policy.ts'
 import { pickTemplate } from './questions.ts'
 import { displayStatus } from './reducer.ts'
 import { berlinDate, eligibleAt } from './time.ts'
-import type { ConfirmedAttempt, Corpus, Entry, FacetId, FacetState, Snapshot, TonightItem, TonightSet } from './types.ts'
+import type { Assistance, ConfirmedAttempt, Corpus, Entry, FacetId, FacetState, Snapshot, TonightItem, TonightSet } from './types.ts'
 import { FACET_IDS } from './types.ts'
 
 export type RoundItem =
   | { kind: 'introduce'; entryId: string }
-  | { kind: 'question'; entryId: string; facetId: FacetId; templateId: string; reason: QuestionReason }
+  | { kind: 'question'; entryId: string; facetId: FacetId; templateId: string; reason: QuestionReason; /** Already missed once in this round. */ retry?: boolean }
 export type QuestionReason = 'review_due' | 'delayed_check' | 'repair' | 'learning' | 'new' | 'practice'
 
 /** The delayed pass must differ from the first pass; otherwise alternate with the last prompt. */
@@ -92,9 +92,13 @@ export function planOptionalPractice(snap: Snapshot, corpus: Corpus, now: number
   return all.sort((a, b) => a.last - b.last).slice(0, POLICY.roundQuestions).map(({ last: _, ...q }) => q)
 }
 
+/** A miss comes back once in the round. After that, or after a tip, it waits for a later round, so nobody gets stuck. */
+export const comesBack = (item: RoundItem, assistance: Assistance[]): boolean =>
+  item.kind === 'question' && !item.retry && !assistance.includes('tip')
+
 /** Puts a missed question back after other questions, with a different prompt. */
 export function requeue(queue: RoundItem[], missed: Extract<RoundItem, { kind: 'question' }>): RoundItem[] {
-  const retry: RoundItem = { ...missed, reason: 'repair', templateId: pickTemplate(missed.facetId, missed.templateId) }
+  const retry: RoundItem = { ...missed, retry: true, reason: 'repair', templateId: pickTemplate(missed.facetId, missed.templateId) }
   const at = Math.min(POLICY.retryGap, queue.length)
   return [...queue.slice(0, at), retry, ...queue.slice(at)]
 }
@@ -135,7 +139,7 @@ export function planTonight(
   const todays = attempts.filter((a) => berlinDate(a.confirmedAt) === today)
   const missed = new Map<string, Set<FacetId>>()
   for (const a of todays) {
-    if (a.outcome === 'wrong' || a.assistance.includes('reveal')) {
+    if (a.outcome === 'wrong' || a.assistance.includes('reveal') || a.assistance.includes('tip')) {
       missed.set(a.entryId, (missed.get(a.entryId) ?? new Set()).add(a.facetId))
     }
   }

@@ -14,6 +14,7 @@
 - [X] T222 Smaller word file and search index built at first use in `src/content/pack.ts`, `src/content/repository.ts`
 - [X] T223 Larger type, less text and a practice screen without menus (FR-210) in `src/ui/styles.css`, `src/screens/`
 - [X] T224 Icon without the Share menu (FR-201) in `scripts/profile.ts`, `src/ui/HomeScreen.tsx`
+- [X] T226 Tip on every question (FR-211) in `src/engine/`, `src/screens/Practice.tsx`, tested in `tests/unit/`, `tests/e2e/journey.spec.ts`
 - [ ] T225 OWNER Try both ways to add the icon on the iPhone
 - [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
 - [ ] T207 OWNER Seven days of phone-only study (SC-202)

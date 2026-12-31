@@ -4,7 +4,7 @@ import { parseBackup } from '../data/backup.ts'
 import { Outbox } from '../data/outbox.ts'
 import { withPending, type DeleteStage, type GateResult, type ProgressStore } from '../data/store.ts'
 import { evaluate, type Evaluation } from '../engine/evaluate.ts'
-import { nextTemplate, planOptionalPractice, planRound, planTonight, requeue, type RoundItem } from '../engine/planner.ts'
+import { comesBack, nextTemplate, planOptionalPractice, planRound, planTonight, requeue, type RoundItem } from '../engine/planner.ts'
 import { POLICY } from '../engine/policy.ts'
 import { buildQuestion, type Question } from '../engine/questions.ts'
 import { displayStatus } from '../engine/reducer.ts'
@@ -229,8 +229,8 @@ export class Controller {
     if (!item) return
     let queue = d.queue.slice(1)
     const f = d.active?.feedback
-    // Anything short of a clean pass comes back later in the round.
-    if (item.kind === 'question' && f && (f.outcome !== 'correct' || f.practiceOnly)) queue = requeue(queue, item)
+    // Anything short of a clean pass comes back once in the round, unless the tip was used.
+    if (item.kind === 'question' && f && (f.outcome !== 'correct' || f.practiceOnly) && comesBack(item, d.active!.assistance)) queue = requeue(queue, item)
     await this.showSaved(this.withNext({ ...d, queue, done: d.done + (item.kind === 'question' ? 1 : 0), active: null }))
   })
   setInput(input: string) {
@@ -241,7 +241,6 @@ export class Controller {
     const d = this.state.draft
     if (!d?.active || d.active.feedback || d.active.assistance.includes(kind)) return
     await this.setDraft({ ...d, active: { ...d.active, assistance: [...d.active.assistance, kind] } })
-    if (kind === 'reveal') await this.submit(this.state.draft!.active!.input)
   }
 
   submit = (response: string) => this.step(async () => {

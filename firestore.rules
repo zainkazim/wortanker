@@ -61,7 +61,7 @@ service cloud.firestore {
             && text(d.entryId, 80) && d.batchId is int && d.batchId in profile().opened
             && d.facetId in facetIds() && text(d.templateId, 60) && text(d.sessionId, 40) && text(d.deviceId, 40)
             && d.outcome in ['correct', 'near_miss', 'wrong']
-            && d.assistance is list && d.assistance.size() <= 4 && d.assistance.hasOnly(['hint', 'reveal', 'dictionary', 'audio'])
+            && d.assistance is list && d.assistance.size() <= 4 && d.assistance.hasOnly(['hint', 'tip', 'reveal', 'dictionary', 'audio'])
             && text(d.answer, 200) && d.observedAt is number && text(d.contentVersion, 40) && text(d.policyVersion, 40)
             && near(d.confirmedAt) && d.committedAtServer == request.time;
         }

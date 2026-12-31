@@ -22,7 +22,7 @@ export function PlanSteps() {
   return (
     <ol className="steps">
       <li><strong>Meet 5 new words.</strong> You see the meaning, the forms and a sentence.</li>
-      <li><strong>Answer questions about them.</strong> A wrong answer comes back in the same round.</li>
+      <li><strong>Answer questions about them.</strong> Stuck? The tip shows the answer. Wrong answers come back.</li>
       <li><strong>Come back the next day.</strong> At least 20 hours later you get the same words with different questions. Right again means finished.</li>
       <li><strong>Learn the grammar on the way.</strong> Five short lessons are part of every 100 words.</li>
       <li><strong>Open the next stage.</strong> It opens when all 100 words and 5 lessons are finished.</li>
