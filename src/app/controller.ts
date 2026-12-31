@@ -4,15 +4,15 @@ import { parseBackup } from '../data/backup.ts'
 import { Outbox } from '../data/outbox.ts'
 import { withPending, type DeleteStage, type GateResult, type ProgressStore } from '../data/store.ts'
 import { evaluate, type Evaluation } from '../engine/evaluate.ts'
-import { comesBack, nextTemplate, planOptionalPractice, planRound, planTonight, requeue, type RoundItem } from '../engine/planner.ts'
+import { comesBack, nextTemplate, planOptionalPractice, planRound, planTonight, planTough, requeue, type RoundItem } from '../engine/planner.ts'
 import { POLICY } from '../engine/policy.ts'
 import { buildQuestion, type Question } from '../engine/questions.ts'
-import { displayStatus } from '../engine/reducer.ts'
+import { displayStatus, reduceFacet } from '../engine/reducer.ts'
 import { berlinDate } from '../engine/time.ts'
 import type { Assistance, AttemptEvent, ConfirmedAttempt, ContentReport, Corpus, FacetDisplay, FacetId, FacetState, Level, SessionRecord, Settings, Snapshot, TonightSet } from '../engine/types.ts'
 
-export type RoundKind = 'today' | 'tonight' | 'extra'
-export interface Feedback extends Evaluation { before: FacetDisplay; after: FacetDisplay; state: FacetState; practiceOnly: boolean }
+export type RoundKind = 'today' | 'tonight' | 'extra' | 'tough'
+export interface Feedback extends Evaluation { before: FacetDisplay; after: FacetDisplay; state: FacetState; practiceOnly: boolean; /** Its stage is not open yet, so nothing was recorded. */ unrecorded?: boolean }
 export interface ActiveQuestion { question: Question; assistance: Assistance[]; input: string; feedback: Feedback | null }
 /** The open sitting. Saved after every step, so refresh and Back return to the same place. */
 export interface Draft {
@@ -196,6 +196,7 @@ export class Controller {
     const now = this.now()
     if (kind === 'today') return planRound(view, corpus!, now)
     if (kind === 'extra') return planOptionalPractice(view, corpus!)
+    if (kind === 'tough') return planTough(view, corpus!)
     return (tonight?.items ?? []).flatMap((i) => i.facetIds
       .filter((f) => displayStatus(view.words.get(i.entryId)?.facets[f], now) !== 'certified')
       .map((facetId): RoundItem => ({
@@ -221,6 +222,11 @@ export class Controller {
     if (queue.length === 0) return null
     const session = this.session()
     await this.showSaved(this.withNext({ session, corpusVersion: this.state.corpus!.manifest.corpusVersion, kind, queue, done: 0, active: null }))
+    if (kind === 'tough') { // these go to the back, so the next round brings the others
+      const now = new Set(queue.map((i) => i.entryId))
+      const tough = this.state.snapshot!.user.tough ?? []
+      await this.saveTough([...tough.filter((id) => !now.has(id)), ...tough.filter((id) => now.has(id))])
+    }
     return session.id
   })
   /** Opens the question at the head of the queue, if it is one. */
@@ -261,17 +267,22 @@ export class Controller {
     const facetOf = () => this.view().words.get(q.entryId)?.facets[q.facetId]
     const before = displayStatus(facetOf(), this.now())
     // On disk before anything else happens.
-    const event = await this.outbox!.enqueue({
+    const answered = {
       entryId: q.entryId, batchId: entry.batchId, facetId: q.facetId, templateId: q.templateId, sessionId: d.session.id,
       outcome: result.outcome, assistance, answer: result.normalised, observedAt: this.now(),
       contentVersion: d.corpusVersion, policyVersion: POLICY.version,
-    })
-    this.set({ pending: [...this.state.pending, event] })
-    const state = facetOf()!
+    }
+    // A tough word may be from a later stage. It can be practised, but it does not count yet.
+    const unrecorded = !this.state.snapshot!.user.opened.includes(entry.batchId)
+    if (!unrecorded) {
+      const event = await this.outbox!.enqueue(answered)
+      this.set({ pending: [...this.state.pending, event] })
+    }
+    const state = unrecorded ? reduceFacet(undefined, { ...answered, eventId: '', seq: 0, deviceId: '' }, this.now()) : facetOf()!
     const session = { ...d.session, answered: d.session.answered + 1, correct: d.session.correct + (result.outcome === 'correct' && !assistance.length ? 1 : 0) }
     await this.showSaved({
       ...d, session,
-      active: { ...a, input: response, feedback: { ...result, before, after: displayStatus(state, this.now()), state, practiceOnly: assistance.length > 0 || result.outcome === 'near_miss' } },
+      active: { ...a, input: response, feedback: { ...result, before, after: displayStatus(state, this.now()), state, practiceOnly: assistance.length > 0 || result.outcome === 'near_miss', unrecorded } },
     })
     void this.syncNow()
     void this.saveSession()
@@ -339,6 +350,19 @@ export class Controller {
     const s = this.state.snapshot!
     this.set({ snapshot: { ...s, user: { ...s.user, settings } } })
     await this.store!.saveSettings(settings)
+  }
+
+  /** Puts a word on the learner's own list, or takes it off. */
+  toggleTough = (id: string) => this.step(() => {
+    const tough = this.state.snapshot!.user.tough ?? []
+    return this.saveTough(tough.includes(id) ? tough.filter((x) => x !== id) : [id, ...tough])
+  })
+  /** Saves first, then shows, so a blue star is always a saved star. */
+  private async saveTough(tough: string[]) {
+    await this.store!.saveTough(tough)
+    const s = this.state.snapshot!
+    this.set({ snapshot: { ...s, user: { ...s.user, tough } } })
+    this.cache()
   }
 
   // ---- own data ----

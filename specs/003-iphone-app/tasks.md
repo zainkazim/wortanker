@@ -21,6 +21,7 @@
 - [X] T230 End of a round (FR-216) in `src/screens/Practice.tsx`, `src/engine/progress.ts`; install steps only before installing
 - [X] T231 One question per word (FR-217 to FR-219): `src/engine/word.ts`, planner, gate, questions, policy `word-v5`, tested in `tests/unit/planner.test.ts`, `gate.test.ts`, `normalise.test.ts`
 - [X] T232 `scripts/simulate.ts`: how many days a stage takes
+- [X] T233 Tough words (FR-221): `src/screens/Tough.tsx`, `planTough` in `src/engine/planner.ts`, `src/app/controller.ts`, tested in `tests/unit/`, `tests/rules/` and `tests/e2e/phone.spec.ts`
 - [ ] T225 OWNER Try both ways to add the icon on the iPhone
 - [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
 - [ ] T207 OWNER Seven days of phone-only study (SC-202)

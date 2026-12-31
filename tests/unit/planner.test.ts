@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { comesBack, countOutstanding, nextCheckpoint, planOptionalPractice, planRound, planTonight, requeue, type RoundItem } from '../../src/engine/planner.ts'
+import { comesBack, countOutstanding, nextCheckpoint, planOptionalPractice, planRound, planTonight, planTough, requeue, type RoundItem } from '../../src/engine/planner.ts'
 import { getGateState } from '../../src/engine/gate.ts'
 import { eligibleAt } from '../../src/engine/time.ts'
 import { attempt, bigCorpus, corpusOf, facet, H, noun, snapshotOf, T0 } from './fixtures.ts'
@@ -111,4 +111,18 @@ describe('AC25: tonight', () => {
     expect(set.hadMainSession).toBe(false)
     expect(set.items.map((i) => i.reason)).toEqual(['older_word', 'older_word', 'older_word'])
   })
+})
+
+describe('FR-221: tough words', () => {
+  const show = (r: RoundItem[]) => r.map((x) => `${x.entryId} ${x.kind === 'question' ? x.facetId : x.kind}`)
+  it('writes known words, shows new ones first, and lets words of a later stage be practised too', () => {
+    const snap = snapshotOf(b1.slice(0, 2), { tough: ['de-b0', 'de-a1', 'gone', 'de-a9'] })
+    expect(show(planTough(snap, corpus))).toEqual(['de-a1 headword', 'de-b0 introduce', 'de-a9 introduce', 'de-a9 meaning', 'de-b0 headword', 'de-a9 headword'])
+  })
+  it('takes at most ten words, five of them new, in the order of the list', () => {
+    const tough = b1.slice(0, 30).map((e) => e.id).reverse()
+    const ids = [...new Set(planTough(snapshotOf(b1.slice(0, 15), { tough }), corpus).map((i) => i.entryId))]
+    expect(ids).toEqual([14, 13, 12, 11, 10, 29, 28, 27, 26, 25].map((i) => `de-a${i}`))
+  })
+  it('an empty list has no round', () => expect(planTough(snapshotOf(b1), corpus)).toEqual([]))
 })

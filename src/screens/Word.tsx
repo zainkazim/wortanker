@@ -5,7 +5,7 @@ import { stageNo } from '../engine/levels.ts'
 import { wordStatus } from '../engine/progress.ts'
 import { nextCheck } from '../engine/word.ts'
 import type { Entry } from '../engine/types.ts'
-import { Explanation, German, Page, ReportProblem, Sources, Speak, Status } from '../ui/components.tsx'
+import { Explanation, German, Page, ReportProblem, Sources, Speak, Status, ToughButton } from '../ui/components.tsx'
 import { Difficulty } from '../ui/plan.tsx'
 import { formatDateTime, POS_LABEL } from '../ui/labels.ts'
 
@@ -61,7 +61,7 @@ export function Word() {
         {entry.lesson ? <LessonText entry={entry} /> : entry.senses.map((s) => (
           <div key={s.id}><p className="meaning">{s.meaningEn}</p><p className="example"><German>{s.exampleDe}</German><br /><span className="muted">{s.exampleEn}</span></p></div>
         ))}
-        {!entry.lesson && <Speak text={`${entry.forms.article ?? ''} ${entry.headword}. ${entry.senses[0]!.exampleDe}`} label="Listen" />}
+        {!entry.lesson && <div className="row"><Speak text={`${entry.forms.article ?? ''} ${entry.headword}. ${entry.senses[0]!.exampleDe}`} label="Listen" /><ToughButton entry={entry} /></div>}
         <FormTable entry={entry} />
         <details><summary>Good to know</summary>{!entry.lesson && <p><Difficulty entry={entry} why /></p>}<Explanation entry={entry} /></details>
       </section>

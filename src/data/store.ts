@@ -36,6 +36,7 @@ export interface ProgressStore {
   saveTonight(s: TonightSet): Promise<void>
   tonight(dateKey: string): Promise<TonightSet | null>
   saveSettings(s: Settings): Promise<void>
+  saveTough(ids: string[]): Promise<void>
   report(r: ContentReport): Promise<void>
   reports(): Promise<ContentReport[]>
   /** Local mode only. */
