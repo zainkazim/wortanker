@@ -15,7 +15,7 @@ export function Practice() {
   const { app, corpus, draft } = useApp()
   const { sessionId } = useParams()
   const navigate = useNavigate()
-  if (!draft || draft.session.id !== sessionId) return <Navigate to="/today" replace />
+  if (!draft || draft.session.id !== sessionId) return <Navigate to={draft?.queue.length ? `/practice/${draft.session.id}` : '/today'} replace />
 
   const item = draft.queue[0]
   const left = draft.queue.filter((i) => i.kind === 'question').length

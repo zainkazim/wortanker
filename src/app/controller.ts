@@ -151,6 +151,7 @@ export class Controller {
   /** Another device may have moved on. */
   onVisible = async () => {
     if (this.state.phase !== 'ready') return
+    await this.carryOver()
     const stale = this.backend.kind === 'firebase' && this.now() - (this.state.lastSyncAt ?? 0) > 60_000
     if (stale) await this.refresh().catch(() => this.set({ sync: 'waiting' }))
     await this.syncNow()
@@ -159,8 +160,15 @@ export class Controller {
   // ---- sittings ----
   private async restoreDraft() {
     const draft = await this.outbox!.draft<Draft>()
-    const usable = draft && draft.corpusVersion === this.state.corpus!.manifest.corpusVersion && berlinDate(draft.session.startedAt) === berlinDate(this.now())
-    this.set({ draft: usable ? draft : null })
+    this.set({ draft: draft?.corpusVersion === this.state.corpus!.manifest.corpusVersion ? draft : null })
+    await this.carryOver()
+  }
+  /** An open round goes on the next day at the same question, as a new session, so the two-day rule still holds. */
+  private async carryOver() {
+    const d = this.state.draft
+    if (!d || berlinDate(d.session.startedAt) === berlinDate(this.now())) return
+    if (d.queue.length) await this.setDraft({ ...d, session: { id: crypto.randomUUID(), startedAt: this.now(), endedAt: null, activeMs: 0, answered: 0, correct: 0 } })
+    else this.set({ draft: null })
   }
   private async setDraft(draft: Draft) {
     this.set({ draft })

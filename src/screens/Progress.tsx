@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { useApp, useNow } from '../app/context.tsx'
-import { countProgress } from '../engine/progress.ts'
+import { countLevels, countProgress } from '../engine/progress.ts'
 import { displayStatus } from '../engine/reducer.ts'
 import { FACET_IDS, type FacetDisplay } from '../engine/types.ts'
-import { Page, Status } from '../ui/components.tsx'
+import { Meter, Page, Status } from '../ui/components.tsx'
 import { FACET_LABEL, formatDate, minutes, plural, STATUS } from '../ui/labels.ts'
+import { SaveProgress } from '../ui/SaveProgress.tsx'
 
 const COLUMNS: FacetDisplay[] = ['not_started', 'learning', 'needs_practice', 'awaiting_delay', 'review_due', 'certified']
 
@@ -22,10 +23,15 @@ export function Progress() {
     <Page title="Progress">
       {pending.length > 0 && <p className="muted">{plural(pending.length, 'answer')} waiting for sync.</p>}
       {rejected > 0 && <p className="notice">{plural(rejected, 'answer')} could not be accepted because the stage was not open. {rejected === 1 ? 'It is' : 'They are'} kept in your export.</p>}
+      <section className="card">
+        <h2>Your road</h2>
+        {countLevels(snapshot!, corpus!, now).map((l) => <Meter key={l.level} value={l.finished} max={l.words} label={`${l.level}: ${l.finished} of ${l.words.toLocaleString('en')} words finished, ${l.started} started`} />)}
+      </section>
       <section className="grid">
         {([[c.introduced, `of ${c.published} words studied`], [c.recognised, 'meanings recognised'], [c.recalled, 'German words recalled'],
           [c.certifiedCurrent, 'words finished, none due'], [c.lessonsDone, 'grammar lessons finished'], [c.needAttention, 'words or lessons to review']] as const).map(([n, l]) => <div key={l} className="card stat"><strong>{n}</strong><span>{l}</span></div>)}
       </section>
+      <SaveProgress />
       <section className="card">
         <h2>Mistakes</h2>
         <label className="check"><input type="checkbox" checked={onlyOpen} onChange={(e) => setOnlyOpen(e.target.checked)} /> Only words that still need work</label>

@@ -73,6 +73,12 @@ function Shell() {
   )
 }
 
+/** Opening the app goes straight back to an open round. */
+function Start() {
+  const { draft } = useApp()
+  return <Navigate to={draft?.queue.length ? `/practice/${draft.session.id}` : '/journey'} replace />
+}
+
 export function App() {
   const { phase, error, app } = useApp()
   if (phase === 'loading') return <main className="login"><p role="status">Loading…</p></main>
@@ -94,7 +100,7 @@ export function App() {
           <Route path="/guide" element={<Guide />} />
           <Route path="/reports" element={<Reports />} />
           <Route path="/references" element={<References />} />
-          <Route path="*" element={<Navigate to="/journey" replace />} />
+          <Route path="*" element={<Start />} />
         </Route>
       </Routes>
     </BrowserRouter>
