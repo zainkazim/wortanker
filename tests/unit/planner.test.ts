@@ -9,11 +9,27 @@ const questions = (r: RoundItem[]) => r.filter((x) => x.kind === 'question')
 const waiting = (at: number) => facet({ status: 'awaiting_delay', certifiedAt: null, dueAt: null, firstPass: { at, sessionId: 's0', templateId: 'article.choice' } })
 
 describe('today', () => {
-  it('starts with five new words and all their checks, word recall first', () => {
+  it('FR-214: starts with five new words, easy questions first, and no forms yet', () => {
     const r = planRound(snapshotOf([]), corpus, T0)
     expect(r.filter((x) => x.kind === 'introduce')).toHaveLength(5)
-    expect(questions(r)).toHaveLength(20)
-    expect(questions(r).slice(0, 5).every((q) => q.facetId === 'headword')).toBe(true)
+    expect(questions(r).map((q) => q.facetId)).toEqual(['meaning', 'article', 'headword'].flatMap((f) => Array(5).fill(f)))
+  })
+  it('FR-214: forms start when the word is finished: shown first, one a day, and one per round', () => {
+    const v = b1[50]!
+    const snap = snapshotOf([v])
+    const w = snap.words.get(v.id)!
+    const forms = ['present_du', 'present_er', 'participle', 'auxiliary'] as const
+    for (const f of forms) delete w.facets[f]
+    w.facets.headword = waiting(T0 - H)
+    expect(planRound(snap, corpus, T0).filter((i) => i.entryId === v.id)).toEqual([])
+    w.facets.headword = facet()
+    expect(planRound(snap, corpus, T0)).toMatchObject([{ kind: 'introduce', entryId: v.id, forms: true }, { kind: 'question', facetId: 'present_du', reason: 'learning' }])
+    w.facets.present_du = facet({ status: 'awaiting_delay', dueAt: null, certifiedAt: null, firstPass: { at: T0, sessionId: 's', templateId: 't' }, lastSuccessAt: T0 })
+    expect(planRound(snap, corpus, T0 + H).filter((i) => i.entryId === v.id)).toEqual([])
+    const next = planRound(snap, corpus, T0 + 24 * H)
+    expect(questions(next).filter((q) => q.entryId === v.id && q.facetId !== 'headword' && q.facetId !== 'meaning')).toHaveLength(1)
+    for (const f of forms) w.facets[f] = facet({ dueAt: T0 - 1 })
+    expect(questions(planRound(snap, corpus, T0))).toHaveLength(1)
   })
   it('puts due reviews before anything new, and uses a different prompt for the delayed check', () => {
     const snap = snapshotOf(b1.slice(0, 10))
@@ -21,8 +37,8 @@ describe('today', () => {
     snap.words.get('de-a2')!.facets.article = waiting(T0 - 30 * H)
     const r = planRound(snap, corpus, T0)
     expect(r).toMatchObject([
-      { kind: 'question', entryId: 'de-a1', reason: 'review_due' },
       { kind: 'question', entryId: 'de-a2', reason: 'delayed_check', templateId: 'article.typed' },
+      { kind: 'question', entryId: 'de-a1', reason: 'review_due' },
     ])
     expect(countOutstanding(snap, corpus, T0)).toBe(2)
   })
@@ -41,15 +57,15 @@ describe('today', () => {
     for (const w of snap.words.values()) for (const f of Object.values(w.facets)) f.dueAt = T0 - 1
     const grammar = (r: RoundItem[]) => questions(r).filter((q) => !['headword', 'meaning', 'context'].includes(q.facetId)).length
     const r = planRound(snap, corpus, T0)
-    expect([questions(r).length, grammar(r)]).toEqual([20, 8])
+    expect([questions(r).length, grammar(r)]).toEqual([15, 6])
     for (const w of snap.words.values()) { w.facets.headword!.dueAt = T0 + H; w.facets.meaning!.dueAt = T0 + H }
     const only = planRound(snap, corpus, T0)
-    expect([questions(only).length, grammar(only)]).toEqual([20, 20])
+    expect([questions(only).length, grammar(only)]).toEqual([15, 15])
   })
   it('retries a miss after other questions with another prompt', () => {
     const q = questions(planRound(snapshotOf([]), corpus, T0))
     const next = requeue(q.slice(1), q[0]!)
-    expect(next[3]).toMatchObject({ entryId: q[0]!.entryId, facetId: 'headword', templateId: 'headword.from-meaning' })
+    expect(next[3]).toMatchObject({ entryId: q[0]!.entryId, facetId: 'meaning', templateId: 'meaning.typed' })
   })
   it('never blocks a round: a miss comes back once, and not at all after the tip', () => {
     const q = questions(planRound(snapshotOf([]), corpus, T0))

@@ -2,7 +2,6 @@ import { useState } from 'react'
 import { Link } from 'react-router'
 import { useApp } from '../app/context.tsx'
 import { message } from '../app/controller.ts'
-import { HomeScreenSteps } from '../ui/HomeScreen.tsx'
 import { Dialog, Page } from '../ui/components.tsx'
 import { formatDateTime, plural } from '../ui/labels.ts'
 import { BackupButton } from '../ui/SaveProgress.tsx'
@@ -77,7 +76,6 @@ export function Settings() {
         </Dialog>
       </section>
       <section className="card"><h2>Mistakes you reported</h2><p>See them, copy them or send them. They stay on this device until you delete them.</p><p><Link to="/reports">Your reports</Link></p></section>
-      <section className="card"><h2>On your iPhone</h2><HomeScreenSteps /><p className="muted small">The icon keeps its own progress. To bring yours along, save a backup here and restore it there.</p></section>
       <p><Link to="/references">References and licences</Link></p>
     </Page>
   )

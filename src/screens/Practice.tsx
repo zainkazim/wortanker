@@ -3,12 +3,14 @@ import { Link, Navigate, useNavigate, useParams } from 'react-router'
 import { useApp } from '../app/context.tsx'
 import type { ActiveQuestion } from '../app/controller.ts'
 import { comesBack } from '../engine/planner.ts'
+import { activeBatch, wordIds } from '../engine/levels.ts'
+import { dayStreak, sittingResult, wordStatus } from '../engine/progress.ts'
 import { tipFor } from '../engine/evaluate.ts'
 import { eligibleAt } from '../engine/time.ts'
 import type { Entry } from '../engine/types.ts'
-import { Dialog, Explanation, German, Page, ReportProblem, Sources, Speak } from '../ui/components.tsx'
+import { Dialog, Explanation, German, Meter, Page, ReportProblem, Sources, Speak } from '../ui/components.tsx'
 import { Difficulty } from '../ui/plan.tsx'
-import { formatDate, formatDateTime } from '../ui/labels.ts'
+import { formatDate, formatDateTime, plural } from '../ui/labels.ts'
 import { FormTable, LessonText } from './Word.tsx'
 
 export function Practice() {
@@ -27,7 +29,8 @@ export function Practice() {
       <Page title="Round finished">
         <section className="card">
           <p className="word">{draft.session.correct} of {draft.session.answered}</p>
-          <p>correct without help. These words come back on another day.</p>
+          <p>correct without help.</p>
+          <Achieved />
           <div className="row">
             {more && <button className="primary" onClick={() => void app.startRound('today')}>Next round</button>}
             <button onClick={() => { void app.endSession(); navigate('/today') }}>End session</button>
@@ -44,9 +47,45 @@ export function Practice() {
         <div className="meter-track" aria-hidden="true"><div style={{ width: `${(draft.done / Math.max(1, draft.done + left)) * 100}%` }} /></div>
         <span aria-label={`${left} left in this round`}>{left}</span>
       </div>
-      {item.kind === 'introduce' ? <StudyCard key={entry.id} entry={entry} />
+      {item.kind === 'introduce' ? (item.forms ? <FormCard key={`${entry.id}-forms`} entry={entry} /> : <StudyCard key={entry.id} entry={entry} />)
         : draft.active && <QuestionCard again={comesBack(item, draft.active.assistance)} key={`${draft.done}-${draft.active.question.templateId}-${entry.id}`} active={draft.active} entry={entry} />}
     </Page>
+  )
+}
+
+/** Shows what the sitting brought, with the words themselves. */
+function Achieved() {
+  const { app, corpus, snapshot, sessions, draft } = useApp()
+  const now = app.now()
+  const view = app.view()
+  const { met, finished } = sittingResult(view, corpus!, draft!.session.startedAt, now)
+  const days = dayStreak([...sessions, draft!.session], now)
+  const ids = wordIds(corpus!, activeBatch(snapshot!.user, corpus!.manifest)!)
+  const done = ids.filter((id) => wordStatus(corpus!.entries.get(id)!, view.words.get(id), now) === 'certified').length
+  const list = (title: string, words: Entry[]) => words.length > 0 && <><h2>{title}</h2><p><German>{words.map((e) => e.headword).join(' · ')}</German></p></>
+  return (
+    <>
+      {list('✓ Finished', finished)}
+      {list('New for you', met)}
+      <Meter value={done} max={ids.length} label={`${done} of ${ids.length} words finished in this stage`} />
+      <p><strong>{plural(days, 'day')} in a row.</strong> Come back tomorrow: that is when words get finished.</p>
+    </>
+  )
+}
+
+/** The forms of a word that is already known, shown just before they are asked. */
+function FormCard({ entry }: { entry: Entry }) {
+  useEffect(() => { window.scrollTo(0, 0) }, [])
+  const sense = entry.senses[0]!
+  return (
+    <section className="stage" aria-label="Forms of a word you know">
+      <p className="eyebrow">You know this word. Now its forms</p>
+      <p className="word"><German>{entry.forms.article ? `${entry.forms.article} ` : ''}{entry.headword}</German></p>
+      <p className="meaning">{sense.meaningEn}</p>
+      <FormTable entry={entry} />
+      <p>{entry.explanation.summaryEn}</p>
+      <div className="thumb"><NextButton big /></div>
+    </section>
   )
 }
 
@@ -76,9 +115,8 @@ function StudyCard({ entry }: { entry: Entry }) {
       <p className="word"><German>{entry.forms.article ? `${entry.forms.article} ` : ''}{entry.headword}</German></p>
       <p className="meaning">{sense.meaningEn}</p>
       <Speak text={`${entry.forms.article ?? ''} ${entry.headword}`} label="Listen" />
-      <FormTable entry={entry} />
       <p className="example"><German>{sense.exampleDe}</German><br /><span className="muted">{sense.exampleEn}</span></p>
-      <details><summary>Good to know</summary><p>{entry.explanation.summaryEn}</p><p><Difficulty entry={entry} why /></p></details>
+      <details><summary>Forms and more</summary><FormTable entry={entry} /><p>{entry.explanation.summaryEn}</p><p><Difficulty entry={entry} why /></p></details>
       <div className="thumb"><NextButton big /></div>
     </section>
   )

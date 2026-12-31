@@ -42,7 +42,7 @@ export function templatesFor(facetId: FacetId): [string, string] {
     case 'usage': return ['usage.0', 'usage.1']
     case 'comparative': return ['comparative.from-base', 'comparative.from-english']
     case 'superlative': return ['superlative.from-base', 'superlative.from-english']
-    default: return [`${facetId}.from-infinitive`, `${facetId}.from-english`]
+    default: return [`${facetId}.from-infinitive`, `${facetId}.in-sentence`]
   }
 }
 
@@ -184,12 +184,14 @@ export function buildQuestion(e: Entry, facetId: FacetId, templateId: string, se
   const pronoun = { present_du: 'du', present_er: 'er', preteritum: 'ich' }[facetId as string]
   const fromInfinitive = templateId.endsWith('from-infinitive')
   const label = FORM_LABEL[facetId]!
+  const helper = { sein: 'ist', haben: 'hat', both: 'hat / ist' }[e.forms.auxiliary ?? 'haben']
+  const start = pronoun ? pronoun[0]!.toUpperCase() + pronoun.slice(1) : `${helper}${e.forms.reflexive ? ' sich' : ''}`
   const wordOrder = e.forms.separable && pronoun ? `, ${MODAL_FREE}` : ''
   return {
     ...base, instruction: `Write the ${label}${wordOrder}.`,
-    prompt: fromInfinitive ? `${e.headword} → ${pronoun ? `${pronoun} ` : ''}___` : a.clueEn,
-    promptLang: fromInfinitive ? 'de' : 'en',
-    context: fromInfinitive ? null : `${pronoun ? `${pronoun} ___ · ` : ''}German verb starts with “${e.headword.replace(/^sich /, '')[0]}”.`,
+    // The verb is always given, so only the form is asked.
+    prompt: fromInfinitive ? `${e.headword} → ${pronoun ? `${pronoun} ` : ''}___` : `${start} ___ (${e.headword})`,
+    context: fromInfinitive ? null : a.clueEn,
     accepted: pronoun ? [...accepted, ...accepted.map((f) => `${pronoun} ${f}`)] : accepted,
     match: 'german_form', answer: pronoun ? `${pronoun} ${form}` : form, hint: firstLetterHint(form),
   }

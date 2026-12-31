@@ -6,6 +6,12 @@ German words that stay. You type each word yourself, and it is finished only whe
 
 It is free, needs no account, and works offline on a phone after the first visit.
 
+## Put it on an iPhone
+1. Open the link in **Safari** and tap **Share** (under **•••** if you do not see it).
+2. Tap **Add to Home Screen**, keep **Open as Web App** on, and tap **Add**.
+
+Without the Share menu: tap **Download the icon** on the first page, open the file in the **Files** app, and install it under **Settings → Profile Downloaded**.
+
 ## How you learn
 
 ```mermaid
@@ -15,6 +21,7 @@ flowchart LR
   B -- right --> C[Wait 20 hours]
   C --> D[Right again]
   D --> E[Finished]
+  E --> F[Then its forms, one a day]
   E -- after 3, 7, 14, 30 days --> D
 ```
 
