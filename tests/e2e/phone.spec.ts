@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from '@playwright/test'
-import { answer, begin, finishRound, passCards } from './helpers.ts'
+import { answer, begin, DAY1, draft, finishRound, later, passCards } from './helpers.ts'
 
 const UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1'
 
@@ -78,4 +78,37 @@ test('FR-202: a whole round works in Safari\'s engine @webkit', async ({ page })
   await finishRound(page)
   await page.goto('/journey')
   await expect(page.getByText('You have started 5 words.')).toBeVisible()
+})
+
+test('FR-212: closing the app keeps the place, also until the next day @webkit', async ({ page, context }) => {
+  await page.clock.setFixedTime(DAY1)
+  await begin(page)
+  await page.getByRole('button', { name: /^Learn/ }).click()
+  await passCards(page)
+  await answer(page, 'right')
+  await page.getByRole('button', { name: 'Continue' }).click()
+  const prompt = page.locator('#prompt')
+  await expect(page.locator('.feedback')).toHaveCount(0)
+  const open = (await draft(page)).active!.question.prompt
+  await expect(prompt).toHaveText(open)
+  await page.close()
+  for (const hours of [1, 24]) {
+    const again = await context.newPage()
+    await again.clock.setFixedTime(later(hours))
+    await again.goto('/')
+    await expect(again.locator('#prompt')).toHaveText(open)
+    if (hours === 24) { await answer(again, 'right'); await again.getByRole('button', { name: 'Continue' }).click(); await expect(again.locator('.feedback')).toHaveCount(0) }
+    await again.close()
+  }
+})
+
+test('FR-213: progress can be saved as a text report @webkit', async ({ page }) => {
+  await page.addInitScript(() => { Object.defineProperty(navigator, 'canShare', { value: undefined }) }) // no share sheet in a test
+  await begin(page)
+  await page.goto('/progress')
+  await expect(page.getByText(/^A1: 0 of 600 words finished/)).toBeVisible()
+  const saved = page.waitForEvent('download')
+  await page.getByRole('button', { name: 'Save a report' }).click()
+  expect((await saved).suggestedFilename()).toMatch(/^wortanker-progress-.*\.txt$/)
+  await expect(page.getByText('Report saved.')).toBeVisible()
 })

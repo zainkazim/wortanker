@@ -26,12 +26,13 @@ function download(name: string, text: string, type: string) {
 /** On a phone the share sheet can save to Files or send to another device. Elsewhere the file downloads. */
 export async function saveFile(name: string, text: string): Promise<'saved' | 'cancelled'> {
   if (/iPhone|iPad|iPod|Android/.test(navigator.userAgent) && navigator.canShare) {
-    for (const file of [new File([text], name, { type: 'application/json' }), new File([text], `${name}.txt`, { type: 'text/plain' })]) {
+    const plain = (n: string) => new File([text], n, { type: 'text/plain' })
+    for (const file of name.endsWith('.txt') ? [plain(name)] : [new File([text], name, { type: 'application/json' }), plain(`${name}.txt`)]) {
       if (!navigator.canShare({ files: [file] })) continue
       try { await navigator.share({ files: [file] }); return 'saved' }
       catch (e) { if ((e as Error).name === 'AbortError') return 'cancelled'; break }
     }
   }
-  download(name, text, 'application/json')
+  download(name, text, name.endsWith('.txt') ? 'text/plain' : 'application/json')
   return 'saved'
 }

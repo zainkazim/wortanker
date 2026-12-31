@@ -144,3 +144,21 @@ it('a new Berlin day starts a new session, so the delayed check can count', asyn
   await c.syncNow()
   expect([...c.state.snapshot!.words.values()].flatMap((w) => Object.values(w.facets)).filter((f) => f.status === 'certified')).toHaveLength(1)
 })
+it('FR-212: an open round goes on the next day at the same question, and counts as a new session', async () => {
+  const c = await boot()
+  await toQuestion(c)
+  await right(c)
+  await c.continue()
+  c.setInput('halb')
+  await vi.waitFor(async () => expect((await c.state.draft)!.active!.input).toBe('halb'))
+  await c.saveSession()
+  const before = c.state.draft!
+  now = T0 + 24 * H
+  const d = await boot()
+  const after = d.state.draft!
+  expect(after.active!.question).toEqual(before.active!.question)
+  expect([after.active!.input, after.queue, after.done]).toEqual(['halb', before.queue, before.done])
+  expect(after.session.id).not.toBe(before.session.id)
+  expect(after.session).toMatchObject({ startedAt: now, answered: 0 })
+  expect((await boot()).state.draft!.session.id).toBe(after.session.id) // saved, so the next start is the same again
+})

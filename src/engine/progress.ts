@@ -1,6 +1,6 @@
-import { isLesson } from './levels.ts'
+import { isLesson, wordIds } from './levels.ts'
 import { displayStatus } from './reducer.ts'
-import type { Corpus, Entry, FacetDisplay, FacetId, Snapshot, WordState } from './types.ts'
+import type { Corpus, Entry, FacetDisplay, FacetId, Level, Snapshot, WordState } from './types.ts'
 
 export type WordDisplay = 'not_introduced' | 'learning' | 'needs_practice' | 'awaiting_delay' | 'certified' | 'review_due' | 'suspended'
 
@@ -30,6 +30,18 @@ export interface ProgressCounts {
   /** Grammar lessons with every question passed. */
   lessonsDone: number
   facets: Partial<Record<FacetId, Partial<Record<FacetDisplay, number>>>>
+}
+
+export interface LevelCount { level: Level; words: number; started: number; finished: number }
+/** Words per level, without grammar lessons. A finished word that is due again counts as started until it is reviewed. */
+export function countLevels(snap: Snapshot, corpus: Corpus, now: number): LevelCount[] {
+  return corpus.manifest.levels.map((l) => {
+    const ids = corpus.manifest.batches.filter((b) => b.id >= l.first && b.id <= l.last).flatMap((b) => wordIds(corpus, b))
+    return {
+      level: l.level, words: ids.length, started: ids.filter((id) => snap.words.has(id)).length,
+      finished: ids.filter((id) => wordStatus(corpus.entries.get(id)!, snap.words.get(id), now) === 'certified').length,
+    }
+  })
 }
 
 export function countProgress(snap: Snapshot, corpus: Corpus, now: number): ProgressCounts {
