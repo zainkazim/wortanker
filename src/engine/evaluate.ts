@@ -2,7 +2,7 @@ import { clean, cleanEnglish, lower, transliterate } from './normalise.ts'
 import type { Question } from './questions.ts'
 import type { Outcome } from './types.ts'
 
-export type Note = 'capitalisation' | 'umlaut' | 'wrong_article_ignored' | 'empty'
+export type Note = 'capitalisation' | 'umlaut' | 'wrong_article_ignored' | 'wrong_article' | 'incomplete' | 'empty'
 export interface Evaluation { outcome: Outcome; note: Note | null; normalised: string }
 
 const ARTICLE = /^(der|die|das) (?=\S)/i
@@ -21,10 +21,13 @@ export function evaluate(q: Question, response: string): Evaluation {
 
   const accepted = q.accepted.map(clean)
   if (accepted.includes(given)) return result('correct')
+  const same = (a: string, b: string) => transliterate(lower(clean(a))) === transliterate(lower(b))
+  if (q.almost?.some((a) => same(a, given))) return result('near_miss', 'incomplete')
 
   if (q.match === 'german_headword') {
     // Word recall tolerates case, and an article nobody asked for. Neither is claimed as evidence.
-    const bare = given.replace(ARTICLE, '')
+    const bare = q.almost ? given : given.replace(ARTICLE, '')
+    if (q.almost && ARTICLE.test(given) && q.almost.some((a) => same(a, given.replace(ARTICLE, ''))) && !accepted.some((a) => same(a, given))) return result('wrong', 'wrong_article')
     if (accepted.includes(bare)) return result('correct', bare === given ? null : 'wrong_article_ignored')
     if (accepted.some((a) => lower(a) === lower(bare))) return result('correct', 'capitalisation')
     if (accepted.some((a) => transliterate(lower(a)) === transliterate(lower(bare)))) return result('near_miss', 'umlaut')

@@ -188,9 +188,6 @@ th { text-align: left; }
 .ticks li { position: relative; margin: 1rem 0; padding-left: 2.6rem; }
 .ticks li strong { display: block; }
 .ticks li::before { content: "✓"; position: absolute; left: 0; top: .1rem; display: grid; place-items: center; width: 1.75rem; height: 1.75rem; border-radius: 50%; background: var(--good-fill); color: #fff; font-weight: 800; font-size: 1rem; }
-.balance > div { display: flex; height: 2.4rem; border-radius: 12px; overflow: hidden; font-weight: 700; }
-.balance span { display: grid; place-items: center; background: var(--primary-fill); color: #fff; }
-.balance span + span { background: var(--grey); color: var(--ink); }
 .sample { font-weight: 700; font-family: var(--round); font-size: 1.15rem; }
 dialog { border: 0; border-radius: 26px; background: var(--surface); padding: 1.4rem; width: min(34rem, calc(100vw - 1.5rem)); color: inherit; }
 dialog::backdrop { background: rgb(5 10 25 / .55); }

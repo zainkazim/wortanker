@@ -15,6 +15,8 @@ export interface Question {
   choices: string[] | null
   choiceLang: 'de' | 'en'
   accepted: string[]
+  /** Right, but a part is missing: the article or the helper verb. */
+  almost?: string[]
   match: MatchMode
   /** Shown as the right answer. */
   answer: string
@@ -26,7 +28,6 @@ const MODAL_FREE = 'as in a main clause'
 const FORM_LABEL: Partial<Record<FacetId, string>> = {
   present_du: 'du form, present tense',
   present_er: 'er/sie/es form, present tense',
-  participle: 'past participle (Partizip II)',
   preteritum: 'ich form, simple past (Präteritum)',
 }
 
@@ -78,18 +79,20 @@ export function buildQuestion(e: Entry, facetId: FacetId, templateId: string, se
   }
   const extra = a.acceptedForms?.[facetId] ?? []
 
+  // A noun is always written with its article: die Tür.
+  const the = e.forms.article ? `${e.forms.article} ` : ''
+  const german = { accepted: a.acceptedDe.map((w) => the + w), ...(the && { almost: a.acceptedDe }), match: 'german_headword' as const, answer: the + e.headword, hint: firstLetterHint(e.headword) }
+
   switch (templateId) {
     case 'headword.from-english':
       return {
-        ...base, instruction: e.partOfSpeech === 'verb' ? 'Write the German verb (infinitive).' : 'Write the German word.',
-        prompt: a.clueEn, promptLang: 'en', accepted: a.acceptedDe, match: 'german_headword',
-        answer: e.headword, hint: firstLetterHint(e.headword),
+        ...base, ...german, instruction: e.partOfSpeech === 'verb' ? 'Write the German verb (infinitive).' : the ? 'Write the German word with der, die or das.' : 'Write the German word.',
+        prompt: a.clueEn, promptLang: 'en',
       }
     case 'headword.from-meaning':
       return {
-        ...base, instruction: e.partOfSpeech === 'verb' ? 'Which German verb do you need here? Write the infinitive.' : 'Which German word do you need here?',
+        ...base, ...german, instruction: e.partOfSpeech === 'verb' ? 'Which German verb do you need here? Write the infinitive.' : the ? 'Which German word do you need here? Write it with der, die or das.' : 'Which German word do you need here?',
         prompt: a.cloze.en, promptLang: 'en', context: `You need the word for: ${a.clueEn}`,
-        accepted: a.acceptedDe, match: 'german_headword', answer: e.headword, hint: firstLetterHint(e.headword),
       }
     case 'context.choice': {
       const right = a.cloze.accepted[0]!
@@ -181,11 +184,23 @@ export function buildQuestion(e: Entry, facetId: FacetId, templateId: string, se
     }
   }
 
+  // The Perfekt is one answer, helper verb and participle together: ist gegangen.
+  if (facetId === 'participle' && e.forms.auxiliary) {
+    const helpers = { sein: ['ist'], haben: ['hat'], both: ['hat', 'ist'] }[e.forms.auxiliary]
+    const self = e.forms.reflexive ? ['sich ', ''] : ['']
+    const full = helpers.flatMap((h) => self.flatMap((r) => accepted.map((p) => `${h} ${r}${p}`)))
+    return {
+      ...base, instruction: 'Write the Perfekt (er/sie/es) with hat or ist.',
+      prompt: templateId.endsWith('from-infinitive') ? `${e.headword} → ___ ___` : `heute: ${e.headword} · gestern: ___ ___`, context: a.clueEn,
+      accepted: [...full, ...['er', 'sie', 'es'].flatMap((p) => full.map((f) => `${p} ${f}`))], almost: accepted,
+      match: 'german_form', answer: full[0]!, hint: `${firstLetterHint(form)} Movement from A to B and change of state usually take ist.`,
+    }
+  }
+
   const pronoun = { present_du: 'du', present_er: 'er', preteritum: 'ich' }[facetId as string]
   const fromInfinitive = templateId.endsWith('from-infinitive')
   const label = FORM_LABEL[facetId]!
-  const helper = { sein: 'ist', haben: 'hat', both: 'hat / ist' }[e.forms.auxiliary ?? 'haben']
-  const start = pronoun ? pronoun[0]!.toUpperCase() + pronoun.slice(1) : `${helper}${e.forms.reflexive ? ' sich' : ''}`
+  const start = pronoun ? pronoun[0]!.toUpperCase() + pronoun.slice(1) : ''
   const wordOrder = e.forms.separable && pronoun ? `, ${MODAL_FREE}` : ''
   return {
     ...base, instruction: `Write the ${label}${wordOrder}.`,

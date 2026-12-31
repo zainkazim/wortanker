@@ -4,13 +4,13 @@ import { useApp } from '../app/context.tsx'
 import type { ActiveQuestion } from '../app/controller.ts'
 import { comesBack } from '../engine/planner.ts'
 import { activeBatch, wordIds } from '../engine/levels.ts'
-import { dayStreak, sittingResult, wordStatus } from '../engine/progress.ts'
+import { dayStreak, isFinished, sittingResult, wordStatus } from '../engine/progress.ts'
 import { tipFor } from '../engine/evaluate.ts'
-import { eligibleAt } from '../engine/time.ts'
+import { nextCheck } from '../engine/word.ts'
 import type { Entry } from '../engine/types.ts'
 import { Dialog, Explanation, German, Meter, Page, ReportProblem, Sources, Speak } from '../ui/components.tsx'
 import { Difficulty } from '../ui/plan.tsx'
-import { formatDate, formatDateTime, plural } from '../ui/labels.ts'
+import { formatDate, plural } from '../ui/labels.ts'
 import { FormTable, LessonText } from './Word.tsx'
 
 export function Practice() {
@@ -47,7 +47,7 @@ export function Practice() {
         <div className="meter-track" aria-hidden="true"><div style={{ width: `${(draft.done / Math.max(1, draft.done + left)) * 100}%` }} /></div>
         <span aria-label={`${left} left in this round`}>{left}</span>
       </div>
-      {item.kind === 'introduce' ? (item.forms ? <FormCard key={`${entry.id}-forms`} entry={entry} /> : <StudyCard key={entry.id} entry={entry} />)
+      {item.kind === 'introduce' ? <StudyCard key={entry.id} entry={entry} />
         : draft.active && <QuestionCard again={comesBack(item, draft.active.assistance)} key={`${draft.done}-${draft.active.question.templateId}-${entry.id}`} active={draft.active} entry={entry} />}
     </Page>
   )
@@ -58,34 +58,18 @@ function Achieved() {
   const { app, corpus, snapshot, sessions, draft } = useApp()
   const now = app.now()
   const view = app.view()
-  const { met, finished } = sittingResult(view, corpus!, draft!.session.startedAt, now)
+  const { met, finished } = sittingResult(view, corpus!, draft!.session.startedAt)
   const days = dayStreak([...sessions, draft!.session], now)
   const ids = wordIds(corpus!, activeBatch(snapshot!.user, corpus!.manifest)!)
-  const done = ids.filter((id) => wordStatus(corpus!.entries.get(id)!, view.words.get(id), now) === 'certified').length
+  const done = ids.filter((id) => isFinished(wordStatus(corpus!.entries.get(id)!, view.words.get(id), now))).length
   const list = (title: string, words: Entry[]) => words.length > 0 && <><h2>{title}</h2><p><German>{words.map((e) => e.headword).join(' · ')}</German></p></>
   return (
     <>
       {list('✓ Finished', finished)}
       {list('New for you', met)}
       <Meter value={done} max={ids.length} label={`${done} of ${ids.length} words finished in this stage`} />
-      <p><strong>{plural(days, 'day')} in a row.</strong> Come back tomorrow: that is when words get finished.</p>
+      <p><strong>{plural(days, 'day')} in a row.</strong> New words get finished tomorrow.</p>
     </>
-  )
-}
-
-/** The forms of a word that is already known, shown just before they are asked. */
-function FormCard({ entry }: { entry: Entry }) {
-  useEffect(() => { window.scrollTo(0, 0) }, [])
-  const sense = entry.senses[0]!
-  return (
-    <section className="stage" aria-label="Forms of a word you know">
-      <p className="eyebrow">You know this word. Now its forms</p>
-      <p className="word"><German>{entry.forms.article ? `${entry.forms.article} ` : ''}{entry.headword}</German></p>
-      <p className="meaning">{sense.meaningEn}</p>
-      <FormTable entry={entry} />
-      <p>{entry.explanation.summaryEn}</p>
-      <div className="thumb"><NextButton big /></div>
-    </section>
   )
 }
 
@@ -116,7 +100,8 @@ function StudyCard({ entry }: { entry: Entry }) {
       <p className="meaning">{sense.meaningEn}</p>
       <Speak text={`${entry.forms.article ?? ''} ${entry.headword}`} label="Listen" />
       <p className="example"><German>{sense.exampleDe}</German><br /><span className="muted">{sense.exampleEn}</span></p>
-      <details><summary>Forms and more</summary><FormTable entry={entry} /><p>{entry.explanation.summaryEn}</p><p><Difficulty entry={entry} why /></p></details>
+      <FormTable entry={entry} />
+      <details><summary>Good to know</summary><p>{entry.explanation.summaryEn}</p><p><Difficulty entry={entry} why /></p></details>
       <div className="thumb"><NextButton big /></div>
     </section>
   )
@@ -192,23 +177,30 @@ const NOTE = {
   capitalisation: 'Check the capital letter. German nouns start with one.',
   umlaut: 'Almost. Use ä, ö, ü or ß instead of ae, oe, ue or ss.',
   wrong_article_ignored: 'The article was not part of this question.',
+  wrong_article: 'The word is right, the article is not. Learn them together.',
+  incomplete: 'Almost. One part is missing: der, die, das for a noun, hat or ist for the Perfekt.',
   empty: null,
 } as const
 
 function FeedbackText({ active: { question: q, feedback, assistance }, entry, again }: { active: ActiveQuestion; entry: Entry; again: boolean }) {
+  const { app } = useApp()
+  const now = app.now()
   const f = feedback!
   const revealed = assistance.includes('reveal')
-  const title = revealed ? 'Answer shown' : f.outcome === 'correct' ? 'Correct' : f.outcome === 'near_miss' ? 'Not yet: spelling' : 'Not yet'
+  const title = revealed ? 'Answer shown' : f.outcome === 'correct' ? 'Correct' : f.outcome === 'near_miss' ? (f.note === 'incomplete' ? 'Almost' : 'Not yet: spelling') : 'Not yet'
   const back = again ? 'It comes back in this round.' : 'Move on. It comes back in a later round.'
   let result: string
   if (assistance.includes('tip') && f.outcome === 'correct') result = `Done with the tip. ${back} Then try without it.`
   else if (f.after === 'needs_practice') result = `This needs practice. ${back}`
   else if (f.practiceOnly) result = `Practice only. ${back}`
-  else if (f.after === 'certified' && f.before === 'awaiting_delay') result = `Finished: right on two different days. Next review ${formatDate(f.state.dueAt!)}.`
-  else if (f.after === 'certified' && f.before === 'review_due') result = `Review passed. Next review ${formatDate(f.state.dueAt!)}.`
-  else if (f.after === 'certified') result = 'Already finished. The review date stays the same.'
-  else if (f.before === 'awaiting_delay') result = 'Good practice. This question still comes back on another day.'
-  else result = `Right once. Again from ${formatDateTime(eligibleAt(f.state.firstPass!.at))}.`
+  else {
+    const facets = { ...app.view().words.get(entry.id)?.facets, [q.facetId]: f.state }
+    const next = nextCheck(entry, facets, now)
+    if (q.facetId === 'headword' && f.after === 'certified' && f.before === 'awaiting_delay') result = `Finished! You know this word. It comes back ${formatDate(next.at)}.`
+    else if (q.facetId === 'headword' && f.after === 'awaiting_delay') result = f.before === 'awaiting_delay' ? 'Good practice.' : 'Right. Once more tomorrow, then it is finished.'
+    else if (next.at > now) result = `Right. The word comes back ${formatDate(next.at)}.`
+    else result = 'Right.'
+  }
   return (
     <div className={`feedback ${f.outcome === 'correct' && !revealed ? 'good' : 'bad'}`}>
       <h2>{title}</h2>
@@ -218,6 +210,7 @@ function FeedbackText({ active: { question: q, feedback, assistance }, entry, ag
         ? <p><German>{entry.senses[0]!.exampleDe}</German> <span className="muted">{entry.senses[0]!.exampleEn}</span></p>
         : <p>{entry.explanation.summaryEn}</p>)}
       <p>{result}</p>
+      {q.facetId === 'headword' && <FormTable entry={entry} />}
     </div>
   )
 }

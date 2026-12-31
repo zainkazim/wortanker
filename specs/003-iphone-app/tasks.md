@@ -19,6 +19,8 @@
 - [X] T228 Words finished per level and a progress report (FR-213) in `src/ui/progressReport.ts`, `src/screens/Progress.tsx`, tested in `tests/unit/report.test.ts`
 - [X] T229 Word first, forms later, shorter rounds (FR-214, FR-215) in `src/engine/planner.ts`, `src/engine/questions.ts`, policy `gate-v4-proposed`, tested in `tests/unit/planner.test.ts`
 - [X] T230 End of a round (FR-216) in `src/screens/Practice.tsx`, `src/engine/progress.ts`; install steps only before installing
+- [X] T231 One question per word (FR-217 to FR-219): `src/engine/word.ts`, planner, gate, questions, policy `word-v5`, tested in `tests/unit/planner.test.ts`, `gate.test.ts`, `normalise.test.ts`
+- [X] T232 `scripts/simulate.ts`: how many days a stage takes
 - [ ] T225 OWNER Try both ways to add the icon on the iPhone
 - [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
 - [ ] T207 OWNER Seven days of phone-only study (SC-202)

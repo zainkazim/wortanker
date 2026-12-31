@@ -195,7 +195,7 @@ export class Controller {
     const view = this.view()
     const now = this.now()
     if (kind === 'today') return planRound(view, corpus!, now)
-    if (kind === 'extra') return planOptionalPractice(view, corpus!, now)
+    if (kind === 'extra') return planOptionalPractice(view, corpus!)
     return (tonight?.items ?? []).flatMap((i) => i.facetIds
       .filter((f) => displayStatus(view.words.get(i.entryId)?.facets[f], now) !== 'certified')
       .map((facetId): RoundItem => ({

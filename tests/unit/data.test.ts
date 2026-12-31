@@ -5,9 +5,11 @@ import { Outbox, type NewEvent } from '../../src/data/outbox.ts'
 import { withPending, type ProgressStore } from '../../src/data/store.ts'
 import { parseBackup } from '../../src/data/backup.ts'
 import { getGateState } from '../../src/engine/gate.ts'
-import { attempt, corpusOf, H, noun, T0, V } from './fixtures.ts'
+import type { AttemptEvent } from '../../src/engine/types.ts'
+import { attempt as anyAttempt, corpusOf, H, noun, T0, V } from './fixtures.ts'
 
-const corpus = corpusOf([[noun('de-a0', 1, 1, { requiredFacetIds: ['article'] })], [noun('de-b0', 2, 2)]])
+const attempt = (over: Partial<AttemptEvent> = {}) => anyAttempt({ facetId: 'headword', templateId: 'headword.from-english', answer: 'die Entscheidung', ...over })
+const corpus = corpusOf([[noun('de-a0', 1, 1, { requiredFacetIds: ['headword'] })], [noun('de-b0', 2, 2)]])
 let now = T0
 let n = 0
 let store: LocalStore
@@ -36,7 +38,7 @@ const flaky = (mode: { fail: 'before' | 'after' | null }): ProgressStore => new 
     }
   },
 })
-const second = { sessionId: 's2', templateId: 'article.typed' }
+const second = { sessionId: 's2', templateId: 'headword.from-meaning' }
 const pass = async () => {
   await store.commitAttempt(attempt())
   now = T0 + 24 * H
@@ -67,11 +69,11 @@ describe('answers survive', () => {
     await box.drain(flaky(mode))
     const waiting = await box.pending()
     expect(waiting).toHaveLength(2)
-    expect(await store.confirmGate(corpus, waiting.length)).toMatchObject({ ok: false, blockers: [{ type: 'pending_sync', count: 2 }, { type: 'facet' }] })
+    expect(await store.confirmGate(corpus, waiting.length)).toMatchObject({ ok: false, blockers: [{ type: 'pending_sync', count: 2 }, { type: 'not_met' }, { type: 'not_learned' }] })
     mode.fail = null
     await box.drain(flaky(mode))
     const snap = await store.load(corpus)
-    expect(snap.words.get('de-a0')!.facets.article).toMatchObject({ status: 'awaiting_delay', firstPass: { at: now } })
+    expect(snap.words.get('de-a0')!.facets.headword).toMatchObject({ status: 'awaiting_delay', firstPass: { at: now } })
   })
   it('replays in order', async () => {
     for (const a of ['der', 'das', 'die']) await box.enqueue(ev({ answer: a }))
@@ -94,14 +96,14 @@ describe('answers survive', () => {
   it('AC15: two devices on one word keep both answers', async () => {
     const other = await LocalStore.open(`s${n}`, () => now)
     await Promise.all([store.commitAttempt(attempt()), other.commitAttempt(attempt({ facetId: 'plural', templateId: 'plural.from-singular' }))])
-    expect(Object.keys((await store.load(corpus)).words.get('de-a0')!.facets).sort()).toEqual(['article', 'plural'])
+    expect(Object.keys((await store.load(corpus)).words.get('de-a0')!.facets).sort()).toEqual(['headword', 'plural'])
   })
   it('pending answers guide planning without touching confirmed state', async () => {
     const snap = await store.load(corpus)
     const view = withPending(snap, [attempt()], now)
-    expect(view.words.get('de-a0')!.facets.article!.status).toBe('awaiting_delay')
+    expect(view.words.get('de-a0')!.facets.headword!.status).toBe('awaiting_delay')
     expect(snap.words.size).toBe(0)
-    expect(getGateState(snap, corpus, now, 1).kind).toBe('locked')
+    expect(getGateState(snap, corpus, 1).kind).toBe('locked')
   })
 })
 
@@ -113,9 +115,9 @@ describe('gate transaction', () => {
     expect(r.filter((x) => x.ok)).toHaveLength(1)
     expect((await store.load(corpus)).user.opened).toEqual([1, 2])
   })
-  it('AC17: a review failing at the same moment stops the gate', async () => {
+  it('AC17: a word forgotten at the same moment stops the gate', async () => {
     await pass()
-    now += 3 * 24 * H
+    now += 4 * 24 * H
     await store.commitAttempt(attempt({ outcome: 'wrong' }))
     expect((await store.confirmGate(corpus, 0)).ok).toBe(false)
   })
@@ -139,19 +141,19 @@ it('a learner from before levels existed keeps every result', async () => {
   await old.setLevel('A1', next)
   const after = await old.load(next)
   expect(after.user).toMatchObject({ level: 'A1', opened: [1], corpusVersion: 'test-2' })
-  expect(after.words.get('de-a0')!.facets.article).toMatchObject({ errorCount: 1 })
+  expect(after.words.get('de-a0')!.facets.headword).toMatchObject({ errorCount: 1 })
 })
 
 describe('own data', () => {
   it('AC21: a content update migrates once', async () => {
     await pass()
     const next = structuredClone(corpus)
-    next.manifest = { ...next.manifest, corpusVersion: 'test-2', history: [V, 'test-2'], changes: [{ fromVersion: V, entryId: 'de-a0', facetIds: ['article'], reason: 'x' }] }
+    next.manifest = { ...next.manifest, corpusVersion: 'test-2', history: [V, 'test-2'], changes: [{ fromVersion: V, entryId: 'de-a0', facetIds: ['headword'], reason: 'x' }] }
     expect(await store.migrate(next)).toBe(1)
     expect(await store.migrate(next)).toBe(0)
     const snap = await store.load(next)
     expect(snap.user.corpusVersion).toBe('test-2')
-    expect(snap.words.get('de-a0')!.facets.article!.status).toBe('needs_practice')
+    expect(snap.words.get('de-a0')!.facets.headword!.status).toBe('needs_practice')
     expect(await store.attemptsSince(0)).toHaveLength(2)
   })
   it('AC22: export holds versions and every confirmed record', async () => {
@@ -192,7 +194,7 @@ describe('FR-203: backup moves to another device', () => {
     expect(() => parseBackup('hello', corpus)).toThrow('not a Wortanker backup')
     expect(() => parseBackup('{}', corpus)).toThrow('not a Wortanker backup')
     expect(bad((d) => { d.corpusVersion = 'later' })).toThrow('newer word list')
-    expect(bad((d) => { d.words[0]!.facets.article!.status = 'x' as never })).toThrow('damaged')
+    expect(bad((d) => { d.words[0]!.facets.headword!.status = 'x' as never })).toThrow('damaged')
     expect(bad((d) => { delete (d as Partial<typeof d>).attempts })).toThrow('damaged')
     expect(bad(() => {})).not.toThrow()
   })

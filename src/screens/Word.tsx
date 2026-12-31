@@ -2,12 +2,12 @@ import { useEffect } from 'react'
 import { useNavigate, useParams } from 'react-router'
 import { useApp, useNow } from '../app/context.tsx'
 import { stageNo } from '../engine/levels.ts'
-import { displayStatus } from '../engine/reducer.ts'
-import { eligibleAt } from '../engine/time.ts'
+import { wordStatus } from '../engine/progress.ts'
+import { nextCheck } from '../engine/word.ts'
 import type { Entry } from '../engine/types.ts'
 import { Explanation, German, Page, ReportProblem, Sources, Speak, Status } from '../ui/components.tsx'
 import { Difficulty } from '../ui/plan.tsx'
-import { FACET_LABEL, formatDate, formatDateTime, POS_LABEL } from '../ui/labels.ts'
+import { formatDateTime, POS_LABEL } from '../ui/labels.ts'
 
 const GOVERNS = { accusative: 'accusative', dative: 'dative', two_way: 'accusative (where to?) or dative (where?)', genitive: 'genitive' }
 
@@ -48,6 +48,7 @@ export function Word() {
   if (!entry) return <Page title="Word not found"><button onClick={() => navigate('/dictionary')}>Open dictionary</button></Page>
 
   const word = snapshot!.words.get(entry.id)
+  const next = word && nextCheck(entry, word.facets, now)
   const locked = !snapshot!.user.opened.includes(entry.batchId)
   const related = [...corpus!.entries.values()].filter((e) => e.id !== entry.id && e.partOfSpeech === entry.partOfSpeech && e.explanation.summaryEn === entry.explanation.summaryEn).slice(0, 5)
   return (
@@ -65,21 +66,8 @@ export function Word() {
         <details><summary>Good to know</summary>{!entry.lesson && <p><Difficulty entry={entry} why /></p>}<Explanation entry={entry} /></details>
       </section>
       <section className="card">
-        <h2>What you need to get right</h2>
-        <ul className="plain checks">
-          {entry.requiredFacetIds.map((f) => {
-            const s = word?.facets[f]
-            const d = displayStatus(s, now)
-            return (
-              <li key={f}>
-                <strong>{FACET_LABEL[f]}</strong> <Status value={d} />
-                {d === 'awaiting_delay' && <span className="muted small"> opens {formatDateTime(eligibleAt(s!.firstPass!.at))}</span>}
-                {d === 'certified' && <span className="muted small"> next review {formatDate(s!.dueAt!)}</span>}
-                {s?.lastError && <div className="muted small">Last mistake {formatDate(s.lastError.at)}: {s.lastError.kind === 'revealed' ? 'answer shown' : s.lastError.kind === 'content_changed' ? 'the entry was corrected' : `“${s.lastError.answer || '—'}”`}</div>}
-              </li>
-            )
-          })}
-        </ul>
+        <h2>Where you are</h2>
+        <p><Status value={wordStatus(entry, word, now)} />{word && next && next.at > now && <span className="muted small"> comes back {formatDateTime(next.at)}</span>}</p>
       </section>
       {related.length > 0 && <section className="card"><h2>Same pattern</h2><p>{related.map((e) => <button key={e.id} className="quiet" lang="de" onClick={() => navigate(`/word/${e.id}`)}>{e.headword}</button>)}</p></section>}
       <section className="card">

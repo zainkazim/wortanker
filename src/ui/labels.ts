@@ -3,7 +3,7 @@ import type { FacetDisplay, FacetId, TonightReason } from '../engine/types.ts'
 
 export const FACET_LABEL: Record<FacetId, string> = {
   headword: 'German word', meaning: 'Meaning', article: 'Article', plural: 'Plural', present_du: 'du form', present_er: 'er form',
-  participle: 'Participle', auxiliary: 'haben / sein', preteritum: 'Simple past', comparative: 'Comparative', superlative: 'Superlative', usage: 'Grammar in use', context: 'Word in a sentence',
+  participle: 'Perfekt', auxiliary: 'haben / sein', preteritum: 'Simple past', comparative: 'Comparative', superlative: 'Superlative', usage: 'Grammar in use', context: 'Word in a sentence',
   rule_1: 'Rule 1', rule_2: 'Rule 2', rule_3: 'Rule 3', rule_4: 'Rule 4',
 }
 /** Icon and text together: colour is never the only signal. */
@@ -12,7 +12,7 @@ export const STATUS: Record<FacetDisplay | WordDisplay, { label: string; icon: s
   not_introduced: { label: 'Not studied', icon: '○' },
   learning: { label: 'Learning', icon: '◔' },
   needs_practice: { label: 'Needs practice', icon: '✕' },
-  awaiting_delay: { label: 'Right once, asked again later', icon: '◷' },
+  awaiting_delay: { label: 'Right once, again tomorrow', icon: '◷' },
   certified: { label: 'Finished', icon: '✓' },
   review_due: { label: 'Review due', icon: '!' },
   suspended: { label: 'Being corrected', icon: '⚠' },

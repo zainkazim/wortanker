@@ -77,7 +77,7 @@ export class LocalStore implements ProgressStore {
     const user = (await tx.objectStore('user').get(ME))!
     const words = await tx.objectStore('words').getAll()
     const at = this.clock()
-    const state = getGateState({ user, words: new Map(words.map((w) => [w.entryId, w])) }, corpus, at, pending)
+    const state = getGateState({ user, words: new Map(words.map((w) => [w.entryId, w])) }, corpus, pending)
     if (state.kind !== 'unlockable') { await tx.done; return { ok: false, blockers: state.kind === 'locked' ? state.blockers : [] } }
     const receipt: GateReceipt = {
       id: `batch-${state.nextBatch}`, corpusVersion: corpus.manifest.corpusVersion, policyVersion: POLICY.version,

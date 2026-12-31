@@ -21,7 +21,8 @@ import { useStudyTimer } from './useStudyTimer.ts'
 
 function SyncLine() {
   const { app, pending, sync, lastSyncAt } = useApp()
-  if (pending.length === 0 && (app.backend.kind === 'local' || sync !== 'waiting')) return null // all is well: nothing to say
+  // On this device an answer is saved in a moment, so only a failure is worth a line.
+  if (app.backend.kind === 'local' ? sync !== 'waiting' || pending.length === 0 : pending.length === 0 && sync !== 'waiting') return null
   return (
     <span className="small">
       {pending.length ? `${plural(pending.length, 'answer')} saved on this device. They count once they are synced.` : 'Offline.'}

@@ -14,21 +14,31 @@ const ask = (e: typeof door, f: FacetId, i: 0 | 1, answer: string) => evaluate(b
 
 describe('AC28: normalisation', () => {
   it('trims, collapses spaces, drops final punctuation, composes umlauts', () => {
-    expect(ask(door, 'headword', 0, '  Tu\u0308r. ').outcome).toBe('correct')
+    expect(ask(door, 'headword', 0, '  die   Tu\u0308r. ').outcome).toBe('correct')
     expect(ask(door, 'plural', 0, 'die   Türen').outcome).toBe('correct')
   })
   it('keeps umlauts and ß distinct: substitutions are near misses, plain vowels are wrong', () => {
-    expect(ask(door, 'headword', 0, 'Tuer')).toMatchObject({ outcome: 'near_miss', note: 'umlaut' })
-    expect(ask(door, 'headword', 0, 'Tur').outcome).toBe('wrong')
-    expect(ask(street, 'headword', 0, 'Strasse').outcome).toBe('near_miss')
+    expect(ask(door, 'headword', 0, 'die Tuer')).toMatchObject({ outcome: 'near_miss', note: 'umlaut' })
+    expect(ask(door, 'headword', 0, 'die Tur').outcome).toBe('wrong')
+    expect(ask(street, 'headword', 0, 'die Strasse').outcome).toBe('near_miss')
     expect(ask(door, 'plural', 0, 'Tueren').outcome).toBe('near_miss')
   })
   it('word recall tolerates case with a label; form checks do not', () => {
-    expect(ask(door, 'headword', 0, 'tür')).toMatchObject({ outcome: 'correct', note: 'capitalisation' })
+    expect(ask(door, 'headword', 0, 'die tür')).toMatchObject({ outcome: 'correct', note: 'capitalisation' })
     expect(ask(door, 'plural', 0, 'türen')).toMatchObject({ outcome: 'near_miss', note: 'capitalisation' })
   })
-  it('an unasked article earns nothing', () => {
-    expect(ask(door, 'headword', 0, 'der Tür')).toMatchObject({ outcome: 'correct', note: 'wrong_article_ignored' })
+  it('FR-218: a noun is written with its article; without it the answer is nearly right, with another it is wrong', () => {
+    expect(ask(door, 'headword', 0, 'Tür')).toMatchObject({ outcome: 'near_miss', note: 'incomplete' })
+    expect(ask(door, 'headword', 1, 'der Tür')).toMatchObject({ outcome: 'wrong', note: 'wrong_article' })
+    expect(ask(noun('de-e', 1, 1, { headword: 'Eltern', forms: { plural: 'Eltern', pluralApplicability: 'plural_only' }, assessment: { ...door.assessment, acceptedDe: ['Eltern'] } }), 'headword', 0, 'die Eltern')).toMatchObject({ outcome: 'correct' })
+  })
+  it('FR-218: the Perfekt is one answer with its helper verb', () => {
+    const go = verb('de-go', 1, 1)
+    for (const a of ['ist gegangen', 'er ist gegangen', 'sie ist gegangen']) expect(ask(go, 'participle', 0, a).outcome).toBe('correct')
+    expect(ask(go, 'participle', 1, 'gegangen')).toMatchObject({ outcome: 'near_miss', note: 'incomplete' })
+    expect(ask(go, 'participle', 1, 'hat gegangen').outcome).toBe('wrong')
+    const lie = verb('de-lie', 1, 1, { headword: 'sich hinlegen', forms: { ...go.forms, participle: 'hingelegt', auxiliary: 'haben', reflexive: true } })
+    for (const a of ['hat sich hingelegt', 'hat hingelegt']) expect(ask(lie, 'participle', 0, a).outcome).toBe('correct')
   })
   it('accepts curated synonyms only', () => {
     expect(ask(street, 'meaning', 1, 'the road').outcome).toBe('correct')

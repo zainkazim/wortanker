@@ -3,12 +3,9 @@ import { Link } from 'react-router'
 import { useApp, useNow } from '../app/context.tsx'
 import { countLevels, countProgress } from '../engine/progress.ts'
 import { displayStatus } from '../engine/reducer.ts'
-import { FACET_IDS, type FacetDisplay } from '../engine/types.ts'
 import { Meter, Page, Status } from '../ui/components.tsx'
-import { FACET_LABEL, formatDate, minutes, plural, STATUS } from '../ui/labels.ts'
+import { FACET_LABEL, formatDate, minutes, plural } from '../ui/labels.ts'
 import { SaveProgress } from '../ui/SaveProgress.tsx'
-
-const COLUMNS: FacetDisplay[] = ['not_started', 'learning', 'needs_practice', 'awaiting_delay', 'review_due', 'certified']
 
 export function Progress() {
   const { corpus, snapshot, sessions, pending, rejected } = useApp()
@@ -17,7 +14,7 @@ export function Progress() {
   const c = countProgress(snapshot!, corpus!, now)
   const mistakes = [...snapshot!.words.values()].flatMap((w) => Object.entries(w.facets).filter(([, s]) => s.errorCount > 0)
     .map(([f, s]) => ({ w, f: f as keyof typeof FACET_LABEL, s, d: displayStatus(s, now) })))
-    .filter((m) => !onlyOpen || m.d === 'needs_practice' || m.d === 'review_due')
+    .filter((m) => !onlyOpen || m.d === 'needs_practice')
     .sort((a, b) => b.s.errorCount - a.s.errorCount || (b.s.lastError?.at ?? 0) - (a.s.lastError?.at ?? 0))
   return (
     <Page title="Progress">
@@ -29,7 +26,7 @@ export function Progress() {
       </section>
       <section className="grid">
         {([[c.introduced, `of ${c.published} words studied`], [c.recognised, 'meanings recognised'], [c.recalled, 'German words recalled'],
-          [c.certifiedCurrent, 'words finished, none due'], [c.lessonsDone, 'grammar lessons finished'], [c.needAttention, 'words or lessons to review']] as const).map(([n, l]) => <div key={l} className="card stat"><strong>{n}</strong><span>{l}</span></div>)}
+          [c.certifiedCurrent, 'words finished'], [c.lessonsDone, 'grammar lessons finished'], [c.needAttention, 'words to review']] as const).map(([n, l]) => <div key={l} className="card stat"><strong>{n}</strong><span>{l}</span></div>)}
       </section>
       <SaveProgress />
       <section className="card">
@@ -48,15 +45,6 @@ export function Progress() {
           <ul className="plain">{[...sessions].sort((a, b) => b.startedAt - a.startedAt).slice(0, 14).map((s) => <li key={s.id}>{formatDate(s.startedAt)}: {minutes(s.activeMs)} min, {plural(s.answered, 'answer')}, {s.correct} correct without help</li>)}</ul>
         )}
       </section>
-      <details className="card"><summary>By type of question</summary>
-        <div className="scroll" tabIndex={0} role="region" aria-label="Questions by status">
-          <table className="heat">
-            <thead><tr><th scope="col">Question</th>{COLUMNS.map((s) => <th key={s} scope="col">{STATUS[s].label}</th>)}</tr></thead>
-            <tbody>{FACET_IDS.filter((f) => c.facets[f]).map((f) => <tr key={f}><th scope="row">{FACET_LABEL[f]}</th>{COLUMNS.map((s) => <td key={s} className={c.facets[f]![s] ? `status-${s}` : ''}>{c.facets[f]![s] ?? 0}</td>)}</tr>)}</tbody>
-          </table>
-        </div>
-        {c.introduced === 0 && <p>Nothing here yet. Start with <Link to="/today">Today</Link>.</p>}
-      </details>
     </Page>
   )
 }
