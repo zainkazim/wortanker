@@ -38,10 +38,7 @@ export function Guide() {
         <h2>What the labels mean</h2>
         <dl className="facts">{MEANING.map(([k, text]) => <div key={k}><dt>{STATUS[k].icon} {STATUS[k].label}</dt><dd>{text}</dd></div>)}</dl>
       </section>
-      <section className="card">
-        <h2>New in this version</h2>
-        <ul><li>Choose your level: A1, A2, B1 or B2</li><li>A roadmap that shows where you are and what comes next</li><li>300 more words and 20 grammar lessons</li><li>Difficulty points for every word</li><li>Clearer words everywhere: stages, questions and finished words</li></ul>
-      </section>
+      {corpus!.manifest.status === 'draft' && <section className="card"><h2>Draft word list</h2><p>The word forms are compared with German Wiktionary, but no German teacher has checked them. Found a mistake? Open the word and tap “Report a mistake”.</p></section>}
       <p><Link to="/journey">Go to your roadmap</Link></p>
     </Page>
   )

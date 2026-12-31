@@ -28,10 +28,9 @@ export function Today() {
       </section>
       <section className="card">
         <Meter value={spent} max={target} label={`${spent} of ${target} minutes today`} />
-        <p className="muted small">Your daily target. You can change it in Settings.</p>
       </section>
-      <Link to="/tonight" className="card linkcard"><strong>Tonight</strong><span>A 5–10 minute review before sleep</span></Link>
-      <Link to="/guide" className="card linkcard"><strong>How it works</strong><span>The plan, the levels and what the labels mean</span></Link>
+      <Link to="/tonight" className="card linkcard"><strong>Tonight</strong><span>5–10 minutes before sleep</span></Link>
+      <Link to="/guide" className="card linkcard"><strong>How it works</strong><span>Plan and labels</span></Link>
     </Page>
   )
 }

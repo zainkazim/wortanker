@@ -75,7 +75,7 @@ export function Journey() {
             <li key={s.ids[0]} style={{ '--x': Math.round(Math.sin(i * 0.9) * 100) / 100 } as React.CSSProperties}>
               <button className={`stop ${state}${s.lesson ? ' lesson' : ''}`} onClick={() => setOpen(s)}>
                 <span className="dot" aria-hidden="true">{STOP[state].icon || (s.lesson ? 'G' : Math.ceil((i + 1) / 1.5))}</span>
-                <span className="stoplabel"><strong>{label}</strong><br />{s.lesson ? `Grammar lesson, ${STOP[state].text}` : state === 'later' || state === 'next' ? STOP[state].text : `${st.filter((x) => x === 'certified').length} of ${s.ids.length} finished`}</span>
+                <span className="stoplabel"><strong>{label}</strong><br />{s.lesson ? <><span className="hidden">Grammar lesson, </span>{STOP[state].text}</> : state === 'later' || state === 'next' ? STOP[state].text : `${st.filter((x) => x === 'certified').length} of ${s.ids.length} finished`}</span>
               </button>
             </li>
           )
@@ -96,9 +96,9 @@ export function Journey() {
         return (
           <section key={l.level} className={`level ${l.level}`} aria-label={`Level ${l.level}`}>
             <div className="levelhead">
-              <h2>{l.level} · {l.name}</h2>
+              <h2><span className="badge">{l.level}</span> {l.name}</h2>
               <p>{LEVEL_TEXT[l.level].can}</p>
-              <p className="small">{planned} stages, words {((l.first - 1) * 100 + 1).toLocaleString('en-GB')} to {(l.last * 100).toLocaleString('en-GB')}{l.level === 'B1' ? '. The 2,500-word mark is at the end of this level' : ''}.</p>
+              <p className="small">{(planned * 100).toLocaleString('en-GB')} words{l.level === 'B1' ? ', up to the 2,500 mark' : ''}</p>
               {!current && <button disabled={busy} onClick={() => setMoveTo(l.level)}>{user.opened.some((id) => id >= l.first && id <= l.last) ? `Go back to ${l.level}` : `Start at ${l.level}`}</button>}
             </div>
             {current && ready.filter((b) => user.opened.includes(b.id)).map((b) => {

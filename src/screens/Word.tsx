@@ -57,13 +57,12 @@ export function Word() {
       {entry.publicationStatus === 'suspended' && <p className="notice">We are correcting this word. Questions for this word are paused.</p>}
       <section className="card">
         <p className="eyebrow">{POS_LABEL[entry.partOfSpeech]} · {entry.level} · stage {stageNo(corpus!.manifest, entry.batchId)}</p>
-        {!entry.lesson && <p><Difficulty entry={entry} why /></p>}
         {entry.lesson ? <LessonText entry={entry} /> : entry.senses.map((s) => (
-          <div key={s.id}><p className="meaning">{s.meaningEn}</p><p><German>{s.exampleDe}</German><br /><span className="muted">{s.exampleEn}</span></p></div>
+          <div key={s.id}><p className="meaning">{s.meaningEn}</p><p className="example"><German>{s.exampleDe}</German><br /><span className="muted">{s.exampleEn}</span></p></div>
         ))}
         {!entry.lesson && <Speak text={`${entry.forms.article ?? ''} ${entry.headword}. ${entry.senses[0]!.exampleDe}`} label="Listen" />}
         <FormTable entry={entry} />
-        <Explanation entry={entry} />
+        <details><summary>Good to know</summary>{!entry.lesson && <p><Difficulty entry={entry} why /></p>}<Explanation entry={entry} /></details>
       </section>
       <section className="card">
         <h2>What you need to get right</h2>

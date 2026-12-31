@@ -6,15 +6,19 @@ import type { Entry, FacetDisplay, FacetId } from '../engine/types.ts'
 import type { WordDisplay } from '../engine/progress.ts'
 import { STATUS } from './labels.ts'
 
+/** Line drawings, so no icon font or picture has to load. The text next to it says what it is. */
+export const Icon = ({ d }: { d: string }) => <svg className="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>
+export const SOUND = 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11'
+
 /** Page heading. Takes focus on navigation so screen readers announce the new page. */
-export function Page({ title, children }: { title: string; children: ReactNode }) {
+export function Page({ title, children, quiet = false }: { title: string; children: ReactNode; /** Only for screen readers. */ quiet?: boolean }) {
   const h = useRef<HTMLHeadingElement>(null)
   useEffect(() => {
     document.title = `${title} · Wortanker`
     // Leave focus alone if the page already put it on its own field or button.
     if (!h.current?.closest('main')?.contains(document.activeElement)) h.current?.focus({ preventScroll: true })
   }, [title])
-  return <><h1 ref={h} tabIndex={-1}>{title}</h1>{children}</>
+  return <><h1 ref={h} tabIndex={-1} className={quiet ? 'hidden' : undefined}>{title}</h1>{children}</>
 }
 export function Status({ value }: { value: FacetDisplay | WordDisplay }) {
   const s = STATUS[value]
@@ -26,8 +30,8 @@ export function Speak({ text, label, quiet = false }: { text: string; label: str
   const { snapshot } = useApp()
   const { available, speak } = useSpeech()
   if (!snapshot?.user.settings.sound) return null
-  if (!available) return quiet ? null : <span className="muted small voice">No German voice on this device. Text practice still works.</span>
-  return <button type="button" className="quiet" onClick={() => speak(text)}><span aria-hidden="true">🔊</span> {label}</button>
+  if (!available) return quiet ? null : <span className="muted small voice">No German voice on this device.</span>
+  return <button type="button" className="listen" onClick={() => speak(text)}><Icon d={SOUND} />{label}</button>
 }
 
 /** Native dialog: traps focus and gives it back on close. */

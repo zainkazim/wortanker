@@ -54,7 +54,7 @@ test('a faulty screen offers a way back instead of a blank page', async ({ page 
   await useSmallList(page)
   await begin(page)
   await page.evaluate(() => { Intl.DateTimeFormat.prototype.format = () => { throw new Error('broken') }; Number.prototype.toLocaleString = () => { throw new Error('broken') } })
-  await page.getByRole('link', { name: 'Dictionary' }).click()
+  await page.getByRole('link', { name: 'Roadmap' }).click()
   await expect(page.getByRole('heading', { name: 'Something went wrong' })).toBeVisible()
   await page.getByRole('button', { name: 'Start again' }).click()
   await expect(page.getByRole('heading', { name: 'Your roadmap' })).toBeVisible()

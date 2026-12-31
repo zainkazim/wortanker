@@ -12,6 +12,9 @@
 - [X] T220 Failed saves, crash screen and backup reminder (FR-208) in `src/app/CrashScreen.tsx`, `src/app/controller.ts`
 - [X] T221 Content Security Policy (FR-209) in `vite.config.ts`
 - [X] T222 Smaller word file and search index built at first use in `src/content/pack.ts`, `src/content/repository.ts`
+- [X] T223 Larger type, less text and a practice screen without menus (FR-210) in `src/ui/styles.css`, `src/screens/`
+- [X] T224 Icon without the Share menu (FR-201) in `scripts/profile.ts`, `src/ui/HomeScreen.tsx`
+- [ ] T225 OWNER Try both ways to add the icon on the iPhone
 - [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
 - [ ] T207 OWNER Seven days of phone-only study (SC-202)
 
