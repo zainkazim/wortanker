@@ -1,50 +1,24 @@
-import { introductionsPaused } from './gate.ts'
-import { activeBatch, isGrammar, isLesson } from './levels.ts'
+import { activeBatch, isLesson } from './levels.ts'
 import { POLICY } from './policy.ts'
 import { pickTemplate } from './questions.ts'
-import { displayStatus } from './reducer.ts'
-import { berlinDate, eligibleAt } from './time.ts'
+import { berlinDate } from './time.ts'
 import type { Assistance, ConfirmedAttempt, Corpus, Entry, FacetId, FacetState, Snapshot, TonightItem, TonightSet } from './types.ts'
+import { nextCheck, rulesOf, type CheckReason, type Facets, type NextCheck } from './word.ts'
 
 export type RoundItem =
-  | { kind: 'introduce'; entryId: string; /** A known word, shown again because its forms start now. */ forms?: boolean }
+  | { kind: 'introduce'; entryId: string }
   | { kind: 'question'; entryId: string; facetId: FacetId; templateId: string; reason: QuestionReason; /** Already missed once in this round. */ retry?: boolean }
-export type QuestionReason = 'review_due' | 'delayed_check' | 'repair' | 'learning' | 'new' | 'practice'
+export type QuestionReason = CheckReason | 'new' | 'practice'
+type Q = Extract<RoundItem, { kind: 'question' }>
 
 /** The delayed pass must differ from the first pass; otherwise alternate with the last prompt. */
 export const nextTemplate = (facetId: FacetId, s: FacetState | undefined): string =>
   pickTemplate(facetId, s?.status === 'awaiting_delay' && s.firstPass ? s.firstPass.templateId : s?.lastTemplateId ?? null)
-
-/** Easy to hard: first recognise the word, then write it, then its forms. */
-const ORDER: FacetId[] = ['meaning', 'context', 'article', 'headword', 'plural', 'present_er', 'present_du', 'auxiliary', 'participle', 'preteritum', 'comparative', 'superlative', 'usage', 'rule_1', 'rule_2', 'rule_3', 'rule_4']
-const facetRank = (f: FacetId) => ORDER.indexOf(f)
-
-/** Everything beyond knowing the word. The article belongs to the noun, and a lesson has no word to know first. */
-const isForm = (f: FacetId): boolean => isGrammar(f) && f !== 'article' && !f.startsWith('rule_')
-
-/**
- * The checks of a word that may be asked now. A form starts once the German word itself is finished,
- * and a word starts one form a day, so nobody gets the same verb again and again.
- */
-export function openFacets(e: Entry, facets: Partial<Record<FacetId, FacetState>>, now: number): FacetId[] {
-  const day = berlinDate(now)
-  const today = (s: FacetState | undefined) => !!s && [s.lastSuccessAt, s.lastError?.at].some((t) => t != null && berlinDate(t) === day)
-  let ready = ['certified', 'review_due'].includes(displayStatus(facets.headword, now)) && !e.requiredFacetIds.some((f) => isForm(f) && today(facets[f]))
-  return e.requiredFacetIds.filter((f) => {
-    if (!isForm(f) || facets[f]) return true
-    if (!ready) return false
-    ready = false
-    return true
-  })
-}
-/** At most one form of each word in a round. The most urgent one stays. */
-function oneForm<T extends { entryId: string; facetId: FacetId }>(items: T[]): T[] {
-  const seen = new Set<string>()
-  return items.filter((i) => !isForm(i.facetId) || (!seen.has(i.entryId) && !!seen.add(i.entryId)))
-}
+const ask = (e: Entry, facetId: FacetId, facets: Facets, reason: QuestionReason): Q =>
+  ({ kind: 'question', entryId: e.id, facetId, templateId: nextTemplate(facetId, facets[facetId]), reason })
 
 /** Studied entries of opened batches, in list order. */
-function* studied(snap: Snapshot, corpus: Corpus): Generator<[Entry, Partial<Record<FacetId, FacetState>>]> {
+function* studied(snap: Snapshot, corpus: Corpus): Generator<[Entry, Facets]> {
   for (const b of corpus.manifest.batches) {
     if (!snap.user.opened.includes(b.id)) continue
     for (const id of b.entryIds) {
@@ -55,72 +29,45 @@ function* studied(snap: Snapshot, corpus: Corpus): Generator<[Entry, Partial<Rec
   }
 }
 
-/** Order by check, then word, so one answer is less likely to give away the next. */
-const spread = <T extends { facetId: FacetId }>(items: T[]): T[] =>
-  items.map((v, i) => ({ v, i })).sort((a, b) => facetRank(a.v.facetId) - facetRank(b.v.facetId) || a.i - b.i).map((x) => x.v)
-
-/** Takes the most urgent questions, about 60% words and 40% grammar. If one kind runs short, the other fills up. */
-function mix<T extends { facetId: FacetId }>(items: T[]): T[] {
-  const size = POLICY.roundQuestions
-  if (items.length <= size) return items
-  const grammar = items.filter((i) => isGrammar(i.facetId)).length
-  let g = Math.min(grammar, Math.max(Math.round(size * POLICY.grammarShare), size - (items.length - grammar)))
-  let w = size - g
-  return items.filter((i) => (isGrammar(i.facetId) ? g-- > 0 : w-- > 0))
+/** New words must not slip, so they come first. Reviews follow, the longest overdue first. */
+const URGENCY: CheckReason[] = ['delayed_check', 'repair', 'learning', 'review_due']
+function waiting(snap: Snapshot, corpus: Corpus, now: number): { e: Entry; facets: Facets; next: NextCheck }[] {
+  return [...studied(snap, corpus)].map(([e, facets]) => ({ e, facets, next: nextCheck(e, facets, now) })).filter(({ next }) => next.at <= now)
+    .sort((a, b) => URGENCY.indexOf(a.next.reason) - URGENCY.indexOf(b.next.reason) || a.next.at - b.next.at)
 }
 
+/** Known words first, one question each. Then five new ones: see them, pick the meanings, write them. */
 export function planRound(snap: Snapshot, corpus: Corpus, now: number): RoundItem[] {
-  type Q = Extract<RoundItem, { kind: 'question' }>
-  const due: Q[] = [], delayed: Q[] = [], repair: Q[] = [], learning: Q[] = []
-  for (const [e, facets] of studied(snap, corpus)) {
-    for (const facetId of openFacets(e, facets, now)) {
-      const s = facets[facetId]
-      const add = (list: Q[], reason: QuestionReason) =>
-        list.push({ kind: 'question', entryId: e.id, facetId, templateId: nextTemplate(facetId, s), reason })
-      switch (displayStatus(s, now)) {
-        case 'review_due': add(due, 'review_due'); break
-        case 'awaiting_delay': if (now >= eligibleAt(s!.firstPass!.at)) add(delayed, 'delayed_check'); break
-        case 'needs_practice': add(repair, 'repair'); break
-        case 'learning': case 'not_started': add(learning, 'learning'); break
-      }
-    }
-  }
-  const questions = spread(mix(oneForm([...spread(due), ...spread(delayed), ...spread(repair), ...spread(learning)])))
-  if (questions.length > 0 || introductionsPaused(snap, corpus, now)) {
-    // Forms are shown before they are asked for the first time.
-    const isNew = (q: Q) => isForm(q.facetId) && !snap.words.get(q.entryId)!.facets[q.facetId]
-    const cards = questions.filter(isNew).map((q): RoundItem => ({ kind: 'introduce', entryId: q.entryId, forms: true }))
-    const at = cards.length ? questions.findIndex(isNew) : 0
-    return [...questions.slice(0, at), ...cards, ...questions.slice(at)]
-  }
+  const known = waiting(snap, corpus, now)
+  const fresh = known.length > POLICY.catchUpAbove ? [] : newEntries(snap, corpus)
+  const words = fresh.filter((e) => !isLesson(e))
+  return [
+    ...known.slice(0, fresh.length > 0 ? POLICY.roundWithNew : POLICY.roundQuestions).map(({ e, facets, next }) => ask(e, next.facetId, facets, next.reason)),
+    ...fresh.map((e): RoundItem => ({ kind: 'introduce', entryId: e.id })),
+    ...words.map((e) => ask(e, 'meaning', {}, 'new')),
+    ...words.map((e) => ask(e, 'headword', {}, 'new')),
+    ...fresh.filter(isLesson).flatMap((e) => rulesOf(e).slice(0, 2).map((f) => ask(e, f, {}, 'new'))),
+  ]
+}
 
-  const waiting = (activeBatch(snap.user, corpus.manifest)?.entryIds ?? [])
-    .map((id) => corpus.entries.get(id))
-    .filter((e): e is Entry => !!e && e.publicationStatus !== 'suspended' && !snap.words.has(e.id))
-  // Five new words, plus a grammar lesson when one is next.
+/** The next five words, plus a grammar lesson when one is next. */
+function newEntries(snap: Snapshot, corpus: Corpus): Entry[] {
   let words = 0
   const fresh: Entry[] = []
-  for (const e of waiting) {
+  for (const id of activeBatch(snap.user, corpus.manifest)?.entryIds ?? []) {
+    const e = corpus.entries.get(id)
+    if (!e || e.publicationStatus === 'suspended' || snap.words.has(id)) continue
     if (!isLesson(e) && ++words > POLICY.introducePerRound) break
     fresh.push(e)
   }
-  const checks = fresh.flatMap((e) => openFacets(e, {}, now).map((facetId): Q => (
-    { kind: 'question', entryId: e.id, facetId, templateId: nextTemplate(facetId, undefined), reason: 'new' })))
-  return [...fresh.map((e): RoundItem => ({ kind: 'introduce', entryId: e.id })), ...spread(checks)]
+  return fresh
 }
 
-/** Extra practice when nothing is due. It cannot speed up a delayed check. */
-export function planOptionalPractice(snap: Snapshot, corpus: Corpus, now: number): RoundItem[] {
-  const all: (Extract<RoundItem, { kind: 'question' }> & { last: number })[] = []
-  for (const [e, facets] of studied(snap, corpus)) {
-    for (const facetId of e.requiredFacetIds) {
-      const s = facets[facetId]
-      if (displayStatus(s, now) === 'awaiting_delay') {
-        all.push({ kind: 'question', entryId: e.id, facetId, templateId: nextTemplate(facetId, s), reason: 'practice', last: s!.lastSuccessAt ?? 0 })
-      }
-    }
-  }
-  return all.sort((a, b) => a.last - b.last).slice(0, POLICY.roundQuestions).map(({ last: _, ...q }) => q)
+/** Extra practice when nothing is due: words that were right once. It cannot finish them sooner. */
+export function planOptionalPractice(snap: Snapshot, corpus: Corpus): RoundItem[] {
+  return [...studied(snap, corpus)].filter(([, f]) => f.headword?.status === 'awaiting_delay')
+    .sort(([, a], [, b]) => (a.headword!.lastSuccessAt ?? 0) - (b.headword!.lastSuccessAt ?? 0))
+    .slice(0, POLICY.roundQuestions).map(([e, facets]) => ask(e, 'headword', facets, 'practice'))
 }
 
 /** A miss comes back once in the round. After that, or after a tip, it waits for a later round, so nobody gets stuck. */
@@ -128,37 +75,20 @@ export const comesBack = (item: RoundItem, assistance: Assistance[]): boolean =>
   item.kind === 'question' && !item.retry && !assistance.includes('tip')
 
 /** Puts a missed question back after other questions, with a different prompt. */
-export function requeue(queue: RoundItem[], missed: Extract<RoundItem, { kind: 'question' }>): RoundItem[] {
+export function requeue(queue: RoundItem[], missed: Q): RoundItem[] {
   const retry: RoundItem = { ...missed, retry: true, reason: 'repair', templateId: pickTemplate(missed.facetId, missed.templateId) }
   const at = Math.min(POLICY.retryGap, queue.length)
   return [...queue.slice(0, at), retry, ...queue.slice(at)]
 }
 
-/** Earliest time a waiting check opens, or null. */
+/** Earliest time a question opens, or null. */
 export function nextCheckpoint(snap: Snapshot, corpus: Corpus, now: number): number | null {
-  let best: number | null = null
-  for (const [e, facets] of studied(snap, corpus)) {
-    for (const f of e.requiredFacetIds) {
-      const s = facets[f]
-      if (s?.status !== 'awaiting_delay' || !s.firstPass) continue
-      const at = eligibleAt(s.firstPass.at)
-      if (at > now && (best === null || at < best)) best = at
-    }
-  }
-  return best
+  const later = [...studied(snap, corpus)].map(([e, f]) => nextCheck(e, f, now).at).filter((at) => at > now)
+  return later.length > 0 ? later.reduce((a, b) => Math.min(a, b)) : null
 }
 
-export function countOutstanding(snap: Snapshot, corpus: Corpus, now: number): number {
-  let n = 0
-  for (const [e, facets] of studied(snap, corpus)) {
-    for (const f of e.requiredFacetIds) {
-      const s = facets[f]
-      const d = displayStatus(s, now)
-      if (d === 'review_due' || d === 'needs_practice' || (d === 'awaiting_delay' && now >= eligibleAt(s!.firstPass!.at))) n++
-    }
-  }
-  return n
-}
+/** Words with a question open now. */
+export const countOutstanding = (snap: Snapshot, corpus: Corpus, now: number): number => waiting(snap, corpus, now).length
 
 const MORPHOLOGY = new Set<FacetId>(['article', 'plural', 'present_du', 'present_er', 'participle', 'auxiliary', 'preteritum', 'comparative', 'superlative'])
 
@@ -187,17 +117,16 @@ export function planTonight(
     if (f) add(e.id, e.requiredFacetIds.filter((x) => f.has(x)), 'missed_today')
   }
   for (const [e, facets] of known) {
-    add(e.id, e.requiredFacetIds.filter((f) => MORPHOLOGY.has(f) && (facets[f]?.errorCount ?? 0) >= 2 && facets[f]?.status !== 'certified'), 'repeated_form_error')
+    add(e.id, e.requiredFacetIds.filter((f) => MORPHOLOGY.has(f) && (facets[f]?.errorCount ?? 0) >= 2 && facets[f]?.status === 'needs_practice'), 'repeated_form_error')
   }
-  for (const [e, facets] of known) {
-    add(e.id, e.requiredFacetIds.filter((f) => ['review_due', 'needs_practice'].includes(displayStatus(facets[f], now))), 'review_due')
-  }
-  for (const [e, facets] of known) {
-    if (berlinDate(snap.words.get(e.id)!.introducedAt) === today) add(e.id, openFacets(e, facets, now), 'new_today')
+  for (const { e, next } of waiting(snap, corpus, now)) add(e.id, [next.facetId], 'review_due')
+  const main = (e: Entry): FacetId[] => isLesson(e) ? rulesOf(e).slice(0, 2) : ['headword']
+  for (const [e] of known) {
+    if (berlinDate(snap.words.get(e.id)!.introducedAt) === today) add(e.id, main(e), 'new_today')
   }
   if (todays.length === 0) {
     const oldest = [...known].sort(([a], [b]) => snap.words.get(a.id)!.introducedAt - snap.words.get(b.id)!.introducedAt)
-    for (const [e, facets] of oldest) add(e.id, openFacets(e, facets, now), 'older_word')
+    for (const [e] of oldest) add(e.id, main(e), 'older_word')
   }
   return { dateKey: today, version, createdAt: now, items, hadMainSession: todays.length > 0 }
 }

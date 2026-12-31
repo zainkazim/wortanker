@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
-import { answer, begin, DAY1, draft, finishRound, later, small, useSmallList, passCards, playDay, toTyped } from './helpers.ts'
+import { answer, begin, DAY1, draft, finishRound, later, small, useSmallList, passCards, toTyped } from './helpers.ts'
 
-test('AC03–AC10, AC29, FR-214: words, then their forms, each on two days, open exactly one batch, then the last one', async ({ page }) => {
+test('AC03–AC10, AC29, FR-217, FR-219: written on two days, the words open the next stage; reviews never close it', async ({ page }) => {
   await useSmallList(page)
   await page.clock.setFixedTime(DAY1)
   await begin(page)
@@ -9,10 +9,10 @@ test('AC03–AC10, AC29, FR-214: words, then their forms, each on two days, open
   await finishRound(page)
   await page.getByRole('button', { name: 'End session' }).click()
   await expect(page.getByText('You are done for now.')).toBeVisible()
-  await expect(page.getByText('Your next questions open Wed 30 Dec, 06:00.')).toBeVisible()
+  await expect(page.getByText('Your next words open Wed 30 Dec, 06:00.')).toBeVisible()
 
   await page.goto('/journey')
-  await expect(page.getByText('2 words and lessons to go.')).toBeVisible()
+  await expect(page.getByText('2 still to finish.')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Open the next stage' })).toBeDisabled()
 
   // Next day, but under 20 hours after the first pass: still nothing.
@@ -21,30 +21,22 @@ test('AC03–AC10, AC29, FR-214: words, then their forms, each on two days, open
   await expect(page.getByText('You are done for now.')).toBeVisible()
 
   await page.clock.setFixedTime(later(24))
-  await playDay(page)
-  // The words are finished, but the plural of Tür has only been right once.
-  await page.goto('/journey')
-  await expect(page.getByText('1 word or lesson to go.')).toBeVisible()
-  await expect(page.getByRole('button', { name: 'Open the next stage' })).toBeDisabled()
-  await page.clock.setFixedTime(later(48))
-  await playDay(page)
+  await page.goto('/today')
+  await page.getByRole('button', { name: 'Practise 2 words' }).click()
+  expect(await finishRound(page)).toBe(2)
+  await expect(page.getByRole('heading', { name: '✓ Finished' })).toBeVisible()
   await page.goto('/journey')
   await page.getByRole('button', { name: 'Open the next stage' }).click()
   await expect(page.getByText('Stage 2 is open.')).toBeVisible()
-  await expect(page.getByText('1 word or lesson to go.')).toBeVisible()
 
-  // Batch 2 goes the same way; by then batch 1 reviews are due and block it.
   await page.goto('/today')
   await page.getByRole('button', { name: 'Learn 1 new word' }).click()
   await finishRound(page)
-  await page.clock.setFixedTime(later(48 + 73))
-  await page.goto('/journey')
-  await expect(page.getByText('Earlier word Tür')).toBeVisible()
+  // Days later the first words are due. They come up, but hold nothing back.
+  await page.clock.setFixedTime(later(24 + 5 * 24))
   await page.goto('/today')
-  await expect(page.getByText('New words wait until you have reviewed the older ones.')).toBeVisible()
-  await playDay(page)
-  await page.clock.setFixedTime(later(48 + 73 + 24))
-  await playDay(page)
+  await page.getByRole('button', { name: 'Practise 3 words' }).click()
+  await finishRound(page)
   await page.goto('/journey')
   await expect(page.getByRole('heading', { name: 'You finished every stage' })).toBeVisible()
   await expect(page.getByText('This is not an exam result')).toBeVisible()
@@ -134,7 +126,7 @@ test('AC19, AC22: export downloads; delete needs typing and clears everything', 
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Save a backup' }).click()
   expect((await download).suggestedFilename()).toMatch(/^wortanker-export-.*\.json$/)
-  await expect(page.getByText('Exported 7 confirmed answers.')).toBeVisible()
+  await expect(page.getByText('Exported 4 confirmed answers.')).toBeVisible()
   await page.getByRole('button', { name: 'Delete all my data' }).click()
   await expect(page.getByRole('button', { name: 'Delete', exact: true })).toBeDisabled()
   await page.getByLabel('Type DELETE to confirm').fill('DELETE')
@@ -166,8 +158,6 @@ test('FR-101, FR-102, FR-103: a new learner reads the plan, starts at B1, sees t
   await page.getByRole('button', { name: 'Move to B2' }).click()
   await expect(page.getByText('You are now on B2.')).toBeVisible()
   await expect(page.getByText('B2 · Stage 1', { exact: true })).toBeVisible()
-  // The five B1 words already started are still owed.
-  await expect(page.getByText(/^Earlier word/).first()).toBeVisible()
   await expect(page.getByRole('button', { name: 'Go back to B1' })).toBeVisible()
 })
 

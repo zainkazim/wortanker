@@ -2,13 +2,13 @@ import { Link } from 'react-router'
 import { useApp } from '../app/context.tsx'
 import { Page } from '../ui/components.tsx'
 import { STATUS } from '../ui/labels.ts'
-import { Balance, PlanSteps, WhyUse } from '../ui/plan.tsx'
+import { PlanSteps, WhyUse } from '../ui/plan.tsx'
 
 const MEANING = [
-  ['learning', 'You have started this, but not yet answered it right.'],
-  ['awaiting_delay', 'You were right once. The app asks again after 20 hours or more.'],
+  ['learning', 'You have seen this word, but not yet written it right.'],
+  ['awaiting_delay', 'You were right once. The app asks once more the next day.'],
   ['certified', 'You were right on two different days.'],
-  ['review_due', 'You finished this before. It is time to check that you still know it.'],
+  ['review_due', 'You finished this word. One short question checks that you still know it.'],
   ['needs_practice', 'Your last answer was wrong. It comes back in your next round.'],
 ] as const
 
@@ -18,7 +18,7 @@ export function Guide() {
     <Page title="How it works">
       <section className="card"><h2>Your plan</h2><PlanSteps /></section>
       <section className="card"><h2>Why use it</h2><WhyUse /></section>
-      <section className="card"><h2>Words and grammar</h2><Balance /></section>
+      <section className="card"><h2>Where is the grammar?</h2><p>Inside the words. You learn a noun with its article, and every card shows the forms. The reviews ask for one form at a time. Each stage also has 5 short lessons.</p></section>
       <section className="card">
         <h2>Levels</h2>
         <div className="scroll" tabIndex={0} role="region" aria-label="Levels">

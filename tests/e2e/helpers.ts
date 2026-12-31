@@ -80,19 +80,6 @@ export async function finishRound(page: Page) {
   throw new Error('round did not end')
 }
 
-/** Plays every round that is open now, apart from new words. */
-export async function playDay(page: Page) {
-  await page.goto('/today')
-  const next = page.getByRole('button', { name: /^Practise/ })
-  await next.or(page.getByText('You are done for now.')).or(page.getByText('You finished this stage.')).or(page.getByRole('button', { name: /^Learn/ })).first().waitFor()
-  while (await next.isVisible()) {
-    await next.click()
-    await finishRound(page)
-    await page.getByRole('button', { name: 'End session' }).click()
-    await page.getByRole('heading', { name: 'Today' }).waitFor()
-  }
-}
-
 /** Answers the easy questions until one has to be typed. */
 export async function toTyped(page: Page) {
   await passCards(page)

@@ -11,9 +11,9 @@ export const LEVEL_TEXT = {
 export function WhyUse() {
   return (
     <ul className="ticks">
-      <li><strong>You type the German yourself.</strong> No guessing from a list.</li>
-      <li><strong>Right on two different days.</strong> Only then is a word finished.</li>
-      <li><strong>Old words come back.</strong> After 3, 7, 14 and 30 days.</li>
+      <li><strong>10 new words a day.</strong> A few minutes. A stage of 100 words takes about 10 days.</li>
+      <li><strong>You write them yourself.</strong> Right on two days, and the word is finished.</li>
+      <li><strong>One short question later.</strong> Old words come back rarely, and never hold you up.</li>
     </ul>
   )
 }
@@ -21,23 +21,12 @@ export function WhyUse() {
 export function PlanSteps() {
   return (
     <ol className="steps">
-      <li><strong>Meet 5 new words.</strong> You see the meaning and a sentence, then a few short questions.</li>
-      <li><strong>Answer questions about them.</strong> Stuck? The tip shows the answer. Wrong answers come back.</li>
-      <li><strong>Come back the next day.</strong> At least 20 hours later you get the same words with different questions. Right again means finished.</li>
-      <li><strong>Then learn its forms.</strong> Plurals and verb forms start when you know the word, one form a day.</li>
-      <li><strong>Learn the grammar on the way.</strong> Five short lessons are part of every 100 words.</li>
-      <li><strong>Open the next stage.</strong> It opens when all 100 words and 5 lessons are finished.</li>
+      <li><strong>See 5 new words.</strong> Meaning, article, forms and a sentence, all on one card.</li>
+      <li><strong>Pick the meaning, then write the word.</strong> Nouns with der, die or das. Stuck? The tip shows the answer.</li>
+      <li><strong>Write it once more the next day.</strong> Right again means finished.</li>
+      <li><strong>Later, one question at a time.</strong> After about 4, 14, 45 and 120 days. It takes turns: a form such as the plural or the Perfekt, then the word again.</li>
+      <li><strong>Move on.</strong> The next stage opens when you have seen all the words and lessons here and finished 80% of them. The rest keeps coming back.</li>
     </ol>
-  )
-}
-
-/** The share of questions in every stage; a test keeps the content near it. */
-export function Balance() {
-  return (
-    <div className="balance">
-      <div aria-hidden="true"><span style={{ flex: 60 }}>60%</span><span style={{ flex: 40 }}>40%</span></div>
-      <p className="small">About 60% of the questions are about words (German, meaning, use in a sentence). About 40% are grammar (articles, plurals, verb forms and the lessons).</p>
-    </div>
   )
 }
 

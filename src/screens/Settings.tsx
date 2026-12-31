@@ -53,8 +53,6 @@ export function Settings() {
       </section>
       <section className="card">
         <h2>Study</h2>
-        <label>Daily target in minutes
-          <select value={s.sessionMinutes} onChange={(e) => void save({ sessionMinutes: Number(e.target.value) })}>{[15, 30, 45, 60, 90].map((m) => <option key={m}>{m}</option>)}</select></label>
         <label className="check"><input type="checkbox" checked={s.sound} onChange={(e) => void save({ sound: e.target.checked })} /> Show listen buttons</label>
         <label className="check"><input type="checkbox" checked={s.reduceMotion} onChange={(e) => void save({ reduceMotion: e.target.checked })} /> Reduce motion</label>
         <p className="muted small">Days follow Berlin time. Reminders are off and not available in this version.</p>

@@ -3,16 +3,16 @@ import { expect, it } from 'vitest'
 import { countProgress, dayStreak, sittingResult, wordStatus } from '../../src/engine/progress.ts'
 import { bigCorpus, facet, H, snapshotOf, T0 } from './fixtures.ts'
 
-it('counts are separate views and word status follows the weakest check', () => {
+it('counts are separate views and word status follows the German word', () => {
   const corpus = bigCorpus()
   const es = [...corpus.entries.values()].slice(0, 4)
   const snap = snapshotOf(es)
-  snap.words.get('de-a0')!.facets.plural = facet({ dueAt: T0 })
-  snap.words.get('de-a1')!.facets.meaning = facet({ status: 'needs_practice', dueAt: null })
-  snap.words.get('de-a2')!.facets.headword = facet({ status: 'awaiting_delay', dueAt: null })
-  const c = countProgress(snap, corpus, T0)
-  expect(c).toMatchObject({ published: 103, introduced: 4, recognised: 3, recalled: 4, certifiedCurrent: 1, needAttention: 2 })
-  expect(c.facets.plural).toEqual({ review_due: 1, certified: 3 })
+  snap.words.get('de-a0')!.facets.headword = facet({ lastSuccessAt: T0 - 20 * 24 * H })
+  snap.words.get('de-a0')!.facets.plural = facet({ lastSuccessAt: T0 - 20 * 24 * H })
+  snap.words.get('de-a1')!.facets.headword = facet({ status: 'needs_practice', dueAt: null, certifiedAt: null })
+  snap.words.get('de-a2')!.facets.headword = facet({ status: 'awaiting_delay', dueAt: null, certifiedAt: null })
+  snap.words.get('de-a3')!.facets.article = facet({ status: 'needs_practice', dueAt: null })
+  expect(countProgress(snap, corpus, T0)).toMatchObject({ published: 103, introduced: 4, recognised: 4, recalled: 3, certifiedCurrent: 2, needAttention: 2 })
   expect(es.map((e) => wordStatus(e, snap.words.get(e.id), T0))).toEqual(['review_due', 'needs_practice', 'awaiting_delay', 'certified'])
   expect(wordStatus(es[0]!, undefined, T0)).toBe('not_introduced')
 })
@@ -32,8 +32,8 @@ it('FR-216: days in a row stop at a gap, and today may still be open', () => {
 it('FR-216: a sitting names the words it finished and the words it met', () => {
   const corpus = bigCorpus()
   const snap = snapshotOf([...corpus.entries.values()].slice(0, 3))
-  snap.words.get('de-a0')!.facets.plural = facet({ certifiedAt: T0 })
+  snap.words.get('de-a0')!.facets.headword = facet({ certifiedAt: T0 })
   snap.words.get('de-a1')!.introducedAt = T0
-  const r = sittingResult(snap, corpus, T0 - H, T0)
+  const r = sittingResult(snap, corpus, T0 - H)
   expect([r.finished.map((e) => e.id), r.met.map((e) => e.id)]).toEqual([['de-a0'], ['de-a1']])
 })

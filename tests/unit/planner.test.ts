@@ -1,66 +1,83 @@
 import { describe, expect, it } from 'vitest'
 import { comesBack, countOutstanding, nextCheckpoint, planOptionalPractice, planRound, planTonight, requeue, type RoundItem } from '../../src/engine/planner.ts'
+import { getGateState } from '../../src/engine/gate.ts'
 import { eligibleAt } from '../../src/engine/time.ts'
-import { attempt, bigCorpus, facet, H, snapshotOf, T0 } from './fixtures.ts'
+import { attempt, bigCorpus, corpusOf, facet, H, noun, snapshotOf, T0 } from './fixtures.ts'
 
 const corpus = bigCorpus()
 const b1 = [...corpus.entries.values()].filter((e) => e.batchId === 1)
 const questions = (r: RoundItem[]) => r.filter((x) => x.kind === 'question')
-const waiting = (at: number) => facet({ status: 'awaiting_delay', certifiedAt: null, dueAt: null, firstPass: { at, sessionId: 's0', templateId: 'article.choice' } })
+const waiting = (at: number, templateId: string) => facet({ status: 'awaiting_delay', certifiedAt: null, dueAt: null, firstPass: { at, sessionId: 's0', templateId } })
 
 describe('today', () => {
-  it('FR-214: starts with five new words, easy questions first, and no forms yet', () => {
-    const r = planRound(snapshotOf([]), corpus, T0)
-    expect(r.filter((x) => x.kind === 'introduce')).toHaveLength(5)
-    expect(questions(r).map((q) => q.facetId)).toEqual(['meaning', 'article', 'headword'].flatMap((f) => Array(5).fill(f)))
+  const kinds = (r: RoundItem[]) => r.map((x) => (x.kind === 'question' ? x.facetId : x.kind))
+  const DAY = 24 * H
+  /** Known words that need nothing now, so a round shows only what the test sets up. */
+  const quiet = () => snapshotOf(b1)
+  const age = (days: number) => facet({ certifiedAt: T0 - days * DAY, lastSuccessAt: T0 - days * DAY, dueAt: T0 - days * DAY + 4 * DAY })
+
+  it('FR-217: five new words: cards, then the meanings, then writing them. Ten questions', () => {
+    expect(kinds(planRound(snapshotOf([]), corpus, T0))).toEqual([...Array(5).fill('introduce'), ...Array(5).fill('meaning'), ...Array(5).fill('headword')])
   })
-  it('FR-214: forms start when the word is finished: shown first, one a day, and one per round', () => {
-    const v = b1[50]!
-    const snap = snapshotOf([v])
-    const w = snap.words.get(v.id)!
-    const forms = ['present_du', 'present_er', 'participle', 'auxiliary'] as const
-    for (const f of forms) delete w.facets[f]
-    w.facets.headword = waiting(T0 - H)
-    expect(planRound(snap, corpus, T0).filter((i) => i.entryId === v.id)).toEqual([])
-    w.facets.headword = facet()
-    expect(planRound(snap, corpus, T0)).toMatchObject([{ kind: 'introduce', entryId: v.id, forms: true }, { kind: 'question', facetId: 'present_du', reason: 'learning' }])
-    w.facets.present_du = facet({ status: 'awaiting_delay', dueAt: null, certifiedAt: null, firstPass: { at: T0, sessionId: 's', templateId: 't' }, lastSuccessAt: T0 })
-    expect(planRound(snap, corpus, T0 + H).filter((i) => i.entryId === v.id)).toEqual([])
-    const next = planRound(snap, corpus, T0 + 24 * H)
-    expect(questions(next).filter((q) => q.entryId === v.id && q.facetId !== 'headword' && q.facetId !== 'meaning')).toHaveLength(1)
-    for (const f of forms) w.facets[f] = facet({ dueAt: T0 - 1 })
-    expect(questions(planRound(snap, corpus, T0))).toHaveLength(1)
+  it('FR-217: a word has one open question at a time, whatever forms it has', () => {
+    const snap = quiet()
+    for (const w of snap.words.values()) for (const f of Object.values(w.facets)) { f.dueAt = T0 - 90 * DAY; f.lastSuccessAt = T0 - 400 * DAY; f.certifiedAt = T0 - 400 * DAY }
+    const r = questions(planRound(snap, corpus, T0))
+    expect(r).toHaveLength(15)
+    expect(new Set(r.map((q) => q.entryId)).size).toBe(15)
+    expect(countOutstanding(snap, corpus, T0)).toBe(100)
   })
-  it('puts due reviews before anything new, and uses a different prompt for the delayed check', () => {
-    const snap = snapshotOf(b1.slice(0, 10))
-    snap.words.get('de-a1')!.facets.plural = facet({ dueAt: T0 })
-    snap.words.get('de-a2')!.facets.article = waiting(T0 - 30 * H)
+  it('FR-217: reviews take turns: a form, then the word, then the next form', () => {
+    const snap = snapshotOf([b1[50]!])
+    const v = snap.words.get('de-a50')!
+    v.facets = { meaning: facet(), headword: age(4) }
+    const plan = (at: number) => questions(planRound(snap, corpus, at)).filter((q) => q.entryId === 'de-a50').map((q) => q.facetId)
+    expect(plan(T0 - 1)).toEqual([])
+    expect(plan(T0)).toEqual(['participle'])
+    v.facets.participle = facet({ status: 'awaiting_delay', certifiedAt: null, dueAt: null, lastSuccessAt: T0, firstPass: { at: T0, sessionId: 's', templateId: 't' } })
+    expect([plan(T0 + 14 * DAY - 1), plan(T0 + 14 * DAY)]).toEqual([[], ['headword']])
+    v.facets.headword = { ...v.facets.headword!, reviewStep: 1, lastSuccessAt: T0 + 14 * DAY }
+    expect([plan(T0 + 58 * DAY), plan(T0 + 59 * DAY)]).toEqual([[], ['present_er']])
+  })
+  it('FR-217: a missed form waits until tomorrow, and the word stays finished', () => {
+    const snap = quiet()
+    snap.words.get('de-a3')!.facets = { meaning: facet(), headword: age(5), plural: facet({ status: 'needs_practice', dueAt: null, certifiedAt: null, lastSuccessAt: null, lastError: { at: T0, answer: 'x', kind: 'wrong' } }) }
+    expect(planRound(snap, corpus, T0 + H)).toEqual([])
+    expect(planRound(snap, corpus, T0 + DAY)).toMatchObject([{ entryId: 'de-a3', facetId: 'plural' }])
+  })
+  it('FR-217: known words come before new ones, and never keep them away', () => {
+    const snap = snapshotOf(b1.slice(0, 20))
+    for (let i = 0; i < 20; i++) snap.words.get(`de-a${i}`)!.facets.headword = waiting(T0 - 30 * H, 'headword.from-english')
     const r = planRound(snap, corpus, T0)
-    expect(r).toMatchObject([
-      { kind: 'question', entryId: 'de-a2', reason: 'delayed_check', templateId: 'article.typed' },
-      { kind: 'question', entryId: 'de-a1', reason: 'review_due' },
-    ])
-    expect(countOutstanding(snap, corpus, T0)).toBe(2)
+    expect(r.slice(0, 10).every((q) => q.kind === 'question' && q.reason === 'delayed_check' && q.templateId === 'headword.from-meaning')).toBe(true)
+    expect(r.filter((x) => x.kind === 'introduce')).toHaveLength(5)
+  })
+  it('FR-217: after a long break the first rounds are reviews only', () => {
+    const snap = snapshotOf(b1.slice(0, 40))
+    for (const w of snap.words.values()) w.facets.headword = waiting(T0 - 30 * H, 'headword.from-english')
+    expect(kinds(planRound(snap, corpus, T0))).toEqual(Array(15).fill('headword'))
+  })
+  it('FR-217: a lesson asks two rules a day', () => {
+    const lesson = noun('grammar-x', 1, 1, { partOfSpeech: 'grammar', requiredFacetIds: ['rule_1', 'rule_2', 'rule_3', 'rule_4'] })
+    const c = corpusOf([[lesson]])
+    expect(kinds(planRound(snapshotOf([]), c, T0))).toEqual(['introduce', 'rule_1', 'rule_2'])
+    const snap = snapshotOf([lesson])
+    const ok = (at: number) => facet({ status: 'awaiting_delay', certifiedAt: null, dueAt: null, lastSuccessAt: at, firstPass: { at, sessionId: 's', templateId: 't' } })
+    snap.words.get('grammar-x')!.facets = { rule_1: ok(T0), rule_2: ok(T0) }
+    expect(planRound(snap, c, T0 + H)).toEqual([])
+    expect(kinds(planRound(snap, c, T0 + DAY))).toEqual(['rule_3'])
+    snap.words.get('grammar-x')!.facets = { rule_1: ok(T0), rule_2: ok(T0), rule_3: ok(T0), rule_4: ok(T0) }
+    expect(getGateState(snap, c, 0).kind).toBe('waiting_for_content') // finished
   })
   it('demands nothing when everything waits, and says when to return', () => {
-    const snap = snapshotOf(b1)
-    snap.words.get('de-a2')!.facets.article = waiting(T0 - H)
+    const snap = quiet()
+    snap.words.get('de-a2')!.facets.headword = waiting(T0 - H, 'headword.from-english')
     expect(planRound(snap, corpus, T0)).toEqual([])
     expect(nextCheckpoint(snap, corpus, T0)).toBe(eligibleAt(T0 - H))
-    expect(planOptionalPractice(snap, corpus, T0)).toHaveLength(1)
+    expect(planOptionalPractice(snap, corpus)).toHaveLength(1)
   })
   it('AC11: never plans words from a locked batch', () => {
     expect(planRound(snapshotOf(b1), corpus, T0)).toEqual([])
-  })
-  it('FR-105: a full round is 60% word questions and 40% grammar; one kind fills in when the other is short', () => {
-    const snap = snapshotOf(b1.slice(0, 40))
-    for (const w of snap.words.values()) for (const f of Object.values(w.facets)) f.dueAt = T0 - 1
-    const grammar = (r: RoundItem[]) => questions(r).filter((q) => !['headword', 'meaning', 'context'].includes(q.facetId)).length
-    const r = planRound(snap, corpus, T0)
-    expect([questions(r).length, grammar(r)]).toEqual([15, 6])
-    for (const w of snap.words.values()) { w.facets.headword!.dueAt = T0 + H; w.facets.meaning!.dueAt = T0 + H }
-    const only = planRound(snap, corpus, T0)
-    expect([questions(only).length, grammar(only)]).toEqual([15, 15])
   })
   it('retries a miss after other questions with another prompt', () => {
     const q = questions(planRound(snapshotOf([]), corpus, T0))
@@ -79,7 +96,7 @@ describe('AC25: tonight', () => {
   it('orders misses, form errors, due, new; caps at 12; gives reasons', () => {
     const snap = snapshotOf(b1.slice(0, 40))
     for (let i = 0; i < 20; i++) snap.words.get(`de-a${i}`)!.introducedAt = T0
-    snap.words.get('de-a30')!.facets.meaning = facet({ dueAt: T0 - 1 })
+    snap.words.get('de-a30')!.facets.headword = facet({ status: 'needs_practice', dueAt: null, certifiedAt: null })
     snap.words.get('de-a31')!.facets.plural = facet({ status: 'needs_practice', errorCount: 2, dueAt: null })
     const attempts = [{ ...attempt({ entryId: 'de-a35', outcome: 'wrong' }), confirmedAt: T0 }]
     const set = planTonight(snap, corpus, attempts, T0 + H, 1)

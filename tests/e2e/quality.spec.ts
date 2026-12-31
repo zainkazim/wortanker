@@ -106,5 +106,6 @@ test('AC25: the timer runs on study screens and stops when idle', async ({ page 
   await page.getByText('New word', { exact: true }).waitFor()
   await page.clock.runFor(5 * 60_000) // no input: only the first 90 s count
   await page.getByRole('button', { name: 'Pause' }).click()
-  await expect(page.getByText('1 of 45 minutes today')).toBeVisible()
+  await page.goto('/progress')
+  await expect(page.getByText(/: 1 min, /)).toBeVisible()
 })

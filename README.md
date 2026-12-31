@@ -1,6 +1,6 @@
 # Wortanker
 
-German words that stay. You type each word yourself, and it is finished only when you get it right on **two different days**.
+German words that stay: 10 new words a day, a few minutes each day.
 
 **Open it:** https://zainkazim.github.io/wortanker/ · **Guide:** [install and use, 2 pages](docs/how-to-use.pdf)
 
@@ -16,14 +16,14 @@ Without the Share menu: tap **Download the icon** on the first page, open the fi
 
 ```mermaid
 flowchart LR
-  A[5 new words] --> B[Answer questions]
-  B -- wrong --> B
-  B -- right --> C[Wait 20 hours]
-  C --> D[Right again]
+  A[See 5 new words] --> B[Pick the meaning]
+  B --> C[Write it with der, die, das]
+  C --> D[Next day: write it again]
   D --> E[Finished]
-  E --> F[Then its forms, one a day]
-  E -- after 3, 7, 14, 30 days --> D
+  E --> F[Later: one short question, a form or the word]
 ```
+
+A stage of 100 words takes about 10 days. Old words come back rarely and never hold you up.
 
 | Level | Words | Ready |
 |---|---|---|
@@ -36,11 +36,7 @@ Each stage has 100 words and 5 grammar lessons. This is a draft: word forms are 
 
 ## Why it exists
 
-- **Tapping is not knowing.** Many apps let you pick the right answer. Here you mostly have to remember it.
-- **One right answer can be luck.** So a second day is needed.
-- **You must come back on the right day.** A PC is often off and a phone is not, so the app moved to the phone.
-
-The full story, with what is still unknown: [why.md](specs/003-iphone-app/why.md).
+Tapping the right answer is not knowing the word. Here you write it, on two different days. [The full story](specs/003-iphone-app/why.md)
 
 ## How it is built
 

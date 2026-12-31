@@ -31,11 +31,11 @@ describe('first and delayed pass', () => {
     expect(berlinDate(at)).toBe(berlinDate(early))
     expect(reduceFacet(s, second(), at).status).toBe('awaiting_delay')
   })
-  it('AC05: other session, date, 20 h, new prompt, unassisted -> certified and due in 3 days', () => {
+  it('AC05: other session, date, 20 h, new prompt, unassisted -> certified and due in 4 days', () => {
     const at = T0 + 24 * H
     const s = reduceFacet(first(), second(), at)
     expect(s.status).toBe('certified')
-    expect(s.dueAt).toBe(at + 3 * DAY)
+    expect(s.dueAt).toBe(at + 4 * DAY)
   })
   it.each([
     ['same session', { sessionId: 's1' }],
@@ -71,7 +71,7 @@ describe('first and delayed pass', () => {
 })
 
 describe('reviews', () => {
-  it('advances 3, 7, 14, 30, 30, 30 days', () => {
+  it('advances 4, 14, 45, 120, 180, 180 days', () => {
     let s = reduceFacet(first(), second(), T0 + 24 * H)
     let at = T0 + 24 * H
     const gaps: number[] = []
@@ -82,7 +82,7 @@ describe('reviews', () => {
       expect(displayStatus(s, at)).toBe('review_due')
       s = reduceFacet(s, attempt({ sessionId: `r${i}` }), at)
     }
-    expect(gaps).toEqual([3, 7, 14, 30, 30, 30])
+    expect(gaps).toEqual([4, 14, 45, 120, 180, 180])
   })
   it('early practice does not move the due date; a failed due review resets', () => {
     const s = reduceFacet(first(), second(), T0 + 24 * H)

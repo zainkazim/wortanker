@@ -3,11 +3,12 @@ import { assertFails, assertSucceeds, initializeTestEnvironment, type RulesTestE
 import { deleteDoc, disableNetwork, doc, getDoc, serverTimestamp, setDoc, updateDoc, type Firestore } from 'firebase/firestore'
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest'
 import { FirestoreStore } from '../../src/data/firestoreStore.ts'
-import type { FacetState } from '../../src/engine/types.ts'
-import { attempt, corpusOf, facet, H, noun, V } from '../unit/fixtures.ts'
+import type { AttemptEvent, FacetState } from '../../src/engine/types.ts'
+import { attempt as anyAttempt, corpusOf, facet, H, noun, V } from '../unit/fixtures.ts'
 
 let env: RulesTestEnvironment
-const corpus = corpusOf([[noun('de-a0', 1, 1, { requiredFacetIds: ['article'] })], [noun('de-b0', 2, 2)]])
+const attempt = (over: Partial<AttemptEvent> = {}) => anyAttempt({ facetId: 'headword', templateId: 'headword.from-english', answer: 'die Entscheidung', ...over })
+const corpus = corpusOf([[noun('de-a0', 1, 1, { requiredFacetIds: ['headword'] })], [noun('de-b0', 2, 2)]])
 const dbFor = (uid: string) => env.authenticatedContext(uid).firestore() as unknown as Firestore
 const storeFor = (uid = 'owner') => new FirestoreStore(dbFor(uid), uid)
 
@@ -23,10 +24,10 @@ const begin = async (s: FirestoreStore) => { await s.load(corpus); await s.setLe
 /** Writes a check state directly, to stand in for earlier days. */
 const seed = (state: Partial<FacetState>) => env.withSecurityRulesDisabled((c) =>
   setDoc(doc(c.firestore() as unknown as Firestore, 'users/owner/words/de-a0'), {
-    entryId: 'de-a0', batchId: 1, introducedAt: 1, revision: 1, facets: { article: facet(state) }, lastChange: { kind: 'attempt', facetId: 'article', eventId: 'x' },
+    entryId: 'de-a0', batchId: 1, introducedAt: 1, revision: 1, facets: { headword: facet(state) }, lastChange: { kind: 'attempt', facetId: 'headword', eventId: 'x' },
   }))
 const waiting = (hoursAgo: number) => ({
-  status: 'awaiting_delay' as const, certifiedAt: null, dueAt: null, firstPass: { at: Date.now() - hoursAgo * H, sessionId: 's0', templateId: 'article.typed' },
+  status: 'awaiting_delay' as const, certifiedAt: null, dueAt: null, firstPass: { at: Date.now() - hoursAgo * H, sessionId: 's0', templateId: 'headword.from-meaning' },
 })
 
 describe('AC18: access', () => {
@@ -81,24 +82,24 @@ describe('transactions', () => {
     await Promise.all(es.map((e, i) => (i % 2 ? a : b).commitAttempt(e)))
     const snap = await a.load(corpus)
     expect(snap.user.gateRevision).toBe(7)
-    expect(snap.words.get('de-a0')).toMatchObject({ revision: 6, facets: { article: { errorCount: 6 } } })
+    expect(snap.words.get('de-a0')).toMatchObject({ revision: 6, facets: { headword: { errorCount: 6 } } })
   })
   it('certifies after the delay; the server refuses it earlier even if the client is wrong', async () => {
     const s = storeFor(); await begin(s)
     await seed(waiting(48))
-    expect((await s.commitAttempt(attempt())).word.facets.article!.status).toBe('certified')
+    expect((await s.commitAttempt(attempt())).word.facets.headword!.status).toBe('certified')
     await seed(waiting(2))
-    expect((await s.commitAttempt(attempt())).word.facets.article!.status).toBe('awaiting_delay')
+    expect((await s.commitAttempt(attempt())).word.facets.headword!.status).toBe('awaiting_delay')
     const e = attempt()
-    const forged = { entryId: 'de-a0', batchId: 1, introducedAt: 1, revision: 3, facets: { article: facet() }, lastChange: { kind: 'attempt', facetId: 'article', eventId: e.eventId } }
+    const forged = { entryId: 'de-a0', batchId: 1, introducedAt: 1, revision: 3, facets: { headword: facet() }, lastChange: { kind: 'attempt', facetId: 'headword', eventId: e.eventId } }
     await assertFails(setDoc(doc(dbFor('owner'), 'users/owner/words/de-a0'), forged))
   })
-  it('AC10/AC17: two devices at the gate open one batch; a failed review stops it', async () => {
+  it('AC10/AC17: two devices at the gate open one batch; an unlearned word stops it', async () => {
     const [a, b] = [storeFor(), storeFor()]
     await begin(a); await b.load(corpus)
-    await seed({ dueAt: Date.now() - H })
-    expect(await a.confirmGate(corpus, 0)).toMatchObject({ ok: false, blockers: [{ status: 'review_due' }] })
-    await seed({ dueAt: Date.now() + 48 * H })
+    await seed(waiting(48))
+    expect(await a.confirmGate(corpus, 0)).toMatchObject({ ok: false, blockers: [{ type: 'not_learned', count: 1 }] })
+    await seed({ dueAt: Date.now() - H }) // a review that waits does not
     const r = await Promise.all([a.confirmGate(corpus, 0), b.confirmGate(corpus, 0)])
     expect(r.filter((x) => x.ok)).toHaveLength(1)
     expect((await a.load(corpus)).user.opened).toEqual([1, 2])
@@ -122,9 +123,9 @@ describe('own data', () => {
     await s.saveSession({ id: 's1', startedAt: 1, endedAt: null, activeMs: 5, answered: 1, correct: 1 })
     const d = await s.exportAll()
     expect([d.attempts.length, d.words.length, d.sessions.length]).toEqual([1, 1, 1])
-    const next = { ...corpus, manifest: { ...corpus.manifest, corpusVersion: 'test-2', history: [V, 'test-2'], changes: [{ fromVersion: V, entryId: 'de-a0', facetIds: ['article' as const], reason: 'x' }] } }
+    const next = { ...corpus, manifest: { ...corpus.manifest, corpusVersion: 'test-2', history: [V, 'test-2'], changes: [{ fromVersion: V, entryId: 'de-a0', facetIds: ['headword' as const], reason: 'x' }] } }
     expect(await s.migrate(next)).toBe(1)
-    expect((await s.load(next)).words.get('de-a0')!.facets.article!.status).toBe('needs_practice')
+    expect((await s.load(next)).words.get('de-a0')!.facets.headword!.status).toBe('needs_practice')
   })
   it('AC19: an interrupted deletion freezes writes, reports its stage and can finish', async () => {
     const s = storeFor(); await begin(s)

@@ -101,7 +101,7 @@ export class FirestoreStore implements ProgressStore {
       const snaps = await Promise.all(openedIds(corpus, user.opened).map((id) => tx.get(this.item('words', id))))
       const words = new Map(snaps.filter((s) => s.exists()).map((s) => [s.id, toWord(s.data()!)]))
       const at = this.now()
-      const state = getGateState({ user, words }, corpus, at, pending)
+      const state = getGateState({ user, words }, corpus, pending)
       if (state.kind !== 'unlockable') return { ok: false, blockers: state.kind === 'locked' ? state.blockers : [] }
       const receipt: GateReceipt = {
         id: `batch-${state.nextBatch}`, corpusVersion: corpus.manifest.corpusVersion, policyVersion: POLICY.version,

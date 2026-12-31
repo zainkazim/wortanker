@@ -2,8 +2,8 @@
 
 ## Core Principles
 
-### I. Recall evidence decides advancement (NON-NEGOTIABLE)
-The next batch opens only when every required facet of the active batch is certified, no older required review is due or failed, all attempts are confirmed, and content is consistent. No percentage, timer, streak, view count, manual "I know it", or developer shortcut may bypass this. 99 of 100 is locked.
+### I. Learning comes first, and recall decides what is learned
+One word is one thing to learn, with its article and forms, and has one open question at a time. A word is learned when it was written right on two different days. The next stage opens when everything in it was seen and 80% is learned. Reviews of older words never hold the learner back. No timer, streak, view count or manual "I know it" marks a word as learned.
 
 ### II. Honest status
 The UI MUST never present exposure as mastery, a local answer as confirmed, a batch checkpoint as permanent retention, or draft content as reviewed. Counts that overlap MUST NOT be summed.
@@ -39,4 +39,6 @@ Core study needs no external site, microphone, tracker or paid service. Screens 
 
 This constitution outranks other project documents. Changes need a version bump, a reason, and a check of dependent specs. MAJOR removes or redefines a principle; MINOR adds one; PATCH clarifies.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-29 | **Last Amended**: 2026-12-29
+**Version**: 2.0.0 | **Ratified**: 2026-12-29 | **Last Amended**: 2026-12-31
+
+**2.0.0:** the owner asked for a faster and simpler way to learn. Under the first rule every form was a test of its own on two days, and any waiting review closed the next stage. In a simulation a stage of 100 words took 78 days at 60 questions a day.

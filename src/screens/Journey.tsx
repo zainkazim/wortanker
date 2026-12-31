@@ -2,16 +2,15 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { useApp, useNow } from '../app/context.tsx'
 import { message } from '../app/controller.ts'
-import { getGateState, type Blocker } from '../engine/gate.ts'
-import { activeBatchId, isLesson, stageNo, wordIds } from '../engine/levels.ts'
-import { wordStatus } from '../engine/progress.ts'
+import { getGateState } from '../engine/gate.ts'
+import { activeBatchId, isLesson, stageNo } from '../engine/levels.ts'
+import { isFinished, wordStatus } from '../engine/progress.ts'
 import type { BatchInfo, Level } from '../engine/types.ts'
-import { Dialog, German, Page, Status } from '../ui/components.tsx'
-import { FACET_LABEL, formatDateTime, plural, STATUS } from '../ui/labels.ts'
+import { Dialog, Page, Status } from '../ui/components.tsx'
+import { plural } from '../ui/labels.ts'
 import { NextStep } from '../ui/NextStep.tsx'
 import { Difficulty, LEVEL_TEXT } from '../ui/plan.tsx'
 
-type FacetBlocker = Extract<Blocker, { type: 'facet' }>
 interface Stop { title: string; lesson: boolean; ids: string[] }
 
 /** Ten words per stop, with each grammar lesson as a stop of its own. */
@@ -41,18 +40,15 @@ export function Journey() {
   const m = corpus!.manifest
   const user = snapshot!.user
   const activeId = activeBatchId(user, m)!
-  const gate = getGateState(snapshot!, corpus!, now, pending.length)
+  const gate = getGateState(snapshot!, corpus!, pending.length)
   const blockers = gate.kind === 'locked' ? gate.blockers : []
-  const facets = blockers.filter((b): b is FacetBlocker => b.type === 'facet')
-  const byWord = Map.groupBy(facets, (b) => b.entryId)
-  const earlier = [...byWord].filter(([, bs]) => bs[0]!.batchId !== activeId)
+  const missing = (type: 'not_met' | 'not_learned') => blockers.reduce((n, b) => b.type === type ? b.count : n, 0)
   const entry = (id: string) => corpus!.entries.get(id)!
   const statusOf = (id: string) => wordStatus(entry(id), snapshot!.words.get(id), now)
-  const reason = (b: FacetBlocker) => `${FACET_LABEL[b.facetId]}: ${STATUS[b.status].label.toLowerCase()}${b.availableAt ? ` (${b.availableAt > now ? `opens ${formatDateTime(b.availableAt)}` : 'open now'})` : ''}`
 
   const unlock = async () => {
     setBusy(true)
-    try { const r = await app.unlock(); setNote(r.ok ? `Stage ${stageNo(m, r.receipt.nextBatch)} is open.` : 'This stage is not finished yet.') }
+    try { const r = await app.unlock(); setNote(r.ok ? `Stage ${stageNo(m, r.receipt.nextBatch)} is open.` : 'Not yet.') }
     catch (e) { setNote(`Could not check: ${message(e)}. Nothing was changed.`) }
     setBusy(false)
   }
@@ -68,14 +64,14 @@ export function Journey() {
       <ol className="trail">
         {stopsOf(batch).map((s, i) => {
           const st = s.ids.map(statusOf)
-          let state: keyof typeof STOP = st.every((x) => x === 'certified') ? 'done' : st.some((x) => x !== 'not_introduced') ? 'active' : 'later'
+          let state: keyof typeof STOP = st.every(isFinished) ? 'done' : st.some((x) => x !== 'not_introduced') ? 'active' : 'later'
           if (state === 'later' && !nextSeen) { state = 'next'; nextSeen = true }
           const label = s.lesson ? entry(s.ids[0]!).headword : s.title
           return (
             <li key={s.ids[0]} style={{ '--x': Math.round(Math.sin(i * 0.9) * 100) / 100 } as React.CSSProperties}>
               <button className={`stop ${state}${s.lesson ? ' lesson' : ''}`} onClick={() => setOpen(s)}>
                 <span className="dot" aria-hidden="true">{STOP[state].icon || (s.lesson ? 'G' : Math.ceil((i + 1) / 1.5))}</span>
-                <span className="stoplabel"><strong>{label}</strong><br />{s.lesson ? <><span className="hidden">Grammar lesson, </span>{STOP[state].text}</> : state === 'later' || state === 'next' ? STOP[state].text : `${st.filter((x) => x === 'certified').length} of ${s.ids.length} finished`}</span>
+                <span className="stoplabel"><strong>{label}</strong><br />{s.lesson ? <><span className="hidden">Grammar lesson, </span>{STOP[state].text}</> : state === 'later' || state === 'next' ? STOP[state].text : `${st.filter(isFinished).length} of ${s.ids.length} finished`}</span>
               </button>
             </li>
           )
@@ -102,7 +98,6 @@ export function Journey() {
               {!current && <button disabled={busy} onClick={() => setMoveTo(l.level)}>{user.opened.some((id) => id >= l.first && id <= l.last) ? `Go back to ${l.level}` : `Start at ${l.level}`}</button>}
             </div>
             {current && ready.filter((b) => user.opened.includes(b.id)).map((b) => {
-              const ids = wordIds(corpus!, b)
               return b.id !== activeId ? (
                 <details key={b.id}><summary>Stage {stageNo(m, b.id)}: {b.title} <span className="stamp">⚓ finished</span></summary>{trail(b)}</details>
               ) : (
@@ -114,19 +109,12 @@ export function Journey() {
                       : gate.kind === 'waiting_for_content' ? <><h3>You finished everything that is ready here</h3><p>The next stage is not written yet. Keep up your reviews, or start another level below.</p></>
                         : <>
                           <h3>🏁 End of stage {stageNo(m, b.id)}</h3>
-                          <p>{gate.kind === 'unlockable' ? 'Everything here is finished. The next stage is ready for you.'
-                            : `The next stage opens when all ${ids.length} words${b.entryIds.length > ids.length ? ` and ${b.entryIds.length - ids.length} grammar lessons` : ''} here are finished. ${plural(b.entryIds.filter((id) => byWord.has(id)).length, 'word or lesson', 'words and lessons')} to go.`}</p>
+                          <p>{gate.kind === 'unlockable' ? 'The next stage is ready for you. Words from here keep coming back.'
+                            : `The next stage opens when you have seen everything here and finished 80% of it. ${[missing('not_met') > 0 && `${missing('not_met')} still to see`, missing('not_learned') > 0 && `${missing('not_learned')} still to finish`].filter(Boolean).join(', ') || 'Almost there'}.`}</p>
                           <button className="primary" disabled={gate.kind !== 'unlockable' || busy} onClick={() => void unlock()}>Open the next stage</button>
                         </>}
-                    {(earlier.length > 0 || blockers.length > facets.length) && (
-                      <><p><strong>Also needed first:</strong></p>
-                        <ul>
-                          {blockers.map((x) => x.type === 'pending_sync' ? <li key="s">{plural(x.count, 'answer')} waiting to be saved.</li>
-                            : x.type === 'version_mismatch' ? <li key="v">The word list is being updated. Reload the app.</li>
-                              : x.type === 'content_repair' ? <li key={x.entryId}><German>{corpus!.entries.get(x.entryId)?.headword ?? x.entryId}</German>: we are correcting this word. This is not your mistake.</li> : null)}
-                          {earlier.map(([id, bs]) => <li key={id}>Earlier word <Link to={`/word/${id}`} lang="de">{entry(id).headword}</Link>: {bs.map(reason).join('; ')}</li>)}
-                        </ul></>
-                    )}
+                    {blockers.map((x) => x.type === 'pending_sync' ? <p key="s">{plural(x.count, 'answer')} waiting to be saved.</p>
+                      : x.type === 'version_mismatch' ? <p key="v">The word list is being updated. Reload the app.</p> : null)}
                   </div>
                 </div>
               )
@@ -139,8 +127,7 @@ export function Journey() {
         {open?.lesson && <p>{entry(open.ids[0]!).explanation.summaryEn}</p>}
         <ul className="plain checks">
           {open?.ids.map((id) => (
-            <li key={id}><Link to={`/word/${id}`} lang={isLesson(entry(id)) ? 'en' : 'de'}>{isLesson(entry(id)) ? 'Read the lesson' : entry(id).headword}</Link> <Status value={statusOf(id)} /> {!open.lesson && <Difficulty entry={entry(id)} />}
-              {byWord.has(id) && snapshot!.words.has(id) && <div className="muted small">{byWord.get(id)!.map(reason).join('; ')}</div>}</li>
+            <li key={id}><Link to={`/word/${id}`} lang={isLesson(entry(id)) ? 'en' : 'de'}>{isLesson(entry(id)) ? 'Read the lesson' : entry(id).headword}</Link> <Status value={statusOf(id)} /> {!open.lesson && <Difficulty entry={entry(id)} />}</li>
           ))}
         </ul>
         <div className="row"><button onClick={() => setOpen(null)}>Close</button></div>
