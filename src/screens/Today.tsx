@@ -28,6 +28,7 @@ export function Today() {
       <section className="card">
         <Meter value={Math.min(fresh, POLICY.newPerDay)} max={POLICY.newPerDay} label={`${fresh} of ${POLICY.newPerDay} new words today`} />
       </section>
+      <Link to="/tough" className="card linkcard"><strong>Tough words</strong><span>{snapshot!.user.tough?.length ? `${plural(snapshot!.user.tough.length, 'word')} on your list` : 'Your own list'}</span></Link>
       <Link to="/tonight" className="card linkcard"><strong>Tonight</strong><span>5–10 minutes before sleep</span></Link>
       <Link to="/guide" className="card linkcard"><strong>How it works</strong><span>Plan and labels</span></Link>
     </Page>

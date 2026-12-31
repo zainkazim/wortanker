@@ -12,6 +12,7 @@ export const POLICY = {
   groupSize: 10,
   roundQuestions: 15,
   introducePerRound: 5,
+  toughPerRound: 10,
   /** Known words in a round that also brings new ones. */
   roundWithNew: 10,
   /** More waiting questions than this, and the next round is reviews only. */

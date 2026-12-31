@@ -20,7 +20,7 @@
 
 **Attempt** (immutable): `eventId`, `seq`, `entryId`, `facetId`, `templateId`, `sessionId`, `deviceId`, `outcome`, `assistance[]`, `answer` (≤200 chars), `observedAt`, `confirmedAt`, `contentVersion`, `policyVersion`
 
-**UserState**: `introducedThrough`, `corpusVersion`, `policyVersion`, `gateRevision`, `settings`, `deleting?`
+**UserState**: `introducedThrough`, `corpusVersion`, `policyVersion`, `gateRevision`, `settings`, `tough?` (entry IDs, the next to practise first), `deleting?`
 
 **Session**, **TonightSet**, **GateReceipt**, **ContentReport**: see `src/engine/types.ts`
 

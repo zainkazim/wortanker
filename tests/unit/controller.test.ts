@@ -162,3 +162,35 @@ it('FR-212: an open round goes on the next day at the same question, and counts 
   expect(after.session).toMatchObject({ startedAt: now, answered: 0 })
   expect((await boot()).state.draft!.session.id).toBe(after.session.id) // saved, so the next start is the same again
 })
+it('FR-221: a tough word stays marked, takes its turn, and a later stage records nothing', async () => {
+  corpus = corpusOf([[noun('de-a0', 1, 1), noun('de-a1', 2, 1, { headword: 'Wohnung' })], [noun('de-b0', 3, 2, { headword: 'Rechnung' })]])
+  corpus.manifest.batches.forEach((b, i) => { b.file = `batch-${i + 1}.json` })
+  const c = await boot()
+  for (const id of ['de-b0', 'de-a0', 'de-a1', 'de-a1']) await c.toggleTough(id)
+  expect((await boot()).state.snapshot!.user.tough).toEqual(['de-a0', 'de-b0'])
+  await c.toggleTough('de-a0')
+  await c.startRound('tough')
+  await c.continue()
+  await right(c)
+  expect(c.state.draft!.active!.feedback).toMatchObject({ outcome: 'correct', unrecorded: true })
+  await c.syncNow()
+  expect(c.state).toMatchObject({ pending: [], rejected: 0, saveFailed: false })
+  expect(c.state.snapshot!.words.size).toBe(0)
+  await c.continue()
+  expect(c.state.draft!.queue).toHaveLength(0)
+})
+it('FR-221: practised words go to the back of the list', async () => {
+  const words = Array.from({ length: 12 }, (_, i) => noun(`de-a${i}`, i + 1, 1))
+  corpus = corpusOf([words]); corpus.manifest.batches[0]!.file = 'batch-1.json'
+  const c = await boot()
+  for (const w of [...words].reverse()) await c.toggleTough(w.id)
+  await c.startRound('tough')
+  expect(c.state.snapshot!.user.tough).toEqual([5, 6, 7, 8, 9, 10, 11, 0, 1, 2, 3, 4].map((i) => `de-a${i}`))
+})
+it('FR-221: a mark that could not be saved is not shown, and is reported', async () => {
+  const c = await boot()
+  online = false
+  await c.toggleTough('de-a0')
+  expect(c.state.saveFailed).toBe(true)
+  expect(c.state.snapshot!.user.tough ?? []).toEqual([])
+})

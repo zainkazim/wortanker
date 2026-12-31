@@ -12,6 +12,7 @@ import { DeleteButton, Settings } from '../screens/Settings.tsx'
 import { Today } from '../screens/Today.tsx'
 import { Tonight } from '../screens/Tonight.tsx'
 import { Welcome } from '../screens/Welcome.tsx'
+import { Tough } from '../screens/Tough.tsx'
 import { Word } from '../screens/Word.tsx'
 import { Icon } from '../ui/components.tsx'
 import { formatDateTime, plural } from '../ui/labels.ts'
@@ -45,7 +46,7 @@ function Shell() {
   // Study needs a starting level; reading and settings do not.
   const { pathname } = useLocation()
   const practising = pathname.startsWith('/practice')
-  const choosing = !snapshot!.user.level && /^\/(today|journey|practice|progress|tonight)/.test(pathname)
+  const choosing = !snapshot!.user.level && /^\/(today|journey|practice|progress|tonight|tough)/.test(pathname)
   useEffect(() => {
     const visible = () => { if (document.visibilityState === 'visible') void app.storageWorks().then((ok) => (ok ? app.onVisible() : location.reload())); else void app.saveSession() }
     const online = () => void app.syncNow()
@@ -97,6 +98,7 @@ export function App() {
           <Route path="/journey" element={<Journey />} />
           <Route path="/progress" element={<Progress />} />
           <Route path="/tonight" element={<Tonight />} />
+          <Route path="/tough" element={<Tough />} />
           <Route path="/settings" element={<Settings />} />
           <Route path="/guide" element={<Guide />} />
           <Route path="/reports" element={<Reports />} />

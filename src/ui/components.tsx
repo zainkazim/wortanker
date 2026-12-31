@@ -8,6 +8,7 @@ import { STATUS } from './labels.ts'
 
 /** Line drawings, so no icon font or picture has to load. The text next to it says what it is. */
 export const Icon = ({ d }: { d: string }) => <svg className="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={d} /></svg>
+export const STAR = 'M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z'
 export const SOUND = 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11'
 
 /** Page heading. Takes focus on navigation so screen readers announce the new page. */
@@ -26,12 +27,19 @@ export function Status({ value }: { value: FacetDisplay | WordDisplay }) {
 }
 export const German = ({ children, className }: { children: ReactNode; className?: string }) => <span lang="de" className={className}>{children}</span>
 
-export function Speak({ text, label, quiet = false }: { text: string; label: string; /** Say nothing when no voice exists. */ quiet?: boolean }) {
+export function Speak({ text, label, quiet = false, small = false }: { text: string; label: string; /** Say nothing when no voice exists. */ quiet?: boolean; /** Only the sign. */ small?: boolean }) {
   const { snapshot } = useApp()
   const { available, speak } = useSpeech()
   if (!snapshot?.user.settings.sound) return null
   if (!available) return quiet ? null : <span className="muted small voice">No German voice on this device.</span>
-  return <button type="button" className="listen" onClick={() => speak(text)}><Icon d={SOUND} />{label}</button>
+  return <button type="button" className={small ? 'listen small-round' : 'listen'} aria-label={small ? label : undefined} onClick={() => speak(text)}><Icon d={SOUND} />{!small && label}</button>
+}
+
+/** Puts a word on the learner's own list. Lessons are not words. */
+export function ToughButton({ entry, small = false }: { entry: Entry; /** Only the star. */ small?: boolean }) {
+  const { app, snapshot } = useApp()
+  if (entry.lesson) return null
+  return <button type="button" className={small ? 'tough small-round' : 'tough'} aria-label={small ? 'Tough word' : undefined} aria-pressed={snapshot!.user.tough?.includes(entry.id) ?? false} onClick={() => void app.toggleTough(entry.id)}><Icon d={STAR} />{!small && 'Tough word'}</button>
 }
 
 /** Native dialog: traps focus and gives it back on close. */

@@ -22,10 +22,10 @@ service cloud.firestore {
       }
 
       function validProfile(d) {
-        return d.keys().hasOnly(['level', 'opened', 'corpusVersion', 'policyVersion', 'gateRevision', 'settings', 'deleting'])
+        return d.keys().hasOnly(['level', 'opened', 'corpusVersion', 'policyVersion', 'gateRevision', 'settings', 'deleting', 'tough'])
           && d.level in [null, 'A1', 'A2', 'B1', 'B2'] && d.opened is list && d.opened.size() <= 40
           && text(d.corpusVersion, 40) && text(d.policyVersion, 40) && d.gateRevision is int
-          && d.deleting is bool
+          && d.deleting is bool && d.get('tough', []) is list && d.get('tough', []).size() <= 5000
           && d.settings.keys().hasOnly(['sessionMinutes', 'sound', 'reduceMotion'])
           && d.settings.sessionMinutes is int && d.settings.sessionMinutes >= 5 && d.settings.sessionMinutes <= 120
           && d.settings.sound is bool && d.settings.reduceMotion is bool;

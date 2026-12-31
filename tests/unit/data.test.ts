@@ -178,6 +178,7 @@ describe('FR-203: backup moves to another device', () => {
   const phone = () => LocalStore.open(`phone${n}`, () => now)
   it('restores every result and replaces what was there', async () => {
     await pass()
+    await store.saveTough(['de-a0'])
     const file = JSON.stringify(await store.exportAll())
     const p = await phone()
     await p.load(corpus); await p.setLevel('A1', corpus)
@@ -196,6 +197,7 @@ describe('FR-203: backup moves to another device', () => {
     expect(bad((d) => { d.corpusVersion = 'later' })).toThrow('newer word list')
     expect(bad((d) => { d.words[0]!.facets.headword!.status = 'x' as never })).toThrow('damaged')
     expect(bad((d) => { delete (d as Partial<typeof d>).attempts })).toThrow('damaged')
+    expect(bad((d) => { d.user.tough = [1] as never })).toThrow('damaged')
     expect(bad(() => {})).not.toThrow()
   })
   it('a restore that fails half way changes nothing', async () => {

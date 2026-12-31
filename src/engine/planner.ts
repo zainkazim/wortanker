@@ -70,6 +70,24 @@ export function planOptionalPractice(snap: Snapshot, corpus: Corpus): RoundItem[
     .slice(0, POLICY.roundQuestions).map(([e, facets]) => ask(e, 'headword', facets, 'practice'))
 }
 
+/** The learner's own list, without words that are being corrected. */
+export const toughEntries = (snap: Snapshot, corpus: Corpus): Entry[] =>
+  (snap.user.tough ?? []).flatMap((id) => corpus.entries.get(id) ?? []).filter((e) => e.publicationStatus !== 'suspended')
+
+/** One turn through the tough words: write the known ones, then see the new ones and write them too. */
+export function planTough(snap: Snapshot, corpus: Corpus): RoundItem[] {
+  let unmet = 0
+  const words = toughEntries(snap, corpus).filter((e) => snap.words.has(e.id) || ++unmet <= POLICY.introducePerRound).slice(0, POLICY.toughPerRound)
+  const known = words.filter((e) => snap.words.has(e.id))
+  const fresh = words.filter((e) => !snap.words.has(e.id))
+  return [
+    ...known.map((e) => ask(e, 'headword', snap.words.get(e.id)!.facets, 'practice')),
+    ...fresh.map((e): RoundItem => ({ kind: 'introduce', entryId: e.id })),
+    ...fresh.filter((e) => snap.user.opened.includes(e.batchId)).map((e) => ask(e, 'meaning', {}, 'new')),
+    ...fresh.map((e) => ask(e, 'headword', {}, 'new')),
+  ]
+}
+
 /** A miss comes back once in the round. After that, or after a tip, it waits for a later round, so nobody gets stuck. */
 export const comesBack = (item: RoundItem, assistance: Assistance[]): boolean =>
   item.kind === 'question' && !item.retry && !assistance.includes('tip')

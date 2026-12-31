@@ -17,6 +17,7 @@ export function parseBackup(text: string, corpus: Corpus): ExportData {
   const damaged = () => new BackupError('This backup is damaged.')
   if (!isObject(d.user) || !isObject(d.user.settings) || typeof d.user.gateRevision !== 'number' || d.user.corpusVersion !== d.corpusVersion) throw damaged()
   if (!Array.isArray(d.user.opened) && typeof d.user.introducedThrough !== 'number') throw damaged()
+  if (d.user.tough !== undefined && !(Array.isArray(d.user.tough) && d.user.tough.every((id) => typeof id === 'string'))) throw damaged()
   for (const [list, key] of keyed) {
     const rows = d[list]
     if (!Array.isArray(rows) || !rows.every((r) => isObject(r) && typeof r[key] === 'string')) throw damaged()

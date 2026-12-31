@@ -65,6 +65,8 @@ describe('AC18: access', () => {
     await assertFails(updateDoc(me, { level: 'C2' }))
     await assertSucceeds(updateDoc(me, { level: 'A2', opened: [1, 7] })) // any level may be started
     await assertSucceeds(updateDoc(me, { 'settings.sessionMinutes': 30 }))
+    await assertSucceeds(updateDoc(me, { tough: ['de-a0'] }))
+    await assertFails(updateDoc(me, { tough: 'de-a0' }))
   })
 })
 

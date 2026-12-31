@@ -1,5 +1,5 @@
 import { activeBatch, levelPlan, stageNo } from '../engine/levels.ts'
-import { countOutstanding, nextCheckpoint } from '../engine/planner.ts'
+import { countOutstanding, nextCheckpoint, toughEntries } from '../engine/planner.ts'
 import { countLevels, countProgress } from '../engine/progress.ts'
 import { displayStatus } from '../engine/reducer.ts'
 import { berlinDate } from '../engine/time.ts'
@@ -16,6 +16,7 @@ export function progressReport(snap: Snapshot, corpus: Corpus, sessions: Session
   const sum = (f: (s: SessionRecord) => number) => studied.reduce((n, s) => n + f(s), 0)
   const hard = [...snap.words.values()].flatMap((w) => Object.entries(w.facets).filter(([, s]) => s.errorCount > 0).map(([f, s]) => ({ w, f: f as keyof typeof FACET_LABEL, s })))
     .sort((a, b) => b.s.errorCount - a.s.errorCount || (b.s.lastError?.at ?? 0) - (a.s.lastError?.at ?? 0))
+  const tough = toughEntries(snap, corpus)
   const level = batch && levelPlan(m, snap.user.level!)
   return [
     `Wortanker progress, ${berlinDate(now)}`,
@@ -27,6 +28,7 @@ export function progressReport(snap: Snapshot, corpus: Corpus, sessions: Session
       `Answers: ${sum((s) => s.answered)}, ${sum((s) => s.correct)} right without help`].join('\n'),
     [`HARDEST (${Math.min(20, hard.length)} of ${hard.length})`, ...hard.slice(0, 20).map(({ w, f, s }) =>
       `${corpus.entries.get(w.entryId)?.headword ?? w.entryId}, ${FACET_LABEL[f]}: ${s.errorCount}x wrong${s.lastError?.answer ? `, last "${s.lastError.answer}"` : ''}. ${STATUS[displayStatus(s, now)].label}`)].join('\n'),
+    ...(tough.length ? [`TOUGH WORDS (${tough.length})\n${tough.map((e) => e.headword).join(', ')}`] : []),
     `A word is finished when it was written right on two different days. Word list ${m.corpusVersion}.`,
   ].join('\n\n')
 }

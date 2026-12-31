@@ -144,6 +144,8 @@ export interface UserState {
   policyVersion: string
   gateRevision: number
   settings: Settings
+  /** Words the learner marked as tough. The one practised longest ago comes first. */
+  tough?: string[]
 }
 export interface Snapshot { user: UserState; words: Map<string, WordState> }
 

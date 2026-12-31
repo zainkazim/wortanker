@@ -23,7 +23,7 @@ flowchart LR
   E --> F[Later: one short question, a form or the word]
 ```
 
-A stage of 100 words takes about 10 days. Old words come back rarely and never hold you up.
+A stage of 100 words takes about 10 days. Old words come back rarely and never hold you up. Tap the star on a hard word to keep it on your own list and practise it any time.
 
 | Level | Words | Ready |
 |---|---|---|

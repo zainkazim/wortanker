@@ -158,6 +158,7 @@ export class FirestoreStore implements ProgressStore {
   async saveTonight(s: TonightSet) { await this.confirmed(setDoc(this.item('tonight', s.dateKey), s)) }
   async tonight(dateKey: string) { const s = await getDoc(this.item('tonight', dateKey)); return s.exists() ? s.data() as TonightSet : null }
   async saveSettings(settings: Settings) { await this.confirmed(updateDoc(this.me(), { settings })) }
+  async saveTough(tough: string[]) { await this.confirmed(updateDoc(this.me(), { tough })) }
   async report(r: ContentReport) { await this.confirmed(setDoc(this.item('reports', r.id), r)) }
   reports() { return this.list<ContentReport>('reports') }
 

@@ -8,7 +8,7 @@ import { dayStreak, isFinished, sittingResult, wordStatus } from '../engine/prog
 import { tipFor } from '../engine/evaluate.ts'
 import { nextCheck } from '../engine/word.ts'
 import type { Entry } from '../engine/types.ts'
-import { Dialog, Explanation, German, Meter, Page, ReportProblem, Sources, Speak } from '../ui/components.tsx'
+import { Dialog, Explanation, German, Meter, Page, ReportProblem, Sources, Speak, ToughButton } from '../ui/components.tsx'
 import { Difficulty } from '../ui/plan.tsx'
 import { formatDate, plural } from '../ui/labels.ts'
 import { FormTable, LessonText } from './Word.tsx'
@@ -32,7 +32,8 @@ export function Practice() {
           <p>correct without help.</p>
           <Achieved />
           <div className="row">
-            {more && <button className="primary" onClick={() => void app.startRound('today')}>Next round</button>}
+            {draft.kind === 'tough' ? <button className="primary" onClick={() => { void app.endSession(); navigate('/tough') }}>Back to my tough words</button>
+              : more && <button className="primary" onClick={() => void app.startRound('today')}>Next round</button>}
             <button onClick={() => { void app.endSession(); navigate('/today') }}>End session</button>
           </div>
         </section>
@@ -98,7 +99,7 @@ function StudyCard({ entry }: { entry: Entry }) {
       <p className="eyebrow">New word</p>
       <p className="word"><German>{entry.forms.article ? `${entry.forms.article} ` : ''}{entry.headword}</German></p>
       <p className="meaning">{sense.meaningEn}</p>
-      <Speak text={`${entry.forms.article ?? ''} ${entry.headword}`} label="Listen" />
+      <div className="row"><Speak text={`${entry.forms.article ?? ''} ${entry.headword}`} label="Listen" /><ToughButton entry={entry} /></div>
       <p className="example"><German>{sense.exampleDe}</German><br /><span className="muted">{sense.exampleEn}</span></p>
       <FormTable entry={entry} />
       <details><summary>Good to know</summary><p>{entry.explanation.summaryEn}</p><p><Difficulty entry={entry} why /></p></details>
@@ -190,7 +191,8 @@ function FeedbackText({ active: { question: q, feedback, assistance }, entry, ag
   const title = revealed ? 'Answer shown' : f.outcome === 'correct' ? 'Correct' : f.outcome === 'near_miss' ? (f.note === 'incomplete' ? 'Almost' : 'Not yet: spelling') : 'Not yet'
   const back = again ? 'It comes back in this round.' : 'Move on. It comes back in a later round.'
   let result: string
-  if (assistance.includes('tip') && f.outcome === 'correct') result = `Done with the tip. ${back} Then try without it.`
+  if (f.unrecorded && f.outcome === 'correct' && !f.practiceOnly) result = 'Right. Its stage is not open yet, so this was only practice.'
+  else if (assistance.includes('tip') && f.outcome === 'correct') result = `Done with the tip. ${back} Then try without it.`
   else if (f.after === 'needs_practice') result = `This needs practice. ${back}`
   else if (f.practiceOnly) result = `Practice only. ${back}`
   else {
@@ -223,8 +225,9 @@ function FeedbackActions({ active: { question: q }, entry }: { active: ActiveQue
     <>
       <div className="row thumb">
         <NextButton />
+        <ToughButton entry={entry} small />
         <button onClick={() => setWhy(true)}>Why?</button>
-        {!entry.lesson && <Speak text={entry.headword} label="Listen" quiet />}
+        {!entry.lesson && <Speak text={entry.headword} label="Listen" quiet small />}
       </div>
       {/* Below the buttons: a line that comes and goes above them would move Continue under the finger. */}
       {app.backend.kind === 'firebase' && pending.length > 0 && <p className="muted small">Saved on this device, waiting for sync.</p>}

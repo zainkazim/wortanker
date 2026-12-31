@@ -32,6 +32,7 @@ The reasons and the experience behind this are in [why.md](why.md).
 - **FR-218** A noun is written with its article, and the Perfekt with hat or ist. An answer without that part is nearly right and comes back; a wrong article is wrong.
 - **FR-219** The next stage opens when everything in it was seen and 80% is finished. Forms, reviews and older stages never close it. This replaces the rule in 001 that every check must be right and nothing may be due.
 - **FR-220** A new version installs itself when the app is opened or comes to the front, but not during a round. Progress and an open round stay.
+- **FR-221** The learner can mark any word as tough and take it off again. The list is on Today and is practised in rounds of up to 10 words, five of them new. Practised words go to the back. A word from a later stage can be practised, but nothing is recorded until its stage is open. The list is part of the backup and the report.
 - **FR-205** (step 2) The Flutter app reads the same word files and the same backup file, and follows the same learning rules.
 
 ## Success

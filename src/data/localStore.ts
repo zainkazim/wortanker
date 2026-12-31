@@ -119,12 +119,14 @@ export class LocalStore implements ProgressStore {
   sessions() { return this.db.getAll('sessions') }
   async saveTonight(s: TonightSet) { await this.db.put('tonight', s) }
   async tonight(dateKey: string) { return (await this.db.get('tonight', dateKey)) ?? null }
-  async saveSettings(settings: Settings) {
+  private async patchUser(patch: Partial<UserState>) {
     const tx = this.db.transaction('user', 'readwrite')
     const user = await tx.store.get(ME)
-    if (user) await tx.store.put({ ...user, settings }, ME)
+    if (user) await tx.store.put({ ...user, ...patch }, ME)
     await tx.done
   }
+  async saveSettings(settings: Settings) { await this.patchUser({ settings }) }
+  async saveTough(tough: string[]) { await this.patchUser({ tough }) }
   async report(r: ContentReport) { await this.db.put('reports', r) }
   reports() { return this.db.getAll('reports') }
   async deleteReport(id: string) { await this.db.delete('reports', id) }
