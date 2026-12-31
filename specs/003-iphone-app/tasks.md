@@ -17,6 +17,8 @@
 - [X] T226 Tip on every question (FR-211) in `src/engine/`, `src/screens/Practice.tsx`, tested in `tests/unit/`, `tests/e2e/journey.spec.ts`
 - [X] T227 Reopen at the same question, also on a later day (FR-212) in `src/app/controller.ts`, `src/app/App.tsx`, tested in `tests/e2e/phone.spec.ts`
 - [X] T228 Words finished per level and a progress report (FR-213) in `src/ui/progressReport.ts`, `src/screens/Progress.tsx`, tested in `tests/unit/report.test.ts`
+- [X] T229 Word first, forms later, shorter rounds (FR-214, FR-215) in `src/engine/planner.ts`, `src/engine/questions.ts`, policy `gate-v4-proposed`, tested in `tests/unit/planner.test.ts`
+- [X] T230 End of a round (FR-216) in `src/screens/Practice.tsx`, `src/engine/progress.ts`; install steps only before installing
 - [ ] T225 OWNER Try both ways to add the icon on the iPhone
 - [ ] T206 OWNER Add it to a real iPhone, study offline, make a backup and restore it
 - [ ] T207 OWNER Seven days of phone-only study (SC-202)

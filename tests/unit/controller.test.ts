@@ -122,14 +122,14 @@ it('AC19: signing out clears private data; the next account sees none of it', as
 it('AC21: a corrected word is reported on the next start, and the old round is closed', async () => {
   const c = await boot()
   await toQuestion(c)
-  await right(c) // word recall for the first word
+  await right(c) // meaning of the first word
   await c.syncNow()
   const first = c.state.draft!.active!.question.entryId
   corpus = structuredClone(corpus)
-  corpus.manifest = { ...corpus.manifest, corpusVersion: 'v2', history: [V, 'v2'], changes: [{ fromVersion: V, entryId: first, facetIds: ['headword'], reason: 'typo' }] }
+  corpus.manifest = { ...corpus.manifest, corpusVersion: 'v2', history: [V, 'v2'], changes: [{ fromVersion: V, entryId: first, facetIds: ['meaning'], reason: 'typo' }] }
   const d = await boot()
   expect(d.state).toMatchObject({ corrected: 1, draft: null })
-  expect(d.state.snapshot!.words.get(first)!.facets.headword!.status).toBe('needs_practice')
+  expect(d.state.snapshot!.words.get(first)!.facets.meaning!.status).toBe('needs_practice')
 })
 it('a new Berlin day starts a new session, so the delayed check can count', async () => {
   const c = await boot()

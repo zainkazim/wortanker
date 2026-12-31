@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test, type Page } from '@playwright/test'
-import { answer, begin, DAY1, useSmallList, passCards } from './helpers.ts'
+import { answer, begin, DAY1, draft, useSmallList, passCards } from './helpers.ts'
 
 const check = async (page: Page, where: string) => {
   await page.locator('h1').first().waitFor()
@@ -55,8 +55,20 @@ test('AC26: a question can be answered with the keyboard alone', async ({ page }
   await page.keyboard.press('Enter')
   await page.getByText('Eltern', { exact: true }).first().waitFor()
   await page.keyboard.press('Enter')
+  // Choices first, by Tab and Enter, then the first typed question.
+  for (let n = 0; n < 12; n++) {
+    await page.locator('#prompt').waitFor()
+    if (await page.getByRole('textbox').count()) break
+    const right = (await draft(page)).active!.question.accepted[0]!
+    const choice = page.getByRole('group').getByRole('button', { name: right, exact: true })
+    for (let i = 0; i < 12 && !(await choice.evaluate((e) => e === document.activeElement)); i++) await page.keyboard.press('Tab')
+    await page.keyboard.press('Enter')
+    await expect(page.getByRole('button', { name: 'Continue' })).toBeFocused()
+    await page.keyboard.press('Enter')
+    await expect(page.locator('.feedback')).toHaveCount(0)
+  }
   await expect(page.getByRole('textbox')).toBeFocused()
-  await page.keyboard.type('Tür')
+  await page.keyboard.type((await draft(page)).active!.question.accepted[0]!)
   await page.keyboard.press('Enter')
   await expect(page.getByRole('heading', { name: 'Correct' })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Continue' })).toBeFocused()

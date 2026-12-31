@@ -20,7 +20,8 @@ export function NextStep() {
   const started = ids.filter((id) => view.words.has(id)).length
   const finished = ids.filter((id) => wordStatus(corpus!.entries.get(id)!, snapshot!.words.get(id), now) === 'certified').length
   const plan = planRound(view, corpus!, now)
-  const fresh = plan.filter((i) => i.kind === 'introduce').map((i) => corpus!.entries.get(i.entryId)!)
+  const fresh = plan.filter((i) => i.kind === 'introduce' && !i.forms).map((i) => corpus!.entries.get(i.entryId)!)
+  const questions = plan.filter((i) => i.kind === 'question').length
   const lessons = fresh.filter(isLesson).length
   const next = nextCheckpoint(view, corpus!, now)
   const gate = getGateState(snapshot!, corpus!, now, pending.length)
@@ -34,9 +35,9 @@ export function NextStep() {
       <Meter value={finished} max={ids.length} label={`${finished} of ${ids.length} words finished`} />
       {started > finished && <p className="small">You have started {plural(started, 'word')}.</p>}
       {draft && draft.queue.length > 0 ? (
-        <button className="primary big" onClick={() => navigate(`/practice/${draft.session.id}`)}>Resume round ({draft.queue.length} left)</button>
+        <button className="primary big" onClick={() => navigate(`/practice/${draft.session.id}`)}>Resume round ({draft.queue.filter((i) => i.kind === 'question').length} left)</button>
       ) : plan.length > 0 ? (
-        <button className="primary big" onClick={() => void start('today')}>{learn ? `Learn ${learn}` : `Practise ${plural(plan.length, 'question')}`}</button>
+        <button className="primary big" onClick={() => void start('today')}>{learn ? `Learn ${learn}` : `Practise ${plural(questions, 'question')}`}</button>
       ) : gate.kind === 'unlockable' ? null : (
         <>
           <p><strong>You are done for now.</strong> {next ? `Your next questions open ${formatDateTime(next)}.` : 'Everything here is up to date.'}</p>

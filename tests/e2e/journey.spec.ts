@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
-import { answer, begin, DAY1, draft, finishRound, later, small, useSmallList, passCards } from './helpers.ts'
+import { answer, begin, DAY1, draft, finishRound, later, small, useSmallList, passCards, playDay, toTyped } from './helpers.ts'
 
-test('AC03–AC10, AC29: two days of work open exactly one batch, then the last one', async ({ page }) => {
+test('AC03–AC10, AC29, FR-214: words, then their forms, each on two days, open exactly one batch, then the last one', async ({ page }) => {
   await useSmallList(page)
   await page.clock.setFixedTime(DAY1)
   await begin(page)
@@ -21,9 +21,13 @@ test('AC03–AC10, AC29: two days of work open exactly one batch, then the last 
   await expect(page.getByText('You are done for now.')).toBeVisible()
 
   await page.clock.setFixedTime(later(24))
-  await page.goto('/today')
-  await page.getByRole('button', { name: 'Practise 8 questions' }).click()
-  await finishRound(page)
+  await playDay(page)
+  // The words are finished, but the plural of Tür has only been right once.
+  await page.goto('/journey')
+  await expect(page.getByText('1 word or lesson to go.')).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Open the next stage' })).toBeDisabled()
+  await page.clock.setFixedTime(later(48))
+  await playDay(page)
   await page.goto('/journey')
   await page.getByRole('button', { name: 'Open the next stage' }).click()
   await expect(page.getByText('Stage 2 is open.')).toBeVisible()
@@ -33,13 +37,14 @@ test('AC03–AC10, AC29: two days of work open exactly one batch, then the last 
   await page.goto('/today')
   await page.getByRole('button', { name: 'Learn 1 new word' }).click()
   await finishRound(page)
-  await page.clock.setFixedTime(later(24 + 73))
+  await page.clock.setFixedTime(later(48 + 73))
   await page.goto('/journey')
   await expect(page.getByText('Earlier word Tür')).toBeVisible()
   await page.goto('/today')
   await expect(page.getByText('New words wait until you have reviewed the older ones.')).toBeVisible()
-  await page.getByRole('button', { name: 'Practise 13 questions' }).click()
-  await finishRound(page)
+  await playDay(page)
+  await page.clock.setFixedTime(later(48 + 73 + 24))
+  await playDay(page)
   await page.goto('/journey')
   await expect(page.getByRole('heading', { name: 'You finished every stage' })).toBeVisible()
   await expect(page.getByText('This is not an exam result')).toBeVisible()
@@ -61,7 +66,7 @@ test('AC01, AC07: a miss blocks the gate and is named; it returns with another p
   await page.goto('/progress')
   await expect(page.getByText('1 mistake, last')).toBeVisible()
   await page.goto('/tonight')
-  await expect(page.getByText('Missed today · German word')).toBeVisible()
+  await expect(page.getByText('Missed today · Meaning')).toBeVisible()
 })
 
 test('AC06: hint, shown answer and dictionary visit are practice only', async ({ page }) => {
@@ -93,7 +98,7 @@ test('AC24: refresh, Back and Pause return to the same question and text', async
   await page.clock.setFixedTime(DAY1)
   await begin(page)
   await page.getByRole('button', { name: 'Learn 5 new words' }).click()
-  await passCards(page)
+  await toTyped(page)
   await page.getByRole('textbox').fill('halb')
   await page.getByRole('button', { name: 'Insert ü', exact: true }).click()
   await expect(page.getByRole('textbox')).toHaveValue('halbü')
@@ -129,7 +134,7 @@ test('AC19, AC22: export downloads; delete needs typing and clears everything', 
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Save a backup' }).click()
   expect((await download).suggestedFilename()).toMatch(/^wortanker-export-.*\.json$/)
-  await expect(page.getByText('Exported 8 confirmed answers.')).toBeVisible()
+  await expect(page.getByText('Exported 7 confirmed answers.')).toBeVisible()
   await page.getByRole('button', { name: 'Delete all my data' }).click()
   await expect(page.getByRole('button', { name: 'Delete', exact: true })).toBeDisabled()
   await page.getByLabel('Type DELETE to confirm').fill('DELETE')

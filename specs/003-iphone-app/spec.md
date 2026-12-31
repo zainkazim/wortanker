@@ -26,6 +26,9 @@ The reasons and the experience behind this are in [why.md](why.md).
 - **FR-211** Every question has a tip with the correct answer. The learner closes it and enters the answer. That counts as practice, not as a mistake, unless the word was known before (FR-006). A miss comes back once in the round, and after a tip only in a later round, so a learner can always move on.
 - **FR-212** Closing the app never loses the place. The next start opens the same question, also on a later day. A later day counts as a new session (FR-004).
 - **FR-213** Progress shows the finished words of every level. It can be saved as a readable text report, or as a JSON backup that the app can restore.
+- **FR-214** A round goes from easy to hard: recognise the word, then write it, then its forms. Forms start once the German word is finished, one new form per word and day, shown before they are asked. A round has about 15 questions and at most one form per word.
+- **FR-215** A form question always names the word, so it asks for one thing.
+- **FR-216** The end of a round shows the words that were met and finished, the stage and the days in a row. The days never open anything.
 - **FR-205** (step 2) The Flutter app reads the same word files and the same backup file, and follows the same learning rules.
 
 ## Success

@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
-import { countProgress, wordStatus } from '../../src/engine/progress.ts'
-import { bigCorpus, facet, snapshotOf, T0 } from './fixtures.ts'
+import { countProgress, dayStreak, sittingResult, wordStatus } from '../../src/engine/progress.ts'
+import { bigCorpus, facet, H, snapshotOf, T0 } from './fixtures.ts'
 
 it('counts are separate views and word status follows the weakest check', () => {
   const corpus = bigCorpus()
@@ -23,4 +23,17 @@ it('the engine imports nothing outside itself and never reads the clock', () => 
     for (const m of src.matchAll(/from '([^']+)'/g)) expect(m[1], f).toMatch(/^\.\/[a-z]+\.ts$/)
     expect(src, f).not.toMatch(/Date\.now|Math\.random|new Date\(\)/)
   }
+})
+
+it('FR-216: days in a row stop at a gap, and today may still be open', () => {
+  const on = (...days: number[]) => days.map((d) => ({ id: `${d}`, startedAt: T0 - d * 24 * H, endedAt: null, activeMs: 1, answered: 1, correct: 1 }))
+  expect([dayStreak([], T0), dayStreak(on(0, 1, 2, 4), T0), dayStreak(on(1, 2), T0), dayStreak(on(2, 3), T0)]).toEqual([0, 3, 2, 0])
+})
+it('FR-216: a sitting names the words it finished and the words it met', () => {
+  const corpus = bigCorpus()
+  const snap = snapshotOf([...corpus.entries.values()].slice(0, 3))
+  snap.words.get('de-a0')!.facets.plural = facet({ certifiedAt: T0 })
+  snap.words.get('de-a1')!.introducedAt = T0
+  const r = sittingResult(snap, corpus, T0 - H, T0)
+  expect([r.finished.map((e) => e.id), r.met.map((e) => e.id)]).toEqual([['de-a0'], ['de-a1']])
 })

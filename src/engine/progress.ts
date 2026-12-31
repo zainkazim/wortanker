@@ -1,6 +1,8 @@
 import { isLesson, wordIds } from './levels.ts'
+import { DAY } from './policy.ts'
 import { displayStatus } from './reducer.ts'
-import type { Corpus, Entry, FacetDisplay, FacetId, Level, Snapshot, WordState } from './types.ts'
+import { berlinDate } from './time.ts'
+import type { Corpus, Entry, FacetDisplay, FacetId, Level, SessionRecord, Snapshot, WordState } from './types.ts'
 
 export type WordDisplay = 'not_introduced' | 'learning' | 'needs_practice' | 'awaiting_delay' | 'certified' | 'review_due' | 'suspended'
 
@@ -30,6 +32,25 @@ export interface ProgressCounts {
   /** Grammar lessons with every question passed. */
   lessonsDone: number
   facets: Partial<Record<FacetId, Partial<Record<FacetDisplay, number>>>>
+}
+
+/** Days in a row with at least one answer. Today may still be open. It is for motivation only and never opens anything. */
+export function dayStreak(sessions: SessionRecord[], now: number): number {
+  const days = new Set(sessions.filter((s) => s.answered > 0).map((s) => berlinDate(s.startedAt)))
+  const noon = Date.parse(`${berlinDate(now)}T12:00:00Z`)
+  const has = (back: number) => days.has(berlinDate(noon - back * DAY))
+  let n = 0
+  while (has(n + (has(0) ? 0 : 1))) n++
+  return n
+}
+
+/** What a sitting achieved: words met for the first time, and words that became finished. */
+export function sittingResult(snap: Snapshot, corpus: Corpus, since: number, now: number): { met: Entry[]; finished: Entry[] } {
+  const words = [...snap.words.values()].flatMap((w) => { const e = corpus.entries.get(w.entryId); return e ? [{ w, e }] : [] })
+  return {
+    met: words.filter(({ w }) => w.introducedAt >= since).map(({ e }) => e),
+    finished: words.filter(({ w, e }) => wordStatus(e, w, now) === 'certified' && Object.values(w.facets).some((s) => (s.certifiedAt ?? 0) >= since)).map(({ e }) => e),
+  }
 }
 
 export interface LevelCount { level: Level; words: number; started: number; finished: number }

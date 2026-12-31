@@ -80,6 +80,32 @@ export async function finishRound(page: Page) {
   throw new Error('round did not end')
 }
 
+/** Plays every round that is open now, apart from new words. */
+export async function playDay(page: Page) {
+  await page.goto('/today')
+  const next = page.getByRole('button', { name: /^Practise/ })
+  await next.or(page.getByText('You are done for now.')).or(page.getByText('You finished this stage.')).or(page.getByRole('button', { name: /^Learn/ })).first().waitFor()
+  while (await next.isVisible()) {
+    await next.click()
+    await finishRound(page)
+    await page.getByRole('button', { name: 'End session' }).click()
+    await page.getByRole('heading', { name: 'Today' }).waitFor()
+  }
+}
+
+/** Answers the easy questions until one has to be typed. */
+export async function toTyped(page: Page) {
+  await passCards(page)
+  for (let i = 0; i < 20; i++) {
+    await page.locator('#prompt').waitFor()
+    if (await page.getByRole('textbox').count()) return
+    await answer(page, 'right')
+    await page.getByRole('button', { name: 'Continue' }).click()
+    await page.waitForFunction(() => !document.querySelector('.feedback'))
+  }
+  throw new Error('no typed question')
+}
+
 /** Reads through the new-word cards to the first question. */
 export async function passCards(page: Page) {
   await page.locator('.word, #prompt').first().waitFor()

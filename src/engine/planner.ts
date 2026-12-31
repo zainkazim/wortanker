@@ -5,10 +5,9 @@ import { pickTemplate } from './questions.ts'
 import { displayStatus } from './reducer.ts'
 import { berlinDate, eligibleAt } from './time.ts'
 import type { Assistance, ConfirmedAttempt, Corpus, Entry, FacetId, FacetState, Snapshot, TonightItem, TonightSet } from './types.ts'
-import { FACET_IDS } from './types.ts'
 
 export type RoundItem =
-  | { kind: 'introduce'; entryId: string }
+  | { kind: 'introduce'; entryId: string; /** A known word, shown again because its forms start now. */ forms?: boolean }
   | { kind: 'question'; entryId: string; facetId: FacetId; templateId: string; reason: QuestionReason; /** Already missed once in this round. */ retry?: boolean }
 export type QuestionReason = 'review_due' | 'delayed_check' | 'repair' | 'learning' | 'new' | 'practice'
 
@@ -16,7 +15,33 @@ export type QuestionReason = 'review_due' | 'delayed_check' | 'repair' | 'learni
 export const nextTemplate = (facetId: FacetId, s: FacetState | undefined): string =>
   pickTemplate(facetId, s?.status === 'awaiting_delay' && s.firstPass ? s.firstPass.templateId : s?.lastTemplateId ?? null)
 
-const facetRank = (f: FacetId) => FACET_IDS.indexOf(f)
+/** Easy to hard: first recognise the word, then write it, then its forms. */
+const ORDER: FacetId[] = ['meaning', 'context', 'article', 'headword', 'plural', 'present_er', 'present_du', 'auxiliary', 'participle', 'preteritum', 'comparative', 'superlative', 'usage', 'rule_1', 'rule_2', 'rule_3', 'rule_4']
+const facetRank = (f: FacetId) => ORDER.indexOf(f)
+
+/** Everything beyond knowing the word. The article belongs to the noun, and a lesson has no word to know first. */
+const isForm = (f: FacetId): boolean => isGrammar(f) && f !== 'article' && !f.startsWith('rule_')
+
+/**
+ * The checks of a word that may be asked now. A form starts once the German word itself is finished,
+ * and a word starts one form a day, so nobody gets the same verb again and again.
+ */
+export function openFacets(e: Entry, facets: Partial<Record<FacetId, FacetState>>, now: number): FacetId[] {
+  const day = berlinDate(now)
+  const today = (s: FacetState | undefined) => !!s && [s.lastSuccessAt, s.lastError?.at].some((t) => t != null && berlinDate(t) === day)
+  let ready = ['certified', 'review_due'].includes(displayStatus(facets.headword, now)) && !e.requiredFacetIds.some((f) => isForm(f) && today(facets[f]))
+  return e.requiredFacetIds.filter((f) => {
+    if (!isForm(f) || facets[f]) return true
+    if (!ready) return false
+    ready = false
+    return true
+  })
+}
+/** At most one form of each word in a round. The most urgent one stays. */
+function oneForm<T extends { entryId: string; facetId: FacetId }>(items: T[]): T[] {
+  const seen = new Set<string>()
+  return items.filter((i) => !isForm(i.facetId) || (!seen.has(i.entryId) && !!seen.add(i.entryId)))
+}
 
 /** Studied entries of opened batches, in list order. */
 function* studied(snap: Snapshot, corpus: Corpus): Generator<[Entry, Partial<Record<FacetId, FacetState>>]> {
@@ -48,7 +73,7 @@ export function planRound(snap: Snapshot, corpus: Corpus, now: number): RoundIte
   type Q = Extract<RoundItem, { kind: 'question' }>
   const due: Q[] = [], delayed: Q[] = [], repair: Q[] = [], learning: Q[] = []
   for (const [e, facets] of studied(snap, corpus)) {
-    for (const facetId of e.requiredFacetIds) {
+    for (const facetId of openFacets(e, facets, now)) {
       const s = facets[facetId]
       const add = (list: Q[], reason: QuestionReason) =>
         list.push({ kind: 'question', entryId: e.id, facetId, templateId: nextTemplate(facetId, s), reason })
@@ -60,8 +85,14 @@ export function planRound(snap: Snapshot, corpus: Corpus, now: number): RoundIte
       }
     }
   }
-  const questions = mix([...spread(due), ...spread(delayed), ...spread(repair), ...spread(learning)])
-  if (questions.length > 0 || introductionsPaused(snap, corpus, now)) return questions
+  const questions = spread(mix(oneForm([...spread(due), ...spread(delayed), ...spread(repair), ...spread(learning)])))
+  if (questions.length > 0 || introductionsPaused(snap, corpus, now)) {
+    // Forms are shown before they are asked for the first time.
+    const isNew = (q: Q) => isForm(q.facetId) && !snap.words.get(q.entryId)!.facets[q.facetId]
+    const cards = questions.filter(isNew).map((q): RoundItem => ({ kind: 'introduce', entryId: q.entryId, forms: true }))
+    const at = cards.length ? questions.findIndex(isNew) : 0
+    return [...questions.slice(0, at), ...cards, ...questions.slice(at)]
+  }
 
   const waiting = (activeBatch(snap.user, corpus.manifest)?.entryIds ?? [])
     .map((id) => corpus.entries.get(id))
@@ -73,7 +104,7 @@ export function planRound(snap: Snapshot, corpus: Corpus, now: number): RoundIte
     if (!isLesson(e) && ++words > POLICY.introducePerRound) break
     fresh.push(e)
   }
-  const checks = fresh.flatMap((e) => e.requiredFacetIds.map((facetId): Q => (
+  const checks = fresh.flatMap((e) => openFacets(e, {}, now).map((facetId): Q => (
     { kind: 'question', entryId: e.id, facetId, templateId: nextTemplate(facetId, undefined), reason: 'new' })))
   return [...fresh.map((e): RoundItem => ({ kind: 'introduce', entryId: e.id })), ...spread(checks)]
 }
@@ -161,12 +192,12 @@ export function planTonight(
   for (const [e, facets] of known) {
     add(e.id, e.requiredFacetIds.filter((f) => ['review_due', 'needs_practice'].includes(displayStatus(facets[f], now))), 'review_due')
   }
-  for (const [e] of known) {
-    if (berlinDate(snap.words.get(e.id)!.introducedAt) === today) add(e.id, e.requiredFacetIds, 'new_today')
+  for (const [e, facets] of known) {
+    if (berlinDate(snap.words.get(e.id)!.introducedAt) === today) add(e.id, openFacets(e, facets, now), 'new_today')
   }
   if (todays.length === 0) {
     const oldest = [...known].sort(([a], [b]) => snap.words.get(a.id)!.introducedAt - snap.words.get(b.id)!.introducedAt)
-    for (const [e] of oldest) add(e.id, e.requiredFacetIds, 'older_word')
+    for (const [e, facets] of oldest) add(e.id, openFacets(e, facets, now), 'older_word')
   }
   return { dateKey: today, version, createdAt: now, items, hadMainSession: todays.length > 0 }
 }
